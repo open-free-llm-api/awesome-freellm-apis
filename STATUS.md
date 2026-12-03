@@ -1,6 +1,6 @@
 # 🟢 Free LLM API Live Health & Status Report
 
-> **Catalog Data Updated:** 2026-12-01 · **Report Generated:** 2026-12-01 · Verified via [freellm.net](https://freellm.net)  
+> **Catalog Data Updated:** 2026-12-02 · **Report Generated:** 2026-12-03 · Verified via [freellm.net](https://freellm.net)  
 > **Interactive Web Dashboard:** [https://freellm.net/free-llm-api-status](https://freellm.net/free-llm-api-status)  
 > **Machine-Readable Snapshot:** [status.json](./status.json)
 
@@ -14,7 +14,7 @@
 | 🟢 **Operational** | **23** (100.0%) |
 | 🟡 **Degraded / Partial** | **0** |
 | 🔴 **Offline** | **0** |
-| **Total Free Models** | **294** |
+| **Total Free Models** | **293** |
 
 ---
 
@@ -26,7 +26,7 @@
 | **ModelScope** | 🟢 Operational | OpenAI Chat Completions, OpenAI Responses | 33 | 1M | Alibaba ModelScope — Qwen3.5, DeepSeek at 2,000 RPD free. |
 | **Cloudflare Workers AI** | 🟢 Operational | Cloudflare Workers AI native run, OpenAI Chat Completions | 24 | 256K | Edge AI inference — 10,000 neurons/day, 50+ models. |
 | **OpenCode Zen** | 🟢 Operational | OpenAI Chat Completions | 22 | 1M | OpenCode Zen provides no-card API access to coding and reasoning models for termin... |
-| **OpenRouter** | 🟢 Operational | OpenAI Chat Completions, OpenAI Responses | 20 | 1M | Single API key for 300+ models from every major lab. |
+| **OpenRouter** | 🟢 Operational | OpenAI Chat Completions, OpenAI Responses | 19 | 1M | Single API key for 300+ models from every major lab. |
 | **Kilo Code** | 🟢 Operational | OpenAI SDK-compatible (Chat Completions) | 18 | 1M | Coding-optimized API gateway — routes to the best coding model. |
 | **Google Gemini** | 🟢 Operational | Google Gemini native generateContent, OpenAI Chat Completions | 14 | 1M | Google's generous free tier — 1M context, multimodal, 500 RPD. |
 | **LLM7.io** | 🟢 Operational | OpenAI Chat Completions | 11 | 1M | Free GPT-4o-mini access — rare OpenAI model on a free tier. |
