@@ -1,13 +1,13 @@
 {
-  "catalog_updated_at": "2026-12-02",
-  "generated_at": "2026-12-03",
+  "catalog_updated_at": "2026-12-03",
+  "generated_at": "2026-12-04",
   "dashboard_url": "https://freellm.net/free-llm-api-status",
   "summary": {
     "total_providers": 23,
     "operational": 23,
     "degraded": 0,
     "offline": 0,
-    "total_free_models": 293
+    "total_free_models": 296
   },
   "providers": [
     {
@@ -52,6 +52,20 @@
       "api_key_url": "https://dash.cloudflare.com/profile/api-tokens"
     },
     {
+      "provider": "OpenRouter",
+      "slug": "openrouter",
+      "status": "Operational",
+      "free_models_count": 22,
+      "max_context": 1048576,
+      "verified_protocols": [
+        "OpenAI Chat Completions",
+        "OpenAI Responses"
+      ],
+      "tagline": "Single API key for 300+ models from every major lab.",
+      "base_url": "https://openrouter.ai/api/v1",
+      "api_key_url": "https://openrouter.ai/workspaces/default/keys"
+    },
+    {
       "provider": "OpenCode Zen",
       "slug": "opencode",
       "status": "Operational",
@@ -63,20 +77,6 @@
       "tagline": "OpenCode Zen provides no-card API access to coding and reasoning models for terminal-first AI workflows.",
       "base_url": "https://opencode.ai/zen/v1",
       "api_key_url": "https://opencode.ai/auth"
-    },
-    {
-      "provider": "OpenRouter",
-      "slug": "openrouter",
-      "status": "Operational",
-      "free_models_count": 19,
-      "max_context": 1048576,
-      "verified_protocols": [
-        "OpenAI Chat Completions",
-        "OpenAI Responses"
-      ],
-      "tagline": "Single API key for 300+ models from every major lab.",
-      "base_url": "https://openrouter.ai/api/v1",
-      "api_key_url": "https://openrouter.ai/workspaces/default/keys"
     },
     {
       "provider": "Kilo Code",
