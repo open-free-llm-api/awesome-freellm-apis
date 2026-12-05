@@ -10,7 +10,8 @@
   <a href="https://freellm.net/models/" target="_blank" rel="noopener">모델 찾기</a> ·
   <a href="https://freellm.net/playground/" target="_blank" rel="noopener">플레이그라운드</a> ·
   <a href="https://freellm.net/config/" target="_blank" rel="noopener">설정 생성</a> ·
-  <a href="https://freellm.net/free-llm-api-keys/" target="_blank" rel="noopener">API 키</a>
+  <a href="https://freellm.net/free-llm-api-keys/" target="_blank" rel="noopener">API 키</a> ·
+  <a href="https://github.com/open-free-llm-api/lapwing" target="_blank" rel="noopener"><strong>🚀 Lapwing 데스크톱</strong></a>
 </p>
 
 <p align="center">
@@ -50,6 +51,11 @@
 
 도구 설정이 필요하세요? <a href="https://freellm.net/config/#claude-code" target="_blank" rel="noopener">Claude Code</a> · <a href="https://freellm.net/config/#cursor" target="_blank" rel="noopener">Cursor</a> · <a href="https://freellm.net/config/#codex" target="_blank" rel="noopener">Codex</a> · <a href="https://freellm.net/config/#openhuman" target="_blank" rel="noopener">OpenHuman</a> · <a href="https://freellm.net/config/#opencode" target="_blank" rel="noopener">OpenCode</a> · <a href="https://freellm.net/config/#openclaw" target="_blank" rel="noopener">OpenClaw</a> — <a href="https://freellm.net/config/" target="_blank" rel="noopener">freellm.net/config/</a>에서 원클릭 설정.
 
+> [!TIP]
+> **⚡ 여러 무료 API 키를 원클릭으로 연결하고 `429` 속도 제한 시 자동 장애 조치(Failover)를 쓰고 싶으신가요?**
+> 무료 오픈소스 로컬 AI 게이트웨이 데스크톱 앱 **[Lapwing](https://github.com/open-free-llm-api/lapwing)**(macOS / Windows / Linux)을 사용해 보세요. Gemini, NVIDIA NIM, OpenRouter, Groq, DeepSeek 등의 공식 API 키를 하나의 로컬 엔드포인트(`http://127.0.0.1:8399`)로 통합해 **Claude Code, Codex, OpenCode, Pi, Antigravity CLI, Hermes, OpenClaw 원클릭 연동**과 **`429` 자동 페일오버**를 제공합니다.
+> → **[최신 버전 다운로드](https://github.com/open-free-llm-api/lapwing/releases/latest)** · **[GitHub 저장소](https://github.com/open-free-llm-api/lapwing)**
+
 
 
 ## 빠른 시작 — 30초 만에 무료 API 사용하기
@@ -57,6 +63,10 @@
 **API를 처음 써보세요?** 가장 간단한 방법: <a href="https://console.groq.com/keys" target="_blank" rel="noopener">console.groq.com/keys</a>에 접속, 이메일만으로 가입（신용카드 불필요), 무료 키를 복사해서 아래 예제에 붙여넣으세요. 1분도 안 걸려 실행할 수 있습니다.
 
 아래 모든 제공업체는 **OpenAI 호환 엔드포인트**를 제공합니다. `baseURL` + `apiKey`를 지원하는 모든 도구에서 작동합니다 — base URL과 키만 바꾸면 됩니다.
+
+### Lapwing 데스크톱 (코딩 에이전트 원클릭 설정 + 429 자동 페일오버)
+
+`settings.json` / `config.toml`을 매번 수동 편집하거나 속도 제한 때마다 키를 교체하기 번거롭다면 **[Lapwing](https://github.com/open-free-llm-api/lapwing)**([최신 릴리스 다운로드](https://github.com/open-free-llm-api/lapwing/releases/latest))을 사용해 보세요. 무료 API 키를 추가(또는 freellm.net Vault에서 동기화)하고 버튼 한 번으로 **Claude Code, Codex, OpenCode, Pi, Antigravity CLI, Hermes, OpenClaw**를 로컬 `http://127.0.0.1:8399`에 연결할 수 있으며, `429` 발생 시 자동으로 예비 제공업체로 전환됩니다.
 
 ### Python (OpenAI SDK)
 

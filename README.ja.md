@@ -10,7 +10,8 @@
   <a href="https://freellm.net/models/" target="_blank" rel="noopener">モデル一覧</a> ·
   <a href="https://freellm.net/playground/" target="_blank" rel="noopener">プレイグラウンド</a> ·
   <a href="https://freellm.net/config/" target="_blank" rel="noopener">設定生成</a> ·
-  <a href="https://freellm.net/free-llm-api-keys/" target="_blank" rel="noopener">APIキー</a>
+  <a href="https://freellm.net/free-llm-api-keys/" target="_blank" rel="noopener">APIキー</a> ·
+  <a href="https://github.com/open-free-llm-api/lapwing" target="_blank" rel="noopener"><strong>🚀 Lapwing デスクトップ</strong></a>
 </p>
 
 <p align="center">
@@ -50,6 +51,11 @@
 
 ツールの設定は？<a href="https://freellm.net/config/#claude-code" target="_blank" rel="noopener">Claude Code</a> · <a href="https://freellm.net/config/#cursor" target="_blank" rel="noopener">Cursor</a> · <a href="https://freellm.net/config/#codex" target="_blank" rel="noopener">Codex</a> · <a href="https://freellm.net/config/#openhuman" target="_blank" rel="noopener">OpenHuman</a> · <a href="https://freellm.net/config/#opencode" target="_blank" rel="noopener">OpenCode</a> · <a href="https://freellm.net/config/#openclaw" target="_blank" rel="noopener">OpenClaw</a> — <a href="https://freellm.net/config/" target="_blank" rel="noopener">freellm.net/config/</a> でワンクリック設定。
 
+> [!TIP]
+> **⚡ 複数の無料APIキーをワンクリックで統合し、`429` レート制限時に自動フェイルオーバーしませんか？**
+> オープンソースのローカルAIゲートウェイ＆デスクトップアプリ **[Lapwing](https://github.com/open-free-llm-api/lapwing)**（macOS / Windows / Linux）をお試しください。Gemini、NVIDIA NIM、OpenRouter、Groq、DeepSeekなどの公式APIキーを1つのローカルエンドポイント（`http://127.0.0.1:8399`）に集約し、**Claude Code / Codex / OpenCode / Pi / Antigravity CLI / Hermes / OpenClaw をワンクリック設定**・**`429` 自動フェイルオーバー**に対応します。
+> → **[最新版をダウンロード](https://github.com/open-free-llm-api/lapwing/releases/latest)** · **[GitHub リポジトリ](https://github.com/open-free-llm-api/lapwing)**
+
 
 
 ## クイックスタート — 30秒で無料APIを使う
@@ -57,6 +63,10 @@
 **APIを使ったことがない？** 一番簡単な方法: <a href="https://console.groq.com/keys" target="_blank" rel="noopener">console.groq.com/keys</a> にアクセスし、メールだけで登録（クレカ不要）、無料キーをコピーして、下の例に貼り付けるだけ。1分もかからず動き始めます。
 
 以下の全プロバイダーが **OpenAI互換エンドポイント** を提供しています。`baseURL` + `apiKey` を受け付けるツールならすべて動作します — base URL とキーを入れ替えるだけです。
+
+### Lapwing デスクトップ（コーディングエージェントをワンクリック設定 + 429 自動切替）
+
+`settings.json` / `config.toml` を手動編集したり、レート制限のたびにキーを差し替えたくない場合は、**[Lapwing](https://github.com/open-free-llm-api/lapwing)**（[最新版リリース](https://github.com/open-free-llm-api/lapwing/releases/latest)）をダウンロードしてください。無料APIキーを追加（または freellm.net Vault から同期）して接続をクリックするだけで、**Claude Code、Codex、OpenCode、Pi、Antigravity CLI、Hermes、OpenClaw** をローカルの `http://127.0.0.1:8399` 経由で自動フェイルオーバー付きで利用できます。
 
 ### Python (OpenAI SDK)
 
