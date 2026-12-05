@@ -10,7 +10,8 @@
   <a href="https://freellm.net/models/" target="_blank" rel="noopener">Browse models</a> ·
   <a href="https://freellm.net/playground/" target="_blank" rel="noopener">Playground</a> ·
   <a href="https://freellm.net/config/" target="_blank" rel="noopener">Config generator</a> ·
-  <a href="https://freellm.net/free-llm-api-keys/" target="_blank" rel="noopener">API keys</a>
+  <a href="https://freellm.net/free-llm-api-keys/" target="_blank" rel="noopener">API keys</a> ·
+  <a href="https://github.com/open-free-llm-api/lapwing" target="_blank" rel="noopener"><strong>🚀 Lapwing Desktop</strong></a>
 </p>
 
 <p align="center">
@@ -50,6 +51,11 @@ This repo is a **structured, machine-readable directory** of every free LLM API 
 
 Configuring a specific tool? <a href="https://freellm.net/config/#claude-code" target="_blank" rel="noopener">Claude Code</a> · <a href="https://freellm.net/config/#cursor" target="_blank" rel="noopener">Cursor</a> · <a href="https://freellm.net/config/#codex" target="_blank" rel="noopener">Codex</a> · <a href="https://freellm.net/config/#openhuman" target="_blank" rel="noopener">OpenHuman</a> · <a href="https://freellm.net/config/#opencode" target="_blank" rel="noopener">OpenCode</a> · <a href="https://freellm.net/config/#openclaw" target="_blank" rel="noopener">OpenClaw</a> — one-click configs at <a href="https://freellm.net/config/" target="_blank" rel="noopener">freellm.net/config/</a>.
 
+> [!TIP]
+> **⚡ Want 1-click setup & automatic `429` failover across all these free APIs?**
+> Try **[Lapwing](https://github.com/open-free-llm-api/lapwing)** — our free, open-source local AI gateway & desktop app (macOS / Windows / Linux). Put all your free keys (Gemini, NVIDIA NIM, OpenRouter, Groq, DeepSeek…) behind one local endpoint (`http://127.0.0.1:8399`) with **1-click integration for Claude Code, Codex, OpenCode, Pi, Antigravity CLI, Hermes & OpenClaw** and **automatic failover when a free tier hits `429`**.
+> → **[Download Latest](https://github.com/open-free-llm-api/lapwing/releases/latest)** · **[View on GitHub](https://github.com/open-free-llm-api/lapwing)**
+
 
 
 ## Quick Start — Use Any Free API in 30 Seconds
@@ -57,6 +63,10 @@ Configuring a specific tool? <a href="https://freellm.net/config/#claude-code" t
 **Never used an API before?** Here's the simplest path: go to <a href="https://console.groq.com/keys" target="_blank" rel="noopener">console.groq.com/keys</a>, sign up with just an email (no credit card), copy your free key, and paste it into any example below. You'll be running in under a minute.
 
 All providers below expose an **OpenAI-compatible endpoint**. Any tool that accepts `baseURL` + `apiKey` works — just swap the base URL and key.
+
+### Lapwing Desktop (1-Click for Coding Agents + 429 Failover)
+
+Don't want to hand-edit `settings.json` / `config.toml` or swap keys whenever a provider rate-limits you? Download **[Lapwing](https://github.com/open-free-llm-api/lapwing)** ([Latest Release](https://github.com/open-free-llm-api/lapwing/releases/latest)), add your free API keys (or sync from your freellm.net Vault), and click **Connect** for **Claude Code, Codex, OpenCode, Pi, Antigravity CLI, Hermes, or OpenClaw** — all requests route locally via `http://127.0.0.1:8399` with automatic `429` failover and zero cloud proxy.
 
 ### Python (OpenAI SDK)
 

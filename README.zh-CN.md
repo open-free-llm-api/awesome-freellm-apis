@@ -10,7 +10,8 @@
   <a href="https://freellm.net/models/" target="_blank" rel="noopener">浏览模型</a> ·
   <a href="https://freellm.net/playground/" target="_blank" rel="noopener">在线体验</a> ·
   <a href="https://freellm.net/config/" target="_blank" rel="noopener">配置生成器</a> ·
-  <a href="https://freellm.net/free-llm-api-keys/" target="_blank" rel="noopener">API 密钥</a>
+  <a href="https://freellm.net/free-llm-api-keys/" target="_blank" rel="noopener">API 密钥</a> ·
+  <a href="https://github.com/open-free-llm-api/lapwing/blob/main/README_ZH.md" target="_blank" rel="noopener"><strong>🚀 Lapwing 桌面网关</strong></a>
 </p>
 
 <p align="center">
@@ -50,6 +51,11 @@
 
 配置具体工具？<a href="https://freellm.net/config/#claude-code" target="_blank" rel="noopener">Claude Code</a> · <a href="https://freellm.net/config/#cursor" target="_blank" rel="noopener">Cursor</a> · <a href="https://freellm.net/config/#codex" target="_blank" rel="noopener">Codex</a> · <a href="https://freellm.net/config/#openhuman" target="_blank" rel="noopener">OpenHuman</a> · <a href="https://freellm.net/config/#opencode" target="_blank" rel="noopener">OpenCode</a> · <a href="https://freellm.net/config/#openclaw" target="_blank" rel="noopener">OpenClaw</a> — 一键配置在 <a href="https://freellm.net/config/" target="_blank" rel="noopener">freellm.net/config/</a>。
 
+> [!TIP]
+> **⚡ 领了多个免费 API Key，不想逐个手改配置、遇到 `429` 限流就中断？**
+> 试试我们开源的本地 AI 网关桌面端 **[Lapwing](https://github.com/open-free-llm-api/lapwing/blob/main/README_ZH.md)**（macOS / Windows / Linux）：将 Gemini、NVIDIA NIM、OpenRouter、Groq、DeepSeek 等官方 API Key 统一聚合到本地入口（`http://127.0.0.1:8399`），支持 **Claude Code、Codex、OpenCode、Pi、Antigravity CLI、Hermes、OpenClaw 一键接管** 与 **`429` 自动故障转移**。
+> → **[下载最新版本](https://github.com/open-free-llm-api/lapwing/releases/latest)** · **[GitHub 仓库](https://github.com/open-free-llm-api/lapwing)**
+
 
 
 ## 快速上手 — 30 秒接入免费 API
@@ -57,6 +63,10 @@
 **没用过 API？** 最简单的方式：打开 <a href="https://console.groq.com/keys" target="_blank" rel="noopener">console.groq.com/keys</a>，用邮箱注册（无需信用卡），复制免费 key，粘贴到下面任意示例。不到一分钟就能跑起来。
 
 以下所有提供商都暴露了 **OpenAI 兼容接口**。任何接受 `baseURL` + `apiKey` 的工具都能直接用 — 替换 base URL 和 key 即可。
+
+### Lapwing 桌面端（Coding Agents 一键接入 + 429 自动故障转移）
+
+不想手动改 `settings.json` / `config.toml`，或每次被免费限流打断就手动换 Key？下载开源桌面端 **[Lapwing](https://github.com/open-free-llm-api/lapwing/blob/main/README_ZH.md)**（[获取最新版本](https://github.com/open-free-llm-api/lapwing/releases/latest)），填入你的免费 API Key（或从 freellm.net Vault 一键同步），点一下即可接管 **Claude Code、Codex、OpenCode、Pi、Antigravity CLI、Hermes、OpenClaw**，全部请求走本地 `http://127.0.0.1:8399`，遇 `429` 自动切换备用渠道。
 
 ### Python (OpenAI SDK)
 
