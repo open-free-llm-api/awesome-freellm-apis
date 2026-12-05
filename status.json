@@ -1,20 +1,20 @@
 {
-  "catalog_updated_at": "2026-12-03",
-  "generated_at": "2026-12-04",
+  "catalog_updated_at": "2026-12-05",
+  "generated_at": "2026-12-05",
   "dashboard_url": "https://freellm.net/free-llm-api-status",
   "summary": {
     "total_providers": 23,
     "operational": 23,
     "degraded": 0,
     "offline": 0,
-    "total_free_models": 296
+    "total_free_models": 298
   },
   "providers": [
     {
       "provider": "NVIDIA NIM",
       "slug": "nvidia-nim",
       "status": "Operational",
-      "free_models_count": 82,
+      "free_models_count": 83,
       "max_context": 1048576,
       "verified_protocols": [
         "OpenAI Chat Completions"
@@ -49,13 +49,13 @@
       ],
       "tagline": "Edge AI inference \u2014 10,000 neurons/day, 50+ models.",
       "base_url": "https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run",
-      "api_key_url": "https://dash.cloudflare.com/profile/api-tokens"
+      "api_key_url": "https://go.manifest.build/cloudflare-workers-ai"
     },
     {
       "provider": "OpenRouter",
       "slug": "openrouter",
       "status": "Operational",
-      "free_models_count": 22,
+      "free_models_count": 23,
       "max_context": 1048576,
       "verified_protocols": [
         "OpenAI Chat Completions",
@@ -89,7 +89,7 @@
       ],
       "tagline": "Coding-optimized API gateway \u2014 routes to the best coding model.",
       "base_url": "https://api.kilo.ai/api/gateway",
-      "api_key_url": "https://app.kilo.ai/profile"
+      "api_key_url": "https://go.manifest.build/kilo-code"
     },
     {
       "provider": "Google Gemini",
@@ -103,7 +103,7 @@
       ],
       "tagline": "Google's generous free tier \u2014 1M context, multimodal, 500 RPD.",
       "base_url": "https://generativelanguage.googleapis.com/v1beta",
-      "api_key_url": "https://aistudio.google.com/app/apikey"
+      "api_key_url": "https://go.manifest.build/google-gemini"
     },
     {
       "provider": "LLM7.io",
@@ -116,7 +116,7 @@
       ],
       "tagline": "Free GPT-4o-mini access \u2014 rare OpenAI model on a free tier.",
       "base_url": "https://api.llm7.io/v1",
-      "api_key_url": "https://token.llm7.io"
+      "api_key_url": "https://go.manifest.build/llm7-io"
     },
     {
       "provider": "Mistral AI",
@@ -142,7 +142,7 @@
       ],
       "tagline": "Command A, Aya, and embed models \u2014 1,000 API calls/month.",
       "base_url": "https://api.cohere.com/v2",
-      "api_key_url": "https://dashboard.cohere.com/api-keys"
+      "api_key_url": "https://go.manifest.build/cohere"
     },
     {
       "provider": "Groq",
@@ -169,7 +169,7 @@
       ],
       "tagline": "EU-hosted free LLM APIs \u2014 GDPR compliant, no registration for anonymous tier.",
       "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
-      "api_key_url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/"
+      "api_key_url": "https://go.manifest.build/ovhcloud-ai-endpoints"
     },
     {
       "provider": "Agnes AI",
@@ -196,7 +196,7 @@
       ],
       "tagline": "Aion 2.0 \u2014 daily token allowance, 131K context, no credit card.",
       "base_url": "https://api.aionlabs.ai/v1",
-      "api_key_url": "https://www.aionlabs.ai/app/api-keys/"
+      "api_key_url": "https://go.manifest.build/aion-labs"
     },
     {
       "provider": "Gonka Broker",
@@ -209,7 +209,7 @@
       ],
       "tagline": "",
       "base_url": "https://proxy.gonkabroker.com/v1",
-      "api_key_url": "https://app.gonkabroker.com/signup"
+      "api_key_url": "https://go.manifest.build/gonka-broker"
     },
     {
       "provider": "Z AI (Zhipu AI)",
@@ -287,7 +287,7 @@
       ],
       "tagline": "China-based free LLM API \u2014 DeepSeek, Qwen, BGE at 1,000 RPM.",
       "base_url": "https://api.siliconflow.cn/v1",
-      "api_key_url": "https://cloud.siliconflow.cn/account/ak"
+      "api_key_url": "https://go.manifest.build/siliconflow"
     },
     {
       "provider": "Ollama Cloud",
