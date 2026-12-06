@@ -30,6 +30,8 @@
 
 ## Why This Exists
 
+- [OpenRouter LLM Pricing MCP](https://www.mcpstamp.com/free-servers/openrouter-llm-pricing-mcp/) - Free MCP server for querying live OpenRouter model catalogs, context limits, and free-tier pricing without an API key.
+
 Finding a free LLM API shouldn't mean hunting through a dozen GitHub READMEs, signing up for five different platforms, or guessing which models still have a free tier.
 
 This repo is a **structured, machine-readable directory** of every free LLM API — rate limits, context windows, one-click config snippets, and direct API key links. Updated daily.
