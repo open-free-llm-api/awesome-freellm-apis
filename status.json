@@ -1,13 +1,13 @@
 {
-  "catalog_updated_at": "2026-12-05",
-  "generated_at": "2026-12-05",
+  "catalog_updated_at": "2026-12-06",
+  "generated_at": "2026-12-06",
   "dashboard_url": "https://freellm.net/free-llm-api-status",
   "summary": {
     "total_providers": 23,
     "operational": 23,
     "degraded": 0,
     "offline": 0,
-    "total_free_models": 298
+    "total_free_models": 294
   },
   "providers": [
     {
@@ -49,7 +49,7 @@
       ],
       "tagline": "Edge AI inference \u2014 10,000 neurons/day, 50+ models.",
       "base_url": "https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run",
-      "api_key_url": "https://go.manifest.build/cloudflare-workers-ai"
+      "api_key_url": "https://dash.cloudflare.com/profile/api-tokens"
     },
     {
       "provider": "OpenRouter",
@@ -66,19 +66,6 @@
       "api_key_url": "https://openrouter.ai/workspaces/default/keys"
     },
     {
-      "provider": "OpenCode Zen",
-      "slug": "opencode",
-      "status": "Operational",
-      "free_models_count": 22,
-      "max_context": 1048576,
-      "verified_protocols": [
-        "OpenAI Chat Completions"
-      ],
-      "tagline": "OpenCode Zen provides no-card API access to coding and reasoning models for terminal-first AI workflows.",
-      "base_url": "https://opencode.ai/zen/v1",
-      "api_key_url": "https://opencode.ai/auth"
-    },
-    {
       "provider": "Kilo Code",
       "slug": "kilo-code",
       "status": "Operational",
@@ -89,7 +76,20 @@
       ],
       "tagline": "Coding-optimized API gateway \u2014 routes to the best coding model.",
       "base_url": "https://api.kilo.ai/api/gateway",
-      "api_key_url": "https://go.manifest.build/kilo-code"
+      "api_key_url": "https://app.kilo.ai/profile"
+    },
+    {
+      "provider": "OpenCode Zen",
+      "slug": "opencode",
+      "status": "Operational",
+      "free_models_count": 18,
+      "max_context": 4194304,
+      "verified_protocols": [
+        "OpenAI Chat Completions"
+      ],
+      "tagline": "OpenCode Zen provides no-card API access to coding and reasoning models for terminal-first AI workflows.",
+      "base_url": "https://opencode.ai/zen/v1",
+      "api_key_url": "https://opencode.ai/auth"
     },
     {
       "provider": "Google Gemini",
@@ -103,7 +103,7 @@
       ],
       "tagline": "Google's generous free tier \u2014 1M context, multimodal, 500 RPD.",
       "base_url": "https://generativelanguage.googleapis.com/v1beta",
-      "api_key_url": "https://go.manifest.build/google-gemini"
+      "api_key_url": "https://aistudio.google.com/app/apikey"
     },
     {
       "provider": "LLM7.io",
@@ -116,7 +116,7 @@
       ],
       "tagline": "Free GPT-4o-mini access \u2014 rare OpenAI model on a free tier.",
       "base_url": "https://api.llm7.io/v1",
-      "api_key_url": "https://go.manifest.build/llm7-io"
+      "api_key_url": "https://token.llm7.io"
     },
     {
       "provider": "Mistral AI",
@@ -142,7 +142,7 @@
       ],
       "tagline": "Command A, Aya, and embed models \u2014 1,000 API calls/month.",
       "base_url": "https://api.cohere.com/v2",
-      "api_key_url": "https://go.manifest.build/cohere"
+      "api_key_url": "https://dashboard.cohere.com/api-keys"
     },
     {
       "provider": "Groq",
@@ -169,7 +169,7 @@
       ],
       "tagline": "EU-hosted free LLM APIs \u2014 GDPR compliant, no registration for anonymous tier.",
       "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
-      "api_key_url": "https://go.manifest.build/ovhcloud-ai-endpoints"
+      "api_key_url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/"
     },
     {
       "provider": "Agnes AI",
@@ -196,7 +196,7 @@
       ],
       "tagline": "Aion 2.0 \u2014 daily token allowance, 131K context, no credit card.",
       "base_url": "https://api.aionlabs.ai/v1",
-      "api_key_url": "https://go.manifest.build/aion-labs"
+      "api_key_url": "https://www.aionlabs.ai/app/api-keys/"
     },
     {
       "provider": "Gonka Broker",
@@ -209,7 +209,7 @@
       ],
       "tagline": "",
       "base_url": "https://proxy.gonkabroker.com/v1",
-      "api_key_url": "https://go.manifest.build/gonka-broker"
+      "api_key_url": "https://app.gonkabroker.com/signup"
     },
     {
       "provider": "Z AI (Zhipu AI)",
@@ -247,7 +247,7 @@
         "OpenAI SDK-compatible (Chat Completions)"
       ],
       "tagline": "Community-powered AI \u2014 DeepSeek-R1 and Llama 3.1 70B, no card.",
-      "base_url": "https://api.chutes.ai/v1",
+      "base_url": "https://llm.chutes.ai/v1",
       "api_key_url": "https://chutes.ai/"
     },
     {
@@ -287,7 +287,7 @@
       ],
       "tagline": "China-based free LLM API \u2014 DeepSeek, Qwen, BGE at 1,000 RPM.",
       "base_url": "https://api.siliconflow.cn/v1",
-      "api_key_url": "https://go.manifest.build/siliconflow"
+      "api_key_url": "https://cloud.siliconflow.cn/account/ak"
     },
     {
       "provider": "Ollama Cloud",
