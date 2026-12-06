@@ -172,6 +172,7 @@ Providers that periodically renew free credits.
 <!-- BEGIN_RENEWABLE -->
 | Provider | Free Models | Credit Model | Max Context | Modalities | Get API Key |
 |---|---|---|---|---|---|
+| AetherComputee | 5 | 5M tokens/day, 50M/month + 20 RPD Fable (No CC) | 200K | Text | <a href="https://aethercomputee.com" target="_blank" rel="noopener">→</a> |
 | OpenRouter | 23 | Free tier + $10 topup → 1K RPD | 1M | Multimodal | <a href="https://openrouter.ai/workspaces/default/keys" target="_blank" rel="noopener">→</a> |
 <!-- END_RENEWABLE -->
 
@@ -180,6 +181,7 @@ Providers that periodically renew free credits.
 <!-- BEGIN_QUICK_REF -->
 | Provider | Base URL | Get API Key | Credit Card? |
 |---|---|---|---|
+| AetherComputee | `https://api.aethercomputee.com/v1` | <a href="https://aethercomputee.com" target="_blank" rel="noopener">Get Key →</a> | No |
 | NVIDIA NIM | `https://integrate.api.nvidia.com/v1` | <a href="https://build.nvidia.com/settings/api-keys" target="_blank" rel="noopener">Get Key →</a> | Phone verification |
 | ModelScope | `https://api-inference.modelscope.cn/v1` | <a href="https://modelscope.cn/my/myaccesstoken" target="_blank" rel="noopener">Get Key →</a> | Registration |
 | Cloudflare Workers AI | `https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run` | <a href="https://go.manifest.build/cloudflare-workers-ai" target="_blank" rel="noopener">Get Key →</a> | No |
@@ -210,6 +212,11 @@ Providers that periodically renew free credits.
 <!-- BEGIN_BEST_MODELS -->
 | Provider | Best Free Model | Model ID | Max Context | Rate Limit |
 |---|---|---|---|---|
+| AetherComputee | deepseek-v4.1-flash | `deepseek-v4.1-flash` | 200K | 5M tokens/day |
+|  | glm-5.3-flash | `glm-5.3-flash` | 200K | 5M tokens/day |
+|  | mimo-2.6-flash | `mimo-2.6-flash` | 200K | 5M tokens/day |
+|  | gpt-6-luna | `gpt-6-luna` | 200K | 5M tokens/day |
+|  | claude-fable-5.2 | `claude-fable-5.2` | 200K | 20 req/day |
 | NVIDIA NIM | <a href="https://freellm.net/models/nvidia-nim/poolside-laguna-xs-2-1/" target="_blank" rel="noopener">poolside/laguna-xs-2.1</a> | `poolside/laguna-xs-2.1` | 262K | Up to 40 RPM |
 |  | <a href="https://freellm.net/models/nvidia-nim/nvidia-nemotron-3-5-embed-1b/" target="_blank" rel="noopener">nvidia/nemotron-3.5-embed-1b</a> | `nvidia/nemotron-3.5-embed-1b` | 131K | Up to 40 RPM |
 |  | <a href="https://freellm.net/models/nvidia-nim/moonshotai-kimi-k2-6/" target="_blank" rel="noopener">moonshotai/kimi-k2.6</a> | `moonshotai/kimi-k2.6` | 262K | Up to 40 RPM |
