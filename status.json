@@ -1,13 +1,13 @@
 {
-  "catalog_updated_at": "2026-12-06",
-  "generated_at": "2026-12-06",
+  "catalog_updated_at": "2026-12-07",
+  "generated_at": "2026-12-07",
   "dashboard_url": "https://freellm.net/free-llm-api-status",
   "summary": {
     "total_providers": 23,
     "operational": 23,
     "degraded": 0,
     "offline": 0,
-    "total_free_models": 294
+    "total_free_models": 293
   },
   "providers": [
     {
@@ -55,7 +55,7 @@
       "provider": "OpenRouter",
       "slug": "openrouter",
       "status": "Operational",
-      "free_models_count": 23,
+      "free_models_count": 22,
       "max_context": 1048576,
       "verified_protocols": [
         "OpenAI Chat Completions",
