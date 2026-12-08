@@ -1,6 +1,6 @@
 # 🟢 Free LLM API Live Health & Status Report
 
-> **Catalog Data Updated:** 2026-12-07 · **Report Generated:** 2026-12-07 · Verified via [freellm.net](https://freellm.net)  
+> **Catalog Data Updated:** 2026-12-08 · **Report Generated:** 2026-12-08 · Verified via [freellm.net](https://freellm.net)  
 > **Interactive Web Dashboard:** [https://freellm.net/free-llm-api-status](https://freellm.net/free-llm-api-status)  
 > **Machine-Readable Snapshot:** [status.json](./status.json)
 
