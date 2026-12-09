@@ -1,13 +1,13 @@
 {
-  "catalog_updated_at": "2026-12-08",
-  "generated_at": "2026-12-08",
+  "catalog_updated_at": "2026-12-09",
+  "generated_at": "2026-12-09",
   "dashboard_url": "https://freellm.net/free-llm-api-status",
   "summary": {
     "total_providers": 23,
     "operational": 23,
     "degraded": 0,
     "offline": 0,
-    "total_free_models": 293
+    "total_free_models": 295
   },
   "providers": [
     {
@@ -55,7 +55,7 @@
       "provider": "OpenRouter",
       "slug": "openrouter",
       "status": "Operational",
-      "free_models_count": 22,
+      "free_models_count": 23,
       "max_context": 1048576,
       "verified_protocols": [
         "OpenAI Chat Completions",
@@ -64,6 +64,19 @@
       "tagline": "Single API key for 300+ models from every major lab.",
       "base_url": "https://openrouter.ai/api/v1",
       "api_key_url": "https://openrouter.ai/workspaces/default/keys"
+    },
+    {
+      "provider": "OpenCode Zen",
+      "slug": "opencode",
+      "status": "Operational",
+      "free_models_count": 19,
+      "max_context": 4194304,
+      "verified_protocols": [
+        "OpenAI Chat Completions"
+      ],
+      "tagline": "OpenCode Zen provides no-card API access to coding and reasoning models for terminal-first AI workflows.",
+      "base_url": "https://opencode.ai/zen/v1",
+      "api_key_url": "https://opencode.ai/auth"
     },
     {
       "provider": "Kilo Code",
@@ -77,19 +90,6 @@
       "tagline": "Coding-optimized API gateway \u2014 routes to the best coding model.",
       "base_url": "https://api.kilo.ai/api/gateway",
       "api_key_url": "https://app.kilo.ai/profile"
-    },
-    {
-      "provider": "OpenCode Zen",
-      "slug": "opencode",
-      "status": "Operational",
-      "free_models_count": 18,
-      "max_context": 4194304,
-      "verified_protocols": [
-        "OpenAI Chat Completions"
-      ],
-      "tagline": "OpenCode Zen provides no-card API access to coding and reasoning models for terminal-first AI workflows.",
-      "base_url": "https://opencode.ai/zen/v1",
-      "api_key_url": "https://opencode.ai/auth"
     },
     {
       "provider": "Google Gemini",
