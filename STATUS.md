@@ -1,6 +1,6 @@
 # 🟢 Free LLM API Live Health & Status Report
 
-> **Catalog Data Updated:** 2026-12-12 · **Report Generated:** 2026-12-12 · Verified via [freellm.net](https://freellm.net)  
+> **Catalog Data Updated:** 2026-12-13 · **Report Generated:** 2026-12-13 · Verified via [freellm.net](https://freellm.net)  
 > **Interactive Web Dashboard:** [https://freellm.net/free-llm-api-status](https://freellm.net/free-llm-api-status)  
 > **Machine-Readable Snapshot:** [status.json](./status.json)
 
@@ -28,8 +28,8 @@
 | **OpenRouter** | 🟢 Operational | OpenAI Chat Completions, OpenAI Responses | 22 | 1M | Single API key for 300+ models from every major lab. |
 | **OpenCode Zen** | 🟢 Operational | OpenAI Chat Completions | 20 | 4M | OpenCode Zen provides no-card API access to coding and reasoning models for termin... |
 | **Kilo Code** | 🟢 Operational | OpenAI SDK-compatible (Chat Completions) | 18 | 1M | Coding-optimized API gateway — routes to the best coding model. |
-| **Google Gemini** | 🟢 Operational | Google Gemini native generateContent, OpenAI Chat Completions | 14 | 1M | Google's generous free tier — 1M context, multimodal, 500 RPD. |
-| **LLM7.io** | 🟢 Operational | OpenAI Chat Completions | 11 | 1M | Free GPT-4o-mini access — rare OpenAI model on a free tier. |
+| **Google Gemini** | 🟢 Operational | Google Gemini native generateContent, OpenAI Chat Completions | 14 | 1M | Google AI Studio free tier — 1M context, native multimodal, no credit card. |
+| **LLM7.io** | 🟢 Operational | OpenAI Chat Completions | 11 | 1M | Free OpenAI-compatible API hosting GPT-OSS, DeepSeek, Codestral &amp; Mistral. |
 | **Mistral AI** | 🟢 Operational | OpenAI Chat Completions | 10 | 256K | Monthly API credits — $10 observed on a Free account; metered pricing applies. |
 | **Cohere** | 🟢 Operational | OpenAI SDK-compatible (Chat Completions v2) | 10 | 256K | Command A, Aya, and embed models — 1,000 API calls/month. |
 | **Groq** | 🟢 Operational | OpenAI Chat Completions, OpenAI Responses | 9 | 131K | World's fastest LLM inference — ultra-low latency, free tier. |
@@ -42,7 +42,7 @@
 | **Chutes.ai** | 🟢 Operational | OpenAI SDK-compatible (Chat Completions) | 2 | 131K | Community-powered AI — DeepSeek-R1 and Llama 3.1 70B, no card. |
 | **Glhf.chat** | 🟢 Operational | OpenAI SDK-compatible (Chat Completions) | 2 | 131K | Unlimited free inference — Llama 3.1 70B and Mixtral 8x7B. |
 | **Grok (xAI)** | 🟢 Operational | OpenAI SDK-compatible (Chat Completions) | 2 | 131K | Grok-2 and Grok-2 Mini from xAI — $25/month free credits. |
-| **SiliconFlow** | 🟢 Operational | OpenAI Chat Completions | 2 | 0 | China-based free LLM API — DeepSeek, Qwen, BGE at 1,000 RPM. |
+| **SiliconFlow** | 🟢 Operational | OpenAI Chat Completions | 2 | 0 | Low-latency China &amp; APAC free LLM API — Qwen, DeepSeek &amp; BGE at up to 1,000 RPM. |
 | **Ollama Cloud** | 🟢 Operational | Ollama API + OpenAI-compatible wrapper | 2 | 1M | Ollama Cloud — run Llama, Qwen, Gemma via Ollama API in the cloud. |
 | **Cline** | 🟢 Operational | Cline has a separate OpenAI-compatible API; the promotional FREE models listed here are CLI/IDE only | 2 | 0 | Rotating free model promotions for Cline CLI and IDE users. |
 

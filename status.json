@@ -1,6 +1,6 @@
 {
-  "catalog_updated_at": "2026-12-12",
-  "generated_at": "2026-12-12",
+  "catalog_updated_at": "2026-12-13",
+  "generated_at": "2026-12-13",
   "dashboard_url": "https://freellm.net/free-llm-api-status",
   "summary": {
     "total_providers": 23,
@@ -101,7 +101,7 @@
         "Google Gemini native generateContent",
         "OpenAI Chat Completions"
       ],
-      "tagline": "Google's generous free tier \u2014 1M context, multimodal, 500 RPD.",
+      "tagline": "Google AI Studio free tier \u2014 1M context, native multimodal, no credit card.",
       "base_url": "https://generativelanguage.googleapis.com/v1beta",
       "api_key_url": "https://aistudio.google.com/app/apikey"
     },
@@ -114,7 +114,7 @@
       "verified_protocols": [
         "OpenAI Chat Completions"
       ],
-      "tagline": "Free GPT-4o-mini access \u2014 rare OpenAI model on a free tier.",
+      "tagline": "Free OpenAI-compatible API hosting GPT-OSS, DeepSeek, Codestral & Mistral.",
       "base_url": "https://api.llm7.io/v1",
       "api_key_url": "https://token.llm7.io"
     },
@@ -285,7 +285,7 @@
       "verified_protocols": [
         "OpenAI Chat Completions"
       ],
-      "tagline": "China-based free LLM API \u2014 DeepSeek, Qwen, BGE at 1,000 RPM.",
+      "tagline": "Low-latency China & APAC free LLM API \u2014 Qwen, DeepSeek & BGE at up to 1,000 RPM.",
       "base_url": "https://api.siliconflow.cn/v1",
       "api_key_url": "https://cloud.siliconflow.cn/account/ak"
     },
