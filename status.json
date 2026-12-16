@@ -1,20 +1,20 @@
 {
-  "catalog_updated_at": "2026-12-15",
-  "generated_at": "2026-12-15",
+  "catalog_updated_at": "2026-12-16",
+  "generated_at": "2026-12-16",
   "dashboard_url": "https://freellm.net/free-llm-api-status",
   "summary": {
     "total_providers": 23,
     "operational": 23,
     "degraded": 0,
     "offline": 0,
-    "total_free_models": 298
+    "total_free_models": 301
   },
   "providers": [
     {
       "provider": "NVIDIA NIM",
       "slug": "nvidia-nim",
       "status": "Operational",
-      "free_models_count": 84,
+      "free_models_count": 85,
       "max_context": 1048576,
       "verified_protocols": [
         "OpenAI Chat Completions"
@@ -41,7 +41,7 @@
       "provider": "OpenRouter",
       "slug": "openrouter",
       "status": "Operational",
-      "free_models_count": 24,
+      "free_models_count": 25,
       "max_context": 1048576,
       "verified_protocols": [
         "OpenAI Chat Completions",
@@ -55,7 +55,7 @@
       "provider": "Cloudflare Workers AI",
       "slug": "cloudflare-workers-ai",
       "status": "Operational",
-      "free_models_count": 24,
+      "free_models_count": 25,
       "max_context": 256000,
       "verified_protocols": [
         "Cloudflare Workers AI native run",
