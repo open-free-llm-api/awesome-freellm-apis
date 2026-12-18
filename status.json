@@ -1,13 +1,13 @@
 {
-  "catalog_updated_at": "2026-12-17",
-  "generated_at": "2026-12-17",
+  "catalog_updated_at": "2026-12-18",
+  "generated_at": "2026-12-18",
   "dashboard_url": "https://freellm.net/free-llm-api-status",
   "summary": {
     "total_providers": 23,
     "operational": 23,
     "degraded": 0,
     "offline": 0,
-    "total_free_models": 301
+    "total_free_models": 303
   },
   "providers": [
     {
@@ -27,7 +27,7 @@
       "provider": "ModelScope",
       "slug": "modelscope",
       "status": "Operational",
-      "free_models_count": 33,
+      "free_models_count": 35,
       "max_context": 1000000,
       "verified_protocols": [
         "OpenAI Chat Completions",
