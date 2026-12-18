@@ -129,6 +129,7 @@ More ready-to-copy configs at <a href="https://freellm.net/config/" target="_bla
 
 > **All providers, base URLs, and API key links** are in the [Quick Reference](#quick-reference--base-urls--api-keys) below.
 
+To verify a DeepSeek model through an OpenAI-compatible provider, use the [DeepSeek API smoke test](code-examples/deepseek.md).
 
 ---
 
