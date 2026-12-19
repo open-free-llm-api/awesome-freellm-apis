@@ -156,6 +156,7 @@ These providers offer a **permanently free tier** — no credit card required fo
 | Aion Labs | 4 | No | 128K | Text, Reasoning | <a href="https://www.aionlabs.ai/app/api-keys/" target="_blank" rel="noopener">→</a> |
 | Gonka Broker | 4 | No | 400K | Multimodal | <a href="https://app.gonkabroker.com/signup" target="_blank" rel="noopener">→</a> |
 | Z AI (Zhipu AI) | 4 | No | 200K | Multimodal | <a href="https://open.bigmodel.cn/usercenter/apikeys" target="_blank" rel="noopener">→</a> |
+| aichat.fyi | 4 | No (zero signup) | 64K | Text, Reasoning | <a href="https://aichat.fyi" target="_blank" rel="noopener">→</a> |
 | Perch AI | 3 | No | 0 | Text | - |
 | Chutes.ai | 2 | No | 131K | Text, Reasoning | <a href="https://chutes.ai/" target="_blank" rel="noopener">→</a> |
 | Glhf.chat | 2 | No | 131K | Text | <a href="https://glhf.chat/" target="_blank" rel="noopener">→</a> |
@@ -196,6 +197,7 @@ Providers that periodically renew free credits.
 | Aion Labs | `https://api.aionlabs.ai/v1` | <a href="https://www.aionlabs.ai/app/api-keys/" target="_blank" rel="noopener">Get Key →</a> | No |
 | Gonka Broker | `https://proxy.gonkabroker.com/v1` | <a href="https://app.gonkabroker.com/signup" target="_blank" rel="noopener">Get Key →</a> | No |
 | Z AI (Zhipu AI) | `https://open.bigmodel.cn/api/paas/v4` | <a href="https://open.bigmodel.cn/usercenter/apikeys" target="_blank" rel="noopener">Get Key →</a> | No |
+| aichat.fyi | `https://aichat.fyi/v1` | <a href="https://aichat.fyi" target="_blank" rel="noopener">Zero-key / Proxy →</a> | No |
 | Perch AI | - | - | No |
 | Chutes.ai | `https://llm.chutes.ai/v1` | <a href="https://chutes.ai/" target="_blank" rel="noopener">Get Key →</a> | No |
 | Glhf.chat | `https://glhf.chat/api/openai/v1` | <a href="https://glhf.chat/" target="_blank" rel="noopener">Get Key →</a> | No |
@@ -287,6 +289,7 @@ Providers that periodically renew free credits.
 | <a href="https://gpt4all.io" target="_blank" rel="noopener">GPT4All</a> | Desktop app | CPU-only, no GPU required, open source |
 | <a href="https://jan.ai" target="_blank" rel="noopener">Jan.ai</a> | Desktop app | Privacy-focused, 100% offline ChatGPT alternative |
 | <a href="https://github.com/LostRuins/koboldcpp" target="_blank" rel="noopener">KoboldCpp</a> | Single executable | Optimized for creative writing, GGUF |
+| <a href="https://github.com/staccDOTsol/qwencoin" target="_blank" rel="noopener">Qwencoin</a> | CLI + Proxy | Local OpenAI/Anthropic/OpenRouter/Ollama proxy (`pip install qwencoin`) + zero-key `aichat.fyi` gateway |
 
 ---
 
