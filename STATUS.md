@@ -1,6 +1,6 @@
 # 🟢 Free LLM API Live Health & Status Report
 
-> **Catalog Data Updated:** 2026-12-19 · **Report Generated:** 2026-12-19 · Verified via [freellm.net](https://freellm.net)  
+> **Catalog Data Updated:** 2026-12-20 · **Report Generated:** 2026-12-20 · Verified via [freellm.net](https://freellm.net)  
 > **Interactive Web Dashboard:** [https://freellm.net/free-llm-api-status](https://freellm.net/free-llm-api-status)  
 > **Machine-Readable Snapshot:** [status.json](./status.json)
 
@@ -14,7 +14,7 @@
 | 🟢 **Operational** | **23** (100.0%) |
 | 🟡 **Degraded / Partial** | **0** |
 | 🔴 **Offline** | **0** |
-| **Total Free Models** | **304** |
+| **Total Free Models** | **305** |
 
 ---
 
@@ -28,7 +28,7 @@
 | **Cloudflare Workers AI** | 🟢 Operational | Cloudflare Workers AI native run, OpenAI Chat Completions | 25 | 256K | Edge AI inference — 10,000 neurons/day, 50+ models. |
 | **OpenCode Zen** | 🟢 Operational | OpenAI Chat Completions | 20 | 4M | OpenCode Zen provides no-card API access to coding and reasoning models for termin... |
 | **Kilo Code** | 🟢 Operational | OpenAI SDK-compatible (Chat Completions) | 18 | 1M | Coding-optimized API gateway — routes to the best coding model. |
-| **Google Gemini** | 🟢 Operational | Google Gemini native generateContent, OpenAI Chat Completions | 14 | 1M | Google AI Studio free tier — 1M context, native multimodal, no credit card. |
+| **Google Gemini** | 🟢 Operational | Google Gemini native generateContent, OpenAI Chat Completions | 15 | 1M | Google AI Studio free tier — 1M context, native multimodal, no credit card. |
 | **LLM7.io** | 🟢 Operational | OpenAI Chat Completions | 11 | 1M | Free OpenAI-compatible API hosting GPT-OSS, DeepSeek, Codestral &amp; Mistral. |
 | **Mistral AI** | 🟢 Operational | OpenAI Chat Completions | 10 | 256K | Monthly API credits — $10 observed on a Free account; metered pricing applies. |
 | **Cohere** | 🟢 Operational | OpenAI SDK-compatible (Chat Completions v2) | 10 | 256K | Command A, Aya, and embed models — 1,000 API calls/month. |
