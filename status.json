@@ -1,13 +1,13 @@
 {
-  "catalog_updated_at": "2026-12-19",
-  "generated_at": "2026-12-19",
+  "catalog_updated_at": "2026-12-20",
+  "generated_at": "2026-12-20",
   "dashboard_url": "https://freellm.net/free-llm-api-status",
   "summary": {
     "total_providers": 23,
     "operational": 23,
     "degraded": 0,
     "offline": 0,
-    "total_free_models": 304
+    "total_free_models": 305
   },
   "providers": [
     {
@@ -95,7 +95,7 @@
       "provider": "Google Gemini",
       "slug": "google-gemini",
       "status": "Operational",
-      "free_models_count": 14,
+      "free_models_count": 15,
       "max_context": 1048576,
       "verified_protocols": [
         "Google Gemini native generateContent",
