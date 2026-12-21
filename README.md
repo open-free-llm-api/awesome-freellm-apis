@@ -146,6 +146,7 @@ These providers offer a **permanently free tier** — no credit card required fo
 | Cloudflare Workers AI | 25 | No | 256K | Text, Vision, Reasoning | <a href="https://dash.cloudflare.com/profile/api-tokens" target="_blank" rel="noopener">→</a> |
 | OpenCode Zen | 20 | Registration | 4M | Multimodal | <a href="https://opencode.ai/auth" target="_blank" rel="noopener">→</a> |
 | Kilo Code | 18 | No | 1M | Multimodal | <a href="https://app.kilo.ai/profile" target="_blank" rel="noopener">→</a> |
+| [X-APIKEY](https://x-apikey.com/free-token) | 2 | No | 1M | Text, Reasoning | <a href="https://x-apikey.com/free-token" target="_blank" rel="noopener">→</a> |
 | Google Gemini | 15 | No | 1M | Multimodal | <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener">→</a> |
 | LLM7.io | 11 | No | 1M | Multimodal | <a href="https://token.llm7.io" target="_blank" rel="noopener">→</a> |
 | Mistral AI | 10 | No | 256K | Multimodal | <a href="https://console.mistral.ai/api-keys" target="_blank" rel="noopener">→</a> |
