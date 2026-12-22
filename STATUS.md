@@ -1,6 +1,6 @@
 # 🟢 Free LLM API Live Health & Status Report
 
-> **Catalog Data Updated:** 2026-12-21 · **Report Generated:** 2026-12-21 · Verified via [freellm.net](https://freellm.net)  
+> **Catalog Data Updated:** 2026-12-22 · **Report Generated:** 2026-12-22 · Verified via [freellm.net](https://freellm.net)  
 > **Interactive Web Dashboard:** [https://freellm.net/free-llm-api-status](https://freellm.net/free-llm-api-status)  
 > **Machine-Readable Snapshot:** [status.json](./status.json)
 
@@ -14,7 +14,7 @@
 | 🟢 **Operational** | **23** (100.0%) |
 | 🟡 **Degraded / Partial** | **0** |
 | 🔴 **Offline** | **0** |
-| **Total Free Models** | **305** |
+| **Total Free Models** | **303** |
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Provider | Status | Verified Protocols | Free Models | Max Context | Highlights |
 | :--- | :---: | :--- | :---: | :---: | :--- |
-| **NVIDIA NIM** | 🟢 Operational | OpenAI Chat Completions | 85 | 1M | 100+ open models from NVIDIA — no credit card, 40 RPM. |
+| **NVIDIA NIM** | 🟢 Operational | OpenAI Chat Completions | 83 | 1M | 100+ open models from NVIDIA — no credit card, 40 RPM. |
 | **ModelScope** | 🟢 Operational | OpenAI Chat Completions, OpenAI Responses | 35 | 1M | Alibaba ModelScope — Qwen3.5, DeepSeek at 2,000 RPD free. |
 | **OpenRouter** | 🟢 Operational | OpenAI Chat Completions, OpenAI Responses | 26 | 1M | Single API key for 300+ models from every major lab. |
 | **Cloudflare Workers AI** | 🟢 Operational | Cloudflare Workers AI native run, OpenAI Chat Completions | 25 | 256K | Edge AI inference — 10,000 neurons/day, 50+ models. |
