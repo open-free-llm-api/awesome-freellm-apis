@@ -1,7 +1,7 @@
 # 🟢 Free LLM API Live Health & Status Report
 
-> **Catalog Data Updated:** 2026-12-23 · **Report Generated:** 2026-12-23 · Verified via [freellm.net](https://freellm.net)  
-> **Interactive Web Dashboard:** [https://freellm.net/free-llm-api-status](https://freellm.net/free-llm-api-status)  
+> **Catalog Data Updated:** 2026-12-23 · **Report Generated:** 2026-12-23 · Verified via <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a>  
+> **Interactive Web Dashboard:** <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">https://freellm.net/free-llm-api-status</a>  
 > **Machine-Readable Snapshot:** [status.json](./status.json)
 
 ---
@@ -55,4 +55,4 @@
 3. **Daily Automatic Reconciliation**: Provider status is automatically refreshed daily alongside our model catalog.
 4. **Manual Review**: Free-tier policies, credit card requirements, and retiring endpoints are periodically reviewed by maintainers.
 
-For real-time latency graphs, rate limit comparison, and copyable client configs, visit [freellm.net/free-llm-api-status](https://freellm.net/free-llm-api-status).
+For real-time latency graphs, rate limit comparison, and copyable client configs, visit <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">freellm.net/free-llm-api-status</a>.
