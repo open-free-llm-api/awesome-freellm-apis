@@ -1,7 +1,7 @@
 <p align="center">
   <h1 align="center">awesome-free-llm-apis</h1>
   <!-- AUTO_STATS -->
-  <p align="center"><strong>21개 제공업체, 297+개의 무료 LLM API</strong> — 무료 모델을 검색, 비교, 설정하세요.</p>
+  <p align="center"><strong>21개 제공업체, 297+개의 무료 LLM API</strong> — 매일 자동 동기화, 3일마다 프로브 실측.</p>
 <!-- END_AUTO_STATS -->
 </p>
 
