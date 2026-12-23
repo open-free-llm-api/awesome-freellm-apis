@@ -19,11 +19,11 @@
 </p>
 
 <!-- AUTO_UPDATE_BADGE -->
-  <p align="center"><sub>🔄 Synced from <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> · Catalog data updated: 2026-12-23 · README generated: 2026-12-24 · <a href="./STATUS.md">🟢 Live Status</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">Dashboard →</a></sub></p>
+  <p align="center"><sub>🔄 Synced from <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> · Catalog data updated: 2026-12-23 · README generated: 2026-12-24 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 Live Status</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">Dashboard →</a></sub></p>
 <!-- END_AUTO_UPDATE_BADGE -->
 
 <p align="center">
-  <sub><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></sub>
+  <sub><a href="README.md" target="_blank" rel="noopener">English</a> · <a href="README.zh-CN.md" target="_blank" rel="noopener">简体中文</a> · <a href="README.zh-TW.md" target="_blank" rel="noopener">繁體中文</a> · <a href="README.ja.md" target="_blank" rel="noopener">日本語</a> · <a href="README.ko.md" target="_blank" rel="noopener">한국어</a></sub>
 </p>
 
 ---
@@ -76,7 +76,7 @@
 
 ## Top Free Models
 
-Weekly token usage tracked daily via [freellm.net](https://freellm.net).
+Weekly token usage tracked daily via <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a>.
 
 <!-- BEGIN_TOP_MODELS -->
 | Model | Provider | Context | Weekly Usage |
@@ -402,7 +402,7 @@ Base URL: `https://api.siliconflow.cn/v1`
 
 Skip hand-editing config files and swapping keys every time a free tier hits `429`.
 
-**Desktop (recommended — 1-click + auto failover):** **[OpenLapwing](https://openlapwing.org)** puts all your free keys behind one local endpoint (`127.0.0.1:8399`) with automatic `429` failover, lossless cross-protocol translation, and 1-click setup for **Claude Code, Codex, OpenCode, Pi, Antigravity CLI, Hermes & OpenClaw**.
+**Desktop (recommended — 1-click + auto failover):** **<a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a>** puts all your free keys behind one local endpoint (`127.0.0.1:8399`) with automatic `429` failover, lossless cross-protocol translation, and 1-click setup for **Claude Code, Codex, OpenCode, Pi, Antigravity CLI, Hermes & OpenClaw**.
 
 <p align="center">
   <a href="https://github.com/open-free-llm-api/openlapwing" target="_blank" rel="noopener">
@@ -418,13 +418,13 @@ Skip hand-editing config files and swapping keys every time a free tier hits `42
   <sub>MIT · Local SQLite · Official APIs only · No cloud proxy, no ban risk</sub>
 </p>
 
-**Manual config:** Copy snippets from [`code-examples/`](./code-examples) or generate one at **[freellm.net/config/](https://freellm.net/config/)** (Cursor, Claude Code, Codex, Aider, Cline, Open WebUI…).
+**Manual config:** Copy snippets from <a href="./code-examples" target="_blank" rel="noopener"><code>code-examples/</code></a> or generate one at **<a href="https://freellm.net/config/" target="_blank" rel="noopener">freellm.net/config/</a>** (Cursor, Claude Code, Codex, Aider, Cline, Open WebUI…).
 
 ---
 
 ## Contributing
 
-Found a missing free tier or outdated rate limit? Read [CONTRIBUTING.md](./CONTRIBUTING.md) and open an [issue](https://github.com/open-free-llm-api/awesome-freellm-apis/issues) or PR.
+Found a missing free tier or outdated rate limit? Read <a href="./CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a> and open an <a href="https://github.com/open-free-llm-api/awesome-freellm-apis/issues" target="_blank" rel="noopener">issue</a> or PR.
 
 <sub>Prefer 100% offline local models? Try <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>, <a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a>, or <a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noopener">llama.cpp</a>.</sub>
 

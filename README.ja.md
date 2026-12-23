@@ -19,11 +19,11 @@
 </p>
 
 <!-- AUTO_UPDATE_BADGE -->
-  <p align="center"><sub>🔄 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> から同期 · カタログデータ更新: 2026-12-23 · README 生成: 2026-12-24 · <a href="./STATUS.md">🟢 稼働状況</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">ダッシュボード →</a></sub></p>
+  <p align="center"><sub>🔄 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> から同期 · カタログデータ更新: 2026-12-23 · README 生成: 2026-12-24 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 稼働状況</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">ダッシュボード →</a></sub></p>
 <!-- END_AUTO_UPDATE_BADGE -->
 
 <p align="center">
-  <sub><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></sub>
+  <sub><a href="README.md" target="_blank" rel="noopener">English</a> · <a href="README.zh-CN.md" target="_blank" rel="noopener">简体中文</a> · <a href="README.zh-TW.md" target="_blank" rel="noopener">繁體中文</a> · <a href="README.ja.md" target="_blank" rel="noopener">日本語</a> · <a href="README.ko.md" target="_blank" rel="noopener">한국어</a></sub>
 </p>
 
 ---
@@ -76,7 +76,7 @@
 
 ## 人気無料モデル
 
-[freellm.net](https://freellm.net) の日次モニタリングによる週間トークン使用量ランキング。
+<a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> の日次モニタリングによる週間トークン使用量ランキング。
 
 <!-- BEGIN_TOP_MODELS -->
 | Model | Provider | Context | Weekly Usage |
@@ -402,7 +402,7 @@ Base URL: `https://api.siliconflow.cn/v1`
 
 複数の設定ファイルを手編集したり、`429` レート制限のたびにキーを入れ替える手間をなくしましょう。
 
-**デスクトップ推奨（ワンクリック + 自動フェイルオーバー）:** **[OpenLapwing](https://github.com/open-free-llm-api/openlapwing/blob/main/docs/i18n/README.ja.md)** はすべての無料キーをローカルエンドポイント（`127.0.0.1:8399`）に集約し、`429` 自動フェイルオーバーとプロトコル変換で **Claude Code・Codex・OpenCode・Pi・Antigravity CLI・Hermes・OpenClaw** にワンクリックで接続します。
+**デスクトップ推奨（ワンクリック + 自動フェイルオーバー）:** **<a href="https://github.com/open-free-llm-api/openlapwing/blob/main/docs/i18n/README.ja.md" target="_blank" rel="noopener">OpenLapwing</a>** はすべての無料キーをローカルエンドポイント（`127.0.0.1:8399`）に集約し、`429` 自動フェイルオーバーとプロトコル変換で **Claude Code・Codex・OpenCode・Pi・Antigravity CLI・Hermes・OpenClaw** にワンクリックで接続します。
 
 <p align="center">
   <a href="https://github.com/open-free-llm-api/openlapwing/blob/main/docs/i18n/README.ja.md" target="_blank" rel="noopener">
@@ -418,13 +418,13 @@ Base URL: `https://api.siliconflow.cn/v1`
   <sub>MIT · ローカル SQLite · 公式 API のみ · クラウド中継なし</sub>
 </p>
 
-**手動設定:** [`code-examples/`](./code-examples) のスニペットをコピーするか、**[freellm.net/config/](https://freellm.net/config/)** で設定を生成してください。
+**手動設定:** <a href="./code-examples" target="_blank" rel="noopener"><code>code-examples/</code></a> のスニペットをコピーするか、**<a href="https://freellm.net/config/" target="_blank" rel="noopener">freellm.net/config/</a>** で設定を生成してください。
 
 ---
 
 ## コントリビュート
 
-不足している無料枠や古いレート制限を見つけたら、[CONTRIBUTING.md](./CONTRIBUTING.md) を参照の上、[Issue](https://github.com/open-free-llm-api/awesome-freellm-apis/issues) または PR を送ってください。
+不足している無料枠や古いレート制限を見つけたら、<a href="./CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a> を参照の上、<a href="https://github.com/open-free-llm-api/awesome-freellm-apis/issues" target="_blank" rel="noopener">Issue</a> または PR を送ってください。
 
 <sub>完全オフラインのローカル実行には <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>、<a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a>、<a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noopener">llama.cpp</a> が便利です。</sub>
 

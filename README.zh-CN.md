@@ -19,11 +19,11 @@
 </p>
 
 <!-- AUTO_UPDATE_BADGE -->
-  <p align="center"><sub>🔄 同步自 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> · 目录数据更新: 2026-12-23 · README 生成: 2026-12-24 · <a href="./STATUS.md">🟢 服务状态</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">实时看板 →</a></sub></p>
+  <p align="center"><sub>🔄 同步自 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> · 目录数据更新: 2026-12-23 · README 生成: 2026-12-24 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 服务状态</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">实时看板 →</a></sub></p>
 <!-- END_AUTO_UPDATE_BADGE -->
 
 <p align="center">
-  <sub><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></sub>
+  <sub><a href="README.md" target="_blank" rel="noopener">English</a> · <a href="README.zh-CN.md" target="_blank" rel="noopener">简体中文</a> · <a href="README.zh-TW.md" target="_blank" rel="noopener">繁體中文</a> · <a href="README.ja.md" target="_blank" rel="noopener">日本語</a> · <a href="README.ko.md" target="_blank" rel="noopener">한국어</a></sub>
 </p>
 
 ---
@@ -76,7 +76,7 @@
 
 ## 热门免费模型
 
-基于 [freellm.net](https://freellm.net) 每日监控的周 Token 用量排行。
+基于 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> 每日监控的周 Token 用量排行。
 
 <!-- BEGIN_TOP_MODELS -->
 | Model | Provider | Context | Weekly Usage |
@@ -402,7 +402,7 @@ Base URL: `https://api.siliconflow.cn/v1`
 
 不想手改多份配置文件、每次遇 `429` 限流就手动换 Key？
 
-**桌面端推荐（一键接入 + 自动切换）：** **[OpenLapwing](https://github.com/open-free-llm-api/openlapwing/blob/main/README_ZH.md)** 将你的所有免费 Key 汇聚到本地入口（`127.0.0.1:8399`），支持 `429` 自动故障转移与跨协议无损转换，一键接入 **Claude Code、Codex、OpenCode、Pi、Antigravity CLI、Hermes、OpenClaw**。
+**桌面端推荐（一键接入 + 自动切换）：** **<a href="https://github.com/open-free-llm-api/openlapwing/blob/main/README_ZH.md" target="_blank" rel="noopener">OpenLapwing</a>** 将你的所有免费 Key 汇聚到本地入口（`127.0.0.1:8399`），支持 `429` 自动故障转移与跨协议无损转换，一键接入 **Claude Code、Codex、OpenCode、Pi、Antigravity CLI、Hermes、OpenClaw**。
 
 <p align="center">
   <a href="https://github.com/open-free-llm-api/openlapwing/blob/main/README_ZH.md" target="_blank" rel="noopener">
@@ -418,13 +418,13 @@ Base URL: `https://api.siliconflow.cn/v1`
   <sub>MIT 开源 · 本地 SQLite · 仅用官方 API · 无云端中转、无封号风险</sub>
 </p>
 
-**手动配置：** 直接复制 [`code-examples/`](./code-examples) 代码片段，或在 **[freellm.net/config/](https://freellm.net/config/)** 生成配置（支持 Cursor、Claude Code、Codex、Aider、Cline、Open WebUI 等）。
+**手动配置：** 直接复制 <a href="./code-examples" target="_blank" rel="noopener"><code>code-examples/</code></a> 代码片段，或在 **<a href="https://freellm.net/config/" target="_blank" rel="noopener">freellm.net/config/</a>** 生成配置（支持 Cursor、Claude Code、Codex、Aider、Cline、Open WebUI 等）。
 
 ---
 
 ## 参与贡献
 
-发现缺失的免费额度或过期的速率限制？请参阅 [CONTRIBUTING.md](./CONTRIBUTING.md)，欢迎提交 [Issue](https://github.com/open-free-llm-api/awesome-freellm-apis/issues) 或 PR。
+发现缺失的免费额度或过期的速率限制？请参阅 <a href="./CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a>，欢迎提交 <a href="https://github.com/open-free-llm-api/awesome-freellm-apis/issues" target="_blank" rel="noopener">Issue</a> 或 PR。
 
 <sub>需要 100% 离线本地模型？可试试 <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>、<a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a> 或 <a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noopener">llama.cpp</a>。</sub>
 
