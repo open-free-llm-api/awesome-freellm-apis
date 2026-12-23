@@ -19,7 +19,7 @@ API Key:   gsk_your_groq_api_key
 Models:    openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b
 ```
 
-Get key: [console.groq.com/keys](https://console.groq.com/keys).
+Get key: <a href="https://console.groq.com/keys" target="_blank" rel="noopener">console.groq.com/keys</a>.
 
 ### OpenRouter (`:free` models)
 
@@ -29,7 +29,7 @@ API Key:   sk-or-v1-your_openrouter_key
 Models:    nvidia/nemotron-3.5-super-vl:free, nvidia/nemotron-3-ultra-550b-a55b:free
 ```
 
-Get key: [openrouter.ai/workspaces/default/keys](https://openrouter.ai/workspaces/default/keys) (50 RPD free; 1,000 RPD after one-time $10 credit).
+Get key: <a href="https://openrouter.ai/workspaces/default/keys" target="_blank" rel="noopener">openrouter.ai/workspaces/default/keys</a> (50 RPD free; 1,000 RPD after one-time $10 credit).
 
 ### NVIDIA NIM (phone verification, no card)
 
@@ -39,7 +39,7 @@ API Key:   nvapi-your_nvidia_key
 Models:    See Provider Details in README.md for current top IDs
 ```
 
-Get key: [build.nvidia.com/settings/api-keys](https://build.nvidia.com/settings/api-keys).
+Get key: <a href="https://build.nvidia.com/settings/api-keys" target="_blank" rel="noopener">build.nvidia.com/settings/api-keys</a>.
 
 ### Cloudflare Workers AI (no credit card, 10K neurons/day)
 
@@ -49,4 +49,4 @@ API Key:   your_cloudflare_api_token
 Models:    @cf/meta/llama-3.3-70b-instruct-fp8-fast, @cf/openai/gpt-oss-120b
 ```
 
-More tool configs at **[freellm.net/config/#cursor](https://freellm.net/config/#cursor)**.
+More tool configs at **<a href="https://freellm.net/config/#cursor" target="_blank" rel="noopener">freellm.net/config/#cursor</a>**.
