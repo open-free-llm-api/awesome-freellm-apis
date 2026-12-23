@@ -1,7 +1,7 @@
 <p align="center">
   <h1 align="center">awesome-free-llm-apis</h1>
   <!-- AUTO_STATS -->
-  <p align="center"><strong>297+ 免費大模型 API，來自 21 個提供商</strong> — 一站式發現、對比、配置免費模型。</p>
+  <p align="center"><strong>297+ 免費大模型 API，來自 21 個提供商</strong> — 每日自動同步，每 3 天探針實測。</p>
 <!-- END_AUTO_STATS -->
 </p>
 
