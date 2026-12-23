@@ -19,7 +19,7 @@
 </p>
 
 <!-- AUTO_UPDATE_BADGE -->
-  <p align="center"><sub>🔄 Synced from <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> · Catalog data updated: 2026-12-23 · README generated: 2026-12-24 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 Live Status</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">Dashboard →</a></sub></p>
+  <p align="center"><sub>🔄 Synced from <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> · Catalog data updated: 2026-12-23 · README generated: 2026-12-23 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 Live Status</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">Dashboard →</a></sub></p>
 <!-- END_AUTO_UPDATE_BADGE -->
 
 <p align="center">

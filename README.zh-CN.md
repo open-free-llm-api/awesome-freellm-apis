@@ -19,7 +19,7 @@
 </p>
 
 <!-- AUTO_UPDATE_BADGE -->
-  <p align="center"><sub>🔄 同步自 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> · 目录数据更新: 2026-12-23 · README 生成: 2026-12-24 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 服务状态</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">实时看板 →</a></sub></p>
+  <p align="center"><sub>🔄 同步自 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> · 目录数据更新: 2026-12-23 · README 生成: 2026-12-23 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 服务状态</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">实时看板 →</a></sub></p>
 <!-- END_AUTO_UPDATE_BADGE -->
 
 <p align="center">

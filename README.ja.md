@@ -19,7 +19,7 @@
 </p>
 
 <!-- AUTO_UPDATE_BADGE -->
-  <p align="center"><sub>🔄 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> から同期 · カタログデータ更新: 2026-12-23 · README 生成: 2026-12-24 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 稼働状況</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">ダッシュボード →</a></sub></p>
+  <p align="center"><sub>🔄 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> から同期 · カタログデータ更新: 2026-12-23 · README 生成: 2026-12-23 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 稼働状況</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">ダッシュボード →</a></sub></p>
 <!-- END_AUTO_UPDATE_BADGE -->
 
 <p align="center">
