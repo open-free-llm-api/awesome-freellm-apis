@@ -61,6 +61,7 @@
 | [Aion Labs](#aion-labs) | 4 | No card | 128K | Text, Reason | <a href="https://www.aionlabs.ai/app/api-keys/" target="_blank" rel="noopener">Get Key →</a> |
 | [Gonka Broker](#gonka-broker) | 4 | No card | 400K | Text, Img, Vid, PDF | <a href="https://app.gonkabroker.com/signup" target="_blank" rel="noopener">Get Key →</a> |
 | [Z AI (Zhipu AI)](#z-ai-zhipu-ai) | 4 | Phone verify | 200K | Text, Img, Vid | <a href="https://open.bigmodel.cn/usercenter/apikeys" target="_blank" rel="noopener">Get Key →</a> |
+| [aichat.fyi](https://aichat.fyi) | 4 | No signup | 64K | Text, Reason | <a href="https://aichat.fyi" target="_blank" rel="noopener">Get Key →</a> |
 | [Chutes.ai](#chutesai) | 2 | No card | 131K | Text, Reason | <a href="https://chutes.ai/" target="_blank" rel="noopener">Get Key →</a> |
 | [Glhf.chat](#glhfchat) | 2 | No card | 131K | Text | <a href="https://glhf.chat/" target="_blank" rel="noopener">Get Key →</a> |
 | [Grok (xAI)](#grok-xai) | 2 | Card required | 131K | Text | <a href="https://console.x.ai/" target="_blank" rel="noopener">Get Key →</a> |
@@ -70,6 +71,7 @@
 <sub>*OpenRouter: 50 RPD free; one-time $10 lifetime credit unlocks 1,000 RPD. †Mistral AI: monthly API credits, metered pricing. RPM = req/min · RPD = req/day · TPM = tokens/min · TPD = tokens/day.</sub>
 
 <sub>Non-API free tiers (web / CLI / IDE only): Cline · Perch AI</sub>
+| aichat.fyi | `https://aichat.fyi/v1` | <a href="https://aichat.fyi" target="_blank" rel="noopener">Zero-key / Proxy →</a> | No signup |
 <!-- END_PROVIDER_DIRECTORY -->
 
 ---
@@ -440,6 +442,8 @@ Skip hand-editing config files and swapping keys every time a free tier hits `42
 Found a missing free tier or outdated rate limit? Read <a href="./CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a> and open an <a href="https://github.com/open-free-llm-api/awesome-freellm-apis/issues" target="_blank" rel="noopener">issue</a> or PR.
 
 <sub>Prefer 100% offline local models? Try <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>, <a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a>, or <a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noopener">llama.cpp</a>.</sub>
+
+<sub>Local proxy: <a href="https://github.com/staccDOTsol/qwencoin" target="_blank" rel="noopener">Qwencoin</a> (`pip install qwencoin`) — OpenAI/Anthropic/OpenRouter/Ollama proxy + zero-key `aichat.fyi` gateway.</sub>
 
 ## Links
 
