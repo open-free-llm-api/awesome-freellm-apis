@@ -419,7 +419,7 @@ Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.sili
 
 <p align="center">
   <a href="https://github.com/open-free-llm-api/openlapwing/blob/main/docs/i18n/README.ja.md" target="_blank" rel="noopener">
-    <img src="https://raw.githubusercontent.com/open-free-llm-api/openlapwing/main/assets/screenshots/routes-en.png" width="680" alt="OpenLapwing によるワンクリック設定と 429 自動フェイルオーバー" />
+    <img src="https://raw.githubusercontent.com/open-free-llm-api/openlapwing/main/assets/screenshots/overview-en.png" width="680" alt="OpenLapwing 概要ダッシュボード — ワンクリック設定と 429 自動フェイルオーバー" />
   </a>
 </p>
 
