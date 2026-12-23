@@ -419,7 +419,7 @@ Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.sili
 
 <p align="center">
   <a href="https://github.com/open-free-llm-api/openlapwing/blob/main/docs/i18n/README.zh-TW.md" target="_blank" rel="noopener">
-    <img src="https://raw.githubusercontent.com/open-free-llm-api/openlapwing/main/assets/screenshots/routes-zh.png" width="680" alt="使用 OpenLapwing 一鍵配置與 429 自動故障轉移" />
+    <img src="https://raw.githubusercontent.com/open-free-llm-api/openlapwing/main/assets/screenshots/overview-zh.png" width="680" alt="OpenLapwing 概覽面板 — 一鍵配置與 429 自動故障轉移" />
   </a>
 </p>
 

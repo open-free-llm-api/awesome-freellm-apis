@@ -419,7 +419,7 @@ Skip hand-editing config files and swapping keys every time a free tier hits `42
 
 <p align="center">
   <a href="https://github.com/open-free-llm-api/openlapwing" target="_blank" rel="noopener">
-    <img src="https://raw.githubusercontent.com/open-free-llm-api/openlapwing/main/assets/screenshots/routes-en.png" width="680" alt="One-click setup and automatic 429 failover with OpenLapwing" />
+    <img src="https://raw.githubusercontent.com/open-free-llm-api/openlapwing/main/assets/screenshots/overview-en.png" width="680" alt="OpenLapwing Overview Dashboard — one-click setup and automatic 429 failover" />
   </a>
 </p>
 
