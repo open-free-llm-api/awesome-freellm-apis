@@ -415,7 +415,7 @@ Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.sili
 
 複数の設定ファイルを手編集したり、`429` レート制限のたびにキーを入れ替える手間をなくしましょう。
 
-**デスクトップ推奨（ワンクリック + 自動フェイルオーバー）:** **<a href="https://github.com/open-free-llm-api/openlapwing/blob/main/docs/i18n/README.ja.md" target="_blank" rel="noopener">OpenLapwing</a>** はすべての無料キーをローカルエンドポイント（`127.0.0.1:8399`）に集約し、`429` 自動フェイルオーバーとプロトコル変換で **Claude Code・Codex・OpenCode・Pi・Antigravity CLI・Hermes・OpenClaw** にワンクリックで接続します。
+**デスクトップ推奨（ワンクリック + 自動フェイルオーバー）:** **<a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a>**（<a href="https://github.com/open-free-llm-api/openlapwing/blob/main/docs/i18n/README.ja.md" target="_blank" rel="noopener">GitHub</a>）はすべての無料キーをローカルエンドポイント（`127.0.0.1:8399`）に集約し、`429` 自動フェイルオーバーとプロトコル変換で **Claude Code・Codex・OpenCode・Pi・Antigravity CLI・Hermes・OpenClaw** にワンクリックで接続します。
 
 <p align="center">
   <a href="https://github.com/open-free-llm-api/openlapwing/blob/main/docs/i18n/README.ja.md" target="_blank" rel="noopener">

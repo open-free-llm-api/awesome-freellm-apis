@@ -415,7 +415,7 @@ Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.sili
 
 설정 파일을 직접 수정하고 `429` 한도에 걸릴 때마다 키를 바꿀 필요가 없습니다.
 
-**데스크톱 추천(원클릭 + 자동 전환):** **<a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a>** 은 모든 무료 API 키를 로컬 엔드포인트(`127.0.0.1:8399`)로 통합해 `429` 자동 페일오버와 프로토콜 변환을 제공하며, **Claude Code, Codex, OpenCode, Pi, Antigravity CLI, Hermes, OpenClaw**를 원클릭으로 연결합니다.
+**데스크톱 추천(원클릭 + 자동 전환):** **<a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a>** (<a href="https://github.com/open-free-llm-api/openlapwing" target="_blank" rel="noopener">GitHub</a>) 은 모든 무료 API 키를 로컬 엔드포인트(`127.0.0.1:8399`)로 통합해 `429` 자동 페일오버와 프로토콜 변환을 제공하며, **Claude Code, Codex, OpenCode, Pi, Antigravity CLI, Hermes, OpenClaw**를 원클릭으로 연결합니다.
 
 <p align="center">
   <a href="https://github.com/open-free-llm-api/openlapwing" target="_blank" rel="noopener">
