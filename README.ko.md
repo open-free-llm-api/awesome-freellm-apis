@@ -43,29 +43,29 @@
 <!-- END_AUTO_DIRECTORY_HEADING -->
 
 <!-- BEGIN_PROVIDER_DIRECTORY -->
-| Provider | Models | Access | Max Ctx | Modalities | Key |
+| Provider | Models | Access | Max Ctx | Modalities | API Key |
 | :--- | :---: | :--- | :---: | :--- | :---: |
-| [NVIDIA NIM](#nvidia-nim) | 83 | Phone verify | 1M | Multimodal | <a href="https://build.nvidia.com/settings/api-keys" target="_blank" rel="noopener">→</a> |
-| [ModelScope](#modelscope) | 35 | No card | 1M | Multimodal | <a href="https://modelscope.cn/my/myaccesstoken" target="_blank" rel="noopener">→</a> |
-| [OpenRouter](#openrouter) | 27 | Free* | 1M | Multimodal | <a href="https://openrouter.ai/workspaces/default/keys" target="_blank" rel="noopener">→</a> |
-| [Cloudflare Workers AI](#cloudflare-workers-ai) | 25 | No card | 256K | Text, Vision, Reasoning | <a href="https://dash.cloudflare.com/profile/api-tokens" target="_blank" rel="noopener">→</a> |
-| [OpenCode Zen](#opencode-zen) | 20 | No card | 4M | Multimodal | <a href="https://opencode.ai/auth" target="_blank" rel="noopener">→</a> |
-| [Kilo Code](#kilo-code) | 16 | No card | 1M | Multimodal | <a href="https://app.kilo.ai/profile" target="_blank" rel="noopener">→</a> |
-| [Google Gemini](#google-gemini) | 15 | No card | 1M | Multimodal | <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener">→</a> |
-| [LLM7.io](#llm7io) | 11 | No card | 1M | Multimodal | <a href="https://token.llm7.io" target="_blank" rel="noopener">→</a> |
-| [Cohere](#cohere) | 10 | No card | 256K | Text, Vision | <a href="https://dashboard.cohere.com/api-keys" target="_blank" rel="noopener">→</a> |
-| [Mistral AI](#mistral-ai) | 10 | Credits† | 256K | Multimodal | <a href="https://console.mistral.ai/api-keys" target="_blank" rel="noopener">→</a> |
-| [Groq](#groq) | 9 | No card | 131K | Multimodal | <a href="https://console.groq.com/keys" target="_blank" rel="noopener">→</a> |
-| [OVHcloud AI Endpoints](#ovhcloud-ai-endpoints) | 8 | No card | 262K | Multimodal | <a href="https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/" target="_blank" rel="noopener">→</a> |
-| [Agnes AI](#agnes-ai) | 6 | No card | 256K | Multimodal | <a href="https://platform.agnes-ai.com/settings/apiKeys" target="_blank" rel="noopener">→</a> |
-| [Aion Labs](#aion-labs) | 4 | No card | 128K | Text, Reasoning | <a href="https://www.aionlabs.ai/app/api-keys/" target="_blank" rel="noopener">→</a> |
-| [Gonka Broker](#gonka-broker) | 4 | No card | 400K | Multimodal | <a href="https://app.gonkabroker.com/signup" target="_blank" rel="noopener">→</a> |
-| [Z AI (Zhipu AI)](#z-ai-zhipu-ai) | 4 | Phone verify | 200K | Multimodal | <a href="https://open.bigmodel.cn/usercenter/apikeys" target="_blank" rel="noopener">→</a> |
-| [Chutes.ai](#chutesai) | 2 | No card | 131K | Text, Reasoning | <a href="https://chutes.ai/" target="_blank" rel="noopener">→</a> |
-| [Glhf.chat](#glhfchat) | 2 | No card | 131K | Text | <a href="https://glhf.chat/" target="_blank" rel="noopener">→</a> |
-| [Grok (xAI)](#grok-xai) | 2 | Card required | 131K | Text | <a href="https://console.x.ai/" target="_blank" rel="noopener">→</a> |
-| [Ollama Cloud](#ollama-cloud) | 2 | No card | 1M | Multimodal | <a href="https://ollama.com/settings/keys" target="_blank" rel="noopener">→</a> |
-| [SiliconFlow](#siliconflow) | 2 | Phone verify | — | Text | <a href="https://cloud.siliconflow.cn/account/ak" target="_blank" rel="noopener">→</a> |
+| [NVIDIA NIM](#nvidia-nim) | 83 | Phone verify | 1M | Text, Img, Aud, Vid, Embed | <a href="https://build.nvidia.com/settings/api-keys" target="_blank" rel="noopener">Get Key →</a> |
+| [ModelScope](#modelscope) | 35 | No card | 1M | Text, Img, Vid | <a href="https://modelscope.cn/my/myaccesstoken" target="_blank" rel="noopener">Get Key →</a> |
+| [OpenRouter](#openrouter) | 27 | Free* | 1M | Text, Img, Aud, Vid, PDF | <a href="https://openrouter.ai/workspaces/default/keys" target="_blank" rel="noopener">Get Key →</a> |
+| [Cloudflare Workers AI](#cloudflare-workers-ai) | 25 | No card | 256K | Text, Img | <a href="https://dash.cloudflare.com/profile/api-tokens" target="_blank" rel="noopener">Get Key →</a> |
+| [OpenCode Zen](#opencode-zen) | 20 | No card | 4M | Text, Img, Vid | <a href="https://opencode.ai/auth" target="_blank" rel="noopener">Get Key →</a> |
+| [Kilo Code](#kilo-code) | 16 | No card | 1M | Text, Img, Aud, Vid | <a href="https://app.kilo.ai/profile" target="_blank" rel="noopener">Get Key →</a> |
+| [Google Gemini](#google-gemini) | 15 | No card | 1M | Text, Img, Aud, Vid, PDF | <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener">Get Key →</a> |
+| [LLM7.io](#llm7io) | 11 | No card | 1M | Text, Img, Vid, PDF | <a href="https://token.llm7.io" target="_blank" rel="noopener">Get Key →</a> |
+| [Cohere](#cohere) | 10 | No card | 256K | Text, Img | <a href="https://dashboard.cohere.com/api-keys" target="_blank" rel="noopener">Get Key →</a> |
+| [Mistral AI](#mistral-ai) | 10 | Credits† | 256K | Text, Img, PDF | <a href="https://console.mistral.ai/api-keys" target="_blank" rel="noopener">Get Key →</a> |
+| [Groq](#groq) | 9 | No card | 131K | Text, Img, Aud, Vid | <a href="https://console.groq.com/keys" target="_blank" rel="noopener">Get Key →</a> |
+| [OVHcloud AI Endpoints](#ovhcloud-ai-endpoints) | 8 | No card | 262K | Text, Img, Vid | <a href="https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/" target="_blank" rel="noopener">Get Key →</a> |
+| [Agnes AI](#agnes-ai) | 6 | No card | 256K | Text, Img, Vid | <a href="https://platform.agnes-ai.com/settings/apiKeys" target="_blank" rel="noopener">Get Key →</a> |
+| [Aion Labs](#aion-labs) | 4 | No card | 128K | Text, Reason | <a href="https://www.aionlabs.ai/app/api-keys/" target="_blank" rel="noopener">Get Key →</a> |
+| [Gonka Broker](#gonka-broker) | 4 | No card | 400K | Text, Img, Vid, PDF | <a href="https://app.gonkabroker.com/signup" target="_blank" rel="noopener">Get Key →</a> |
+| [Z AI (Zhipu AI)](#z-ai-zhipu-ai) | 4 | Phone verify | 200K | Text, Img, Vid | <a href="https://open.bigmodel.cn/usercenter/apikeys" target="_blank" rel="noopener">Get Key →</a> |
+| [Chutes.ai](#chutesai) | 2 | No card | 131K | Text, Reason | <a href="https://chutes.ai/" target="_blank" rel="noopener">Get Key →</a> |
+| [Glhf.chat](#glhfchat) | 2 | No card | 131K | Text | <a href="https://glhf.chat/" target="_blank" rel="noopener">Get Key →</a> |
+| [Grok (xAI)](#grok-xai) | 2 | Card required | 131K | Text | <a href="https://console.x.ai/" target="_blank" rel="noopener">Get Key →</a> |
+| [Ollama Cloud](#ollama-cloud) | 2 | No card | 1M | Text, Img, Vid | <a href="https://ollama.com/settings/keys" target="_blank" rel="noopener">Get Key →</a> |
+| [SiliconFlow](#siliconflow) | 2 | Phone verify | — | Text | <a href="https://cloud.siliconflow.cn/account/ak" target="_blank" rel="noopener">Get Key →</a> |
 
 <sub>*OpenRouter: 무료 50 RPD, $10 일회성 충전 시 1,000 RPD. †Mistral AI: 월간 API 크레딧(종량제). RPM = 분당 요청 · RPD = 일일 요청 · TPM = 분당 토큰 · TPD = 일일 토큰.</sub>
 
@@ -112,11 +112,11 @@ Base URL: `https://generativelanguage.googleapis.com/v1beta` · <strong><a href=
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
-| <a href="https://freellm.net/models/google-gemini/gemini-helium/" target="_blank" rel="noopener"><code>gemini-helium</code></a> | 1M | 65K | Multimodal | Varies by model and account |
-| <a href="https://freellm.net/models/google-gemini/gemini-4-hydrogen/" target="_blank" rel="noopener"><code>gemini-4-hydrogen</code></a> | 1M | 65K | Multimodal | Varies by model and account |
-| <a href="https://freellm.net/models/google-gemini/gemini-3-8-flash/" target="_blank" rel="noopener"><code>gemini-3.8-flash</code></a> | 1M | 65K | Multimodal | - |
-| <a href="https://freellm.net/models/google-gemini/gemini-3-7-flash/" target="_blank" rel="noopener"><code>gemini-3.7-flash</code></a> | 1M | 65K | Multimodal | - |
-| <a href="https://freellm.net/models/google-gemini/gemini-3-6-flash/" target="_blank" rel="noopener"><code>gemini-3.6-flash</code></a> | 1M | 65K | Multimodal | - |
+| <a href="https://freellm.net/models/google-gemini/gemini-helium/" target="_blank" rel="noopener"><code>gemini-helium</code></a> | 1M | 65K | Text, Img, Aud, Vid, PDF | Varies by model and account |
+| <a href="https://freellm.net/models/google-gemini/gemini-4-hydrogen/" target="_blank" rel="noopener"><code>gemini-4-hydrogen</code></a> | 1M | 65K | Text, Img, Aud, Vid, PDF | Varies by model and account |
+| <a href="https://freellm.net/models/google-gemini/gemini-3-8-flash/" target="_blank" rel="noopener"><code>gemini-3.8-flash</code></a> | 1M | 65K | Text, Img, Aud, Vid, PDF | - |
+| <a href="https://freellm.net/models/google-gemini/gemini-3-7-flash/" target="_blank" rel="noopener"><code>gemini-3.7-flash</code></a> | 1M | 65K | Text, Img, Aud, Vid, PDF | - |
+| <a href="https://freellm.net/models/google-gemini/gemini-3-6-flash/" target="_blank" rel="noopener"><code>gemini-3.6-flash</code></a> | 1M | 65K | Text, Img, Aud, Vid, PDF | - |
 
 <sub>외 10개 모델 → <a href="https://freellm.net/providers/google-gemini" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
@@ -144,9 +144,9 @@ Base URL: `https://api.aionlabs.ai/v1` · <strong><a href="https://www.aionlabs.
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
-| <a href="https://freellm.net/models/aion-labs/aion-labs-aion-3-0-mini/" target="_blank" rel="noopener"><code>aion-labs/aion-3.0-mini</code></a> | 128K | 32K | Text, Reasoning | 15 RPM, 20K TPD |
-| <a href="https://freellm.net/models/aion-labs/aion-labs-aion-3-0/" target="_blank" rel="noopener"><code>aion-labs/aion-3.0</code></a> | 128K | 32K | Text, Reasoning | 15 RPM, 20K TPD |
-| <a href="https://freellm.net/models/aion-labs/aion-labs-aion-2-0/" target="_blank" rel="noopener"><code>aion-labs/aion-2.0</code></a> | 128K | 32K | Text, Reasoning | 15 RPM, 20K TPD |
+| <a href="https://freellm.net/models/aion-labs/aion-labs-aion-3-0-mini/" target="_blank" rel="noopener"><code>aion-labs/aion-3.0-mini</code></a> | 128K | 32K | Text, Reason | 15 RPM, 20K TPD |
+| <a href="https://freellm.net/models/aion-labs/aion-labs-aion-3-0/" target="_blank" rel="noopener"><code>aion-labs/aion-3.0</code></a> | 128K | 32K | Text, Reason | 15 RPM, 20K TPD |
+| <a href="https://freellm.net/models/aion-labs/aion-labs-aion-2-0/" target="_blank" rel="noopener"><code>aion-labs/aion-2.0</code></a> | 128K | 32K | Text, Reason | 15 RPM, 20K TPD |
 | <a href="https://freellm.net/models/aion-labs/aion-labs-aion-rp-llama-3-1-8b/" target="_blank" rel="noopener"><code>aion-labs/aion-rp-llama-3.1-8b</code></a> | 32K | 32K | Text | 15 RPM, 20K TPD |
 
 #### <a href="https://freellm.net/providers/z-ai-zhipu-ai" target="_blank" rel="noopener">Z AI (Zhipu AI)</a>
@@ -157,10 +157,10 @@ Base URL: `https://open.bigmodel.cn/api/paas/v4` · <strong><a href="https://ope
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
-| <a href="https://freellm.net/models/z-ai-zhipu-ai/glm-4-7-flash/" target="_blank" rel="noopener"><code>glm-4.7-flash</code></a> | 200K | 128K | Text, Reasoning | 1 concurrent request |
-| <a href="https://freellm.net/models/z-ai-zhipu-ai/glm-4-6v-flash/" target="_blank" rel="noopener"><code>glm-4.6v-flash</code></a> | 128K | 32K | Multimodal | 1 concurrent request |
-| <a href="https://freellm.net/models/z-ai-zhipu-ai/glm-4-5-air/" target="_blank" rel="noopener"><code>glm-4.5-air</code></a> | 131K | 98K | Text, Reasoning | - |
-| <a href="https://freellm.net/models/z-ai-zhipu-ai/glm-4-5-flash/" target="_blank" rel="noopener"><code>glm-4.5-flash</code></a> | 128K | 96K | Text, Reasoning | 1 concurrent request |
+| <a href="https://freellm.net/models/z-ai-zhipu-ai/glm-4-7-flash/" target="_blank" rel="noopener"><code>glm-4.7-flash</code></a> | 200K | 128K | Text, Reason | 1 concurrent request |
+| <a href="https://freellm.net/models/z-ai-zhipu-ai/glm-4-6v-flash/" target="_blank" rel="noopener"><code>glm-4.6v-flash</code></a> | 128K | 32K | Text, Img, Vid | 1 concurrent request |
+| <a href="https://freellm.net/models/z-ai-zhipu-ai/glm-4-5-air/" target="_blank" rel="noopener"><code>glm-4.5-air</code></a> | 131K | 98K | Text, Reason | - |
+| <a href="https://freellm.net/models/z-ai-zhipu-ai/glm-4-5-flash/" target="_blank" rel="noopener"><code>glm-4.5-flash</code></a> | 128K | 96K | Text, Reason | 1 concurrent request |
 
 #### <a href="https://freellm.net/providers/grok-xai" target="_blank" rel="noopener">Grok (xAI)</a>
 
@@ -185,11 +185,11 @@ Base URL: `https://integrate.api.nvidia.com/v1` · <strong><a href="https://buil
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
-| <a href="https://freellm.net/models/nvidia-nim/z-ai-glm-5-3-flash/" target="_blank" rel="noopener"><code>z-ai/glm-5.3-flash</code></a> | 1M | 943K | Multimodal | Up to 40 RPM |
-| <a href="https://freellm.net/models/nvidia-nim/poolside-laguna-xs-2-1/" target="_blank" rel="noopener"><code>poolside/laguna-xs-2.1</code></a> | 262K | 32K | Text, Reasoning | Up to 40 RPM |
-| <a href="https://freellm.net/models/nvidia-nim/moonshotai-kimi-k3-1-pro/" target="_blank" rel="noopener"><code>moonshotai/kimi-k3.1-pro</code></a> | 1M | 943K | Multimodal | Up to 40 RPM |
-| <a href="https://freellm.net/models/nvidia-nim/nvidia-nemotron-3-5-embed-8b/" target="_blank" rel="noopener"><code>nvidia/nemotron-3.5-embed-8b</code></a> | 131K | 8K | Embedding | Up to 40 RPM |
-| <a href="https://freellm.net/models/nvidia-nim/nvidia-llama-nemotron-embed-vl-1b-v2/" target="_blank" rel="noopener"><code>nvidia/llama-nemotron-embed-vl-1b-v2</code></a> | 131K | 8K | Text, Vision | Up to 40 RPM |
+| <a href="https://freellm.net/models/nvidia-nim/z-ai-glm-5-3-flash/" target="_blank" rel="noopener"><code>z-ai/glm-5.3-flash</code></a> | 1M | 943K | Text, Img, Vid, PDF | Up to 40 RPM |
+| <a href="https://freellm.net/models/nvidia-nim/poolside-laguna-xs-2-1/" target="_blank" rel="noopener"><code>poolside/laguna-xs-2.1</code></a> | 262K | 32K | Text, Reason | Up to 40 RPM |
+| <a href="https://freellm.net/models/nvidia-nim/moonshotai-kimi-k3-1-pro/" target="_blank" rel="noopener"><code>moonshotai/kimi-k3.1-pro</code></a> | 1M | 943K | Text, Img, Vid | Up to 40 RPM |
+| <a href="https://freellm.net/models/nvidia-nim/nvidia-nemotron-3-5-embed-8b/" target="_blank" rel="noopener"><code>nvidia/nemotron-3.5-embed-8b</code></a> | 131K | 8K | Embed | Up to 40 RPM |
+| <a href="https://freellm.net/models/nvidia-nim/nvidia-llama-nemotron-embed-vl-1b-v2/" target="_blank" rel="noopener"><code>nvidia/llama-nemotron-embed-vl-1b-v2</code></a> | 131K | 8K | Text, Img, Embed | Up to 40 RPM |
 
 <sub>외 78개 모델 → <a href="https://freellm.net/providers/nvidia-nim" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
@@ -217,11 +217,11 @@ Base URL: `https://openrouter.ai/api/v1` · <strong><a href="https://openrouter.
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
-| <a href="https://freellm.net/models/openrouter/stealth-crouton-alpha/" target="_blank" rel="noopener"><code>stealth/crouton-alpha</code></a> | 1M | 943K | Multimodal | See provider |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3.5-super-vl/" target="_blank" rel="noopener"><code>nvidia/nemotron-3.5-super-vl:free</code></a> | 1M | 131K | Multimodal | See provider |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-ultra-550b-a55b/" target="_blank" rel="noopener"><code>nvidia/nemotron-3-ultra-550b-a55b:free</code></a> | 1M | 65K | Text, Reasoning | See provider |
-| <a href="https://freellm.net/models/openrouter/dots-studio-dots-3-note-preview/" target="_blank" rel="noopener"><code>dots-studio/dots-3-note-preview:free</code></a> | 512K | 460K | Text, Vision, Reasoning | See provider |
-| <a href="https://freellm.net/models/openrouter/stealth-tinsel-alpha/" target="_blank" rel="noopener"><code>stealth/tinsel-alpha</code></a> | 1M | 943K | Multimodal | See provider |
+| <a href="https://freellm.net/models/openrouter/stealth-crouton-alpha/" target="_blank" rel="noopener"><code>stealth/crouton-alpha</code></a> | 1M | 943K | Text, Img, Aud, Vid, PDF | See provider |
+| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3.5-super-vl/" target="_blank" rel="noopener"><code>nvidia/nemotron-3.5-super-vl:free</code></a> | 1M | 131K | Text, Img, Vid | See provider |
+| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-ultra-550b-a55b/" target="_blank" rel="noopener"><code>nvidia/nemotron-3-ultra-550b-a55b:free</code></a> | 1M | 65K | Text, Reason | See provider |
+| <a href="https://freellm.net/models/openrouter/dots-studio-dots-3-note-preview/" target="_blank" rel="noopener"><code>dots-studio/dots-3-note-preview:free</code></a> | 512K | 460K | Text, Img | See provider |
+| <a href="https://freellm.net/models/openrouter/stealth-tinsel-alpha/" target="_blank" rel="noopener"><code>stealth/tinsel-alpha</code></a> | 1M | 943K | Text, Img, Aud, Vid, PDF | See provider |
 
 <sub>외 22개 모델 → <a href="https://freellm.net/providers/openrouter" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
@@ -265,11 +265,11 @@ Base URL: `https://api.kilo.ai/api/gateway` · <strong><a href="https://app.kilo
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
-| <a href="https://freellm.net/models/kilo-code/recursive-flint-v1-0-free/" target="_blank" rel="noopener"><code>recursive/flint-v1.0:free</code></a> | 262K | 235K | Text, Reasoning | 200 req/hr |
-| <a href="https://freellm.net/models/kilo-code/xingchen-agi-xing4-0-29b-a4b-free/" target="_blank" rel="noopener"><code>xingchen-agi/xing4.0-29b-a4b:free</code></a> | 262K | 235K | Text, Reasoning | 200 req/hr |
-| <a href="https://freellm.net/models/kilo-code/nvidia-nemotron-3-5-super-vl-free/" target="_blank" rel="noopener"><code>nvidia/nemotron-3.5-super-vl:free</code></a> | 1M | 131K | Multimodal | 200 req/hr |
-| <a href="https://freellm.net/models/kilo-code/stealth-glyph-cluster/" target="_blank" rel="noopener"><code>stealth/glyph-cluster</code></a> | 256K | 256K | Text, Reasoning | 200 req/hr |
-| <a href="https://freellm.net/models/kilo-code/dots-studio-dots-3-note-preview-free/" target="_blank" rel="noopener"><code>dots-studio/dots-3-note-preview:free</code></a> | 512K | 460K | Text, Vision, Reasoning | 200 req/hr |
+| <a href="https://freellm.net/models/kilo-code/recursive-flint-v1-0-free/" target="_blank" rel="noopener"><code>recursive/flint-v1.0:free</code></a> | 262K | 235K | Text, Reason | 200 req/hr |
+| <a href="https://freellm.net/models/kilo-code/xingchen-agi-xing4-0-29b-a4b-free/" target="_blank" rel="noopener"><code>xingchen-agi/xing4.0-29b-a4b:free</code></a> | 262K | 235K | Text, Reason | 200 req/hr |
+| <a href="https://freellm.net/models/kilo-code/nvidia-nemotron-3-5-super-vl-free/" target="_blank" rel="noopener"><code>nvidia/nemotron-3.5-super-vl:free</code></a> | 1M | 131K | Text, Img, Vid | 200 req/hr |
+| <a href="https://freellm.net/models/kilo-code/stealth-glyph-cluster/" target="_blank" rel="noopener"><code>stealth/glyph-cluster</code></a> | 256K | 256K | Text, Reason | 200 req/hr |
+| <a href="https://freellm.net/models/kilo-code/dots-studio-dots-3-note-preview-free/" target="_blank" rel="noopener"><code>dots-studio/dots-3-note-preview:free</code></a> | 512K | 460K | Text, Img | 200 req/hr |
 
 <sub>외 11개 모델 → <a href="https://freellm.net/providers/kilo-code" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
@@ -281,11 +281,11 @@ Base URL: `https://api.llm7.io/v1` · <strong><a href="https://token.llm7.io" ta
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
-| <a href="https://freellm.net/models/llm7-io/GLM-5.3-Flash/" target="_blank" rel="noopener"><code>glm-5.3-flash</code></a> | 1M | 131K | Multimodal | - |
-| <a href="https://freellm.net/models/llm7-io/deepseek-v4-pro/" target="_blank" rel="noopener"><code>deepseek-v4-pro</code></a> | 1M | 384K | Text, Reasoning | - |
-| <a href="https://freellm.net/models/llm7-io/deepseek-v4-flash-0731/" target="_blank" rel="noopener"><code>DeepSeek-V4-Flash-0731</code></a> | 400K | 131K | Text, Reasoning | 60 RPM, 250 req/hr (free token) |
-| <a href="https://freellm.net/models/llm7-io/glm-5.2/" target="_blank" rel="noopener"><code>glm-5.2</code></a> | 1M | 131K | Text, Reasoning | - |
-| <a href="https://freellm.net/models/llm7-io/minimax-m3/" target="_blank" rel="noopener"><code>minimax-m3</code></a> | 1M | 512K | Multimodal | - |
+| <a href="https://freellm.net/models/llm7-io/GLM-5.3-Flash/" target="_blank" rel="noopener"><code>glm-5.3-flash</code></a> | 1M | 131K | Text, Img, Vid, PDF | - |
+| <a href="https://freellm.net/models/llm7-io/deepseek-v4-pro/" target="_blank" rel="noopener"><code>deepseek-v4-pro</code></a> | 1M | 384K | Text, Reason | - |
+| <a href="https://freellm.net/models/llm7-io/deepseek-v4-flash-0731/" target="_blank" rel="noopener"><code>DeepSeek-V4-Flash-0731</code></a> | 400K | 131K | Text, Reason | 60 RPM, 250 req/hr (free token) |
+| <a href="https://freellm.net/models/llm7-io/glm-5.2/" target="_blank" rel="noopener"><code>glm-5.2</code></a> | 1M | 131K | Text, Reason | - |
+| <a href="https://freellm.net/models/llm7-io/minimax-m3/" target="_blank" rel="noopener"><code>minimax-m3</code></a> | 1M | 512K | Text, Img, Vid | - |
 
 <sub>외 6개 모델 → <a href="https://freellm.net/providers/llm7-io" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
@@ -297,10 +297,10 @@ Base URL: `https://api.mistral.ai/v1` · <strong><a href="https://console.mistra
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
-| <a href="https://freellm.net/models/mistral-ai/codestral/" target="_blank" rel="noopener"><code>codestral</code></a> | 128K | 131K | Text, Code | &#126;1 RPS, 500K TPM |
-| <a href="https://freellm.net/models/mistral-ai/mistral-medium-3-5-128b/" target="_blank" rel="noopener"><code>mistral-medium-3-5-128b</code></a> | 256K | 131K | Multimodal | &#126;1 RPS, 500K TPM |
+| <a href="https://freellm.net/models/mistral-ai/codestral/" target="_blank" rel="noopener"><code>codestral</code></a> | 128K | 131K | Text | &#126;1 RPS, 500K TPM |
+| <a href="https://freellm.net/models/mistral-ai/mistral-medium-3-5-128b/" target="_blank" rel="noopener"><code>mistral-medium-3-5-128b</code></a> | 256K | 131K | Text, Img, PDF | &#126;1 RPS, 500K TPM |
 | <a href="https://freellm.net/models/mistral-ai/mistral-small-4/" target="_blank" rel="noopener"><code>mistral-small-4</code></a> | 256K | 131K | Text | &#126;1 RPS, 500K TPM |
-| <a href="https://freellm.net/models/mistral-ai/mistral-large-3/" target="_blank" rel="noopener"><code>mistral-large-3</code></a> | 256K | 131K | Text | &#126;1 RPS, 500K TPM |
+| <a href="https://freellm.net/models/mistral-ai/mistral-large-3/" target="_blank" rel="noopener"><code>mistral-large-3</code></a> | 256K | 131K | Text, PDF | &#126;1 RPS, 500K TPM |
 | <a href="https://freellm.net/models/mistral-ai/ministral-3-8b/" target="_blank" rel="noopener"><code>ministral-3-8b</code></a> | 256K | 131K | Text | &#126;1 RPS, 500K TPM |
 
 <sub>외 5개 모델 → <a href="https://freellm.net/providers/mistral-ai" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
@@ -313,9 +313,9 @@ Base URL: `https://api.groq.com/openai/v1` · <strong><a href="https://console.g
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
-| <a href="https://freellm.net/models/groq/openai-gpt-oss-safeguard-20b-2/" target="_blank" rel="noopener"><code>openai/gpt-oss-safeguard-20b</code></a> | 131K | 65K | Text, Reasoning | 3 RPM, 1,000 RPD, 2,000 TPM, 200,000 TPD |
-| <a href="https://freellm.net/models/groq/openai-gpt-oss-20b-2/" target="_blank" rel="noopener"><code>openai/gpt-oss-20b</code></a> | 131K | 65K | Text, Reasoning | 30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD |
-| <a href="https://freellm.net/models/groq/openai-gpt-oss-120b-2/" target="_blank" rel="noopener"><code>openai/gpt-oss-120b</code></a> | 131K | 65K | Text, Reasoning | 30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD |
+| <a href="https://freellm.net/models/groq/openai-gpt-oss-safeguard-20b-2/" target="_blank" rel="noopener"><code>openai/gpt-oss-safeguard-20b</code></a> | 131K | 65K | Text, Reason | 3 RPM, 1,000 RPD, 2,000 TPM, 200,000 TPD |
+| <a href="https://freellm.net/models/groq/openai-gpt-oss-20b-2/" target="_blank" rel="noopener"><code>openai/gpt-oss-20b</code></a> | 131K | 65K | Text, Reason | 30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD |
+| <a href="https://freellm.net/models/groq/openai-gpt-oss-120b-2/" target="_blank" rel="noopener"><code>openai/gpt-oss-120b</code></a> | 131K | 65K | Text, Reason | 30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD |
 | <a href="https://freellm.net/models/groq/meta-llama%2Fllama-prompt-guard-2-22m/" target="_blank" rel="noopener"><code>meta-llama/llama-prompt-guard-2-22m</code></a> | 8K | 4K | Text | - |
 | <a href="https://freellm.net/models/groq/meta-llama%2Fllama-prompt-guard-2-86m/" target="_blank" rel="noopener"><code>meta-llama/llama-prompt-guard-2-86m</code></a> | 8K | 4K | Text | - |
 
@@ -329,11 +329,11 @@ Base URL: `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` · <strong><a href=
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
-| <a href="https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-8-27b/" target="_blank" rel="noopener"><code>qwen3.8-27b</code></a> | 262K | 32K | Multimodal | 2 RPM (anonymous) |
-| <a href="https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-6-27b/" target="_blank" rel="noopener"><code>qwen3.6-27b</code></a> | 262K | 32K | Multimodal | 2 RPM (anonymous) |
-| <a href="https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-5-9b/" target="_blank" rel="noopener"><code>qwen3.5-9b</code></a> | 262K | 8K | Multimodal | 2 RPM (anonymous) |
-| <a href="https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-5-397b-a17b/" target="_blank" rel="noopener"><code>qwen3.5-397b-a17b</code></a> | 262K | 32K | Multimodal | 2 RPM (anonymous) |
-| <a href="https://freellm.net/models/ovhcloud-ai-endpoints/gpt-oss-120b/" target="_blank" rel="noopener"><code>gpt-oss-120b</code></a> | 131K | 32K | Text, Reasoning | 2 RPM (anonymous) |
+| <a href="https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-8-27b/" target="_blank" rel="noopener"><code>qwen3.8-27b</code></a> | 262K | 32K | Text, Img, Vid | 2 RPM (anonymous) |
+| <a href="https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-6-27b/" target="_blank" rel="noopener"><code>qwen3.6-27b</code></a> | 262K | 32K | Text, Img, Vid | 2 RPM (anonymous) |
+| <a href="https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-5-9b/" target="_blank" rel="noopener"><code>qwen3.5-9b</code></a> | 262K | 8K | Text, Img, Vid | 2 RPM (anonymous) |
+| <a href="https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-5-397b-a17b/" target="_blank" rel="noopener"><code>qwen3.5-397b-a17b</code></a> | 262K | 32K | Text, Img, Vid | 2 RPM (anonymous) |
+| <a href="https://freellm.net/models/ovhcloud-ai-endpoints/gpt-oss-120b/" target="_blank" rel="noopener"><code>gpt-oss-120b</code></a> | 131K | 32K | Text, Reason | 2 RPM (anonymous) |
 
 <sub>외 3개 모델 → <a href="https://freellm.net/providers/ovhcloud-ai-endpoints" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
@@ -345,11 +345,11 @@ Base URL: `https://apihub.agnes-ai.com/v1` · <strong><a href="https://platform.
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
-| <a href="https://freellm.net/models/agnes-ai/agnes-video-2.5-flash/" target="_blank" rel="noopener"><code>agnes-video-2.5-flash</code></a> | 4K | 4K | Video | 2 RPM |
-| <a href="https://freellm.net/models/agnes-ai/agnes-3.0-flash/" target="_blank" rel="noopener"><code>agnes-3.0-flash</code></a> | 256K | 64K | Multimodal | Dynamic (30 RPM) |
-| <a href="https://freellm.net/models/agnes-ai/agnes-2.5-flash/" target="_blank" rel="noopener"><code>agnes-2.5-flash</code></a> | 256K | 64K | Multimodal | Dynamic (30 RPM) |
-| <a href="https://freellm.net/models/agnes-ai/agnes-image-2.1-flash/" target="_blank" rel="noopener"><code>agnes-image-2.1-flash</code></a> | 4K | 4K | Vision | 30 RPM (1K) |
-| <a href="https://freellm.net/models/agnes-ai/agnes-image-2.0-flash/" target="_blank" rel="noopener"><code>agnes-image-2.0-flash</code></a> | 4K | 4K | Vision | 30 RPM (1K) |
+| <a href="https://freellm.net/models/agnes-ai/agnes-video-2.5-flash/" target="_blank" rel="noopener"><code>agnes-video-2.5-flash</code></a> | 4K | 4K | Vid | 2 RPM |
+| <a href="https://freellm.net/models/agnes-ai/agnes-3.0-flash/" target="_blank" rel="noopener"><code>agnes-3.0-flash</code></a> | 256K | 64K | Text, Img | Dynamic (30 RPM) |
+| <a href="https://freellm.net/models/agnes-ai/agnes-2.5-flash/" target="_blank" rel="noopener"><code>agnes-2.5-flash</code></a> | 256K | 64K | Text, Img | Dynamic (30 RPM) |
+| <a href="https://freellm.net/models/agnes-ai/agnes-image-2.1-flash/" target="_blank" rel="noopener"><code>agnes-image-2.1-flash</code></a> | 4K | 4K | Img | 30 RPM (1K) |
+| <a href="https://freellm.net/models/agnes-ai/agnes-image-2.0-flash/" target="_blank" rel="noopener"><code>agnes-image-2.0-flash</code></a> | 4K | 4K | Img | 30 RPM (1K) |
 
 <sub>외 1개 모델 → <a href="https://freellm.net/providers/agnes-ai" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
@@ -359,9 +359,9 @@ Base URL: `https://proxy.gonkabroker.com/v1` · <strong><a href="https://app.gon
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
-| <a href="https://freellm.net/models/gonka-broker/zai-org-glm-5-3-flash/" target="_blank" rel="noopener"><code>zai-org/GLM-5.3-Flash</code></a> | 400K | 16K | Multimodal | &#126;1M tokens/mo (shared, varies by model) |
-| <a href="https://freellm.net/models/gonka-broker/deepseek-ai-deepseek-v4-flash-0731/" target="_blank" rel="noopener"><code>deepseek-ai/DeepSeek-V4-Flash-0731</code></a> | 400K | 16K | Text, Reasoning | &#126;1M tokens/mo (shared, varies by model) |
-| <a href="https://freellm.net/models/gonka-broker/minimaxai-minimax-m2-7/" target="_blank" rel="noopener"><code>MiniMaxAI/MiniMax-M2.7</code></a> | 200K | 16K | Text, Reasoning | &#126;1M tokens/mo (shared, varies by model) |
+| <a href="https://freellm.net/models/gonka-broker/zai-org-glm-5-3-flash/" target="_blank" rel="noopener"><code>zai-org/GLM-5.3-Flash</code></a> | 400K | 16K | Text, Img, Vid, PDF | &#126;1M tokens/mo (shared, varies by model) |
+| <a href="https://freellm.net/models/gonka-broker/deepseek-ai-deepseek-v4-flash-0731/" target="_blank" rel="noopener"><code>deepseek-ai/DeepSeek-V4-Flash-0731</code></a> | 400K | 16K | Text, Reason | &#126;1M tokens/mo (shared, varies by model) |
+| <a href="https://freellm.net/models/gonka-broker/minimaxai-minimax-m2-7/" target="_blank" rel="noopener"><code>MiniMaxAI/MiniMax-M2.7</code></a> | 200K | 16K | Text, Reason | &#126;1M tokens/mo (shared, varies by model) |
 | <a href="https://freellm.net/models/gonka-broker/baai-bge-m3/" target="_blank" rel="noopener"><code>BAAI/bge-m3</code></a> | 8K | — | Text | &#126;1M tokens/mo (shared, varies by model) |
 
 #### <a href="https://freellm.net/providers/chutes-ai" target="_blank" rel="noopener">Chutes.ai</a>
@@ -372,7 +372,7 @@ Base URL: `https://llm.chutes.ai/v1` · <strong><a href="https://chutes.ai/" tar
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
-| <a href="https://freellm.net/models/chutes-ai/deepseek-ai-deepseek-r1/" target="_blank" rel="noopener"><code>deepseek-ai/DeepSeek-R1</code></a> | 131K | 32K | Text, Reasoning | Community-powered, no hard cap |
+| <a href="https://freellm.net/models/chutes-ai/deepseek-ai-deepseek-r1/" target="_blank" rel="noopener"><code>deepseek-ai/DeepSeek-R1</code></a> | 131K | 32K | Text, Reason | Community-powered, no hard cap |
 | <a href="https://freellm.net/models/chutes-ai/meta-llama-meta-llama-3-1-70b-instruct/" target="_blank" rel="noopener"><code>meta-llama/Meta-Llama-3.1-70B-Instruct</code></a> | 131K | 8K | Text | Community-powered, no hard cap |
 
 #### <a href="https://freellm.net/providers/glhf-chat" target="_blank" rel="noopener">Glhf.chat</a>
@@ -394,8 +394,8 @@ Base URL: `https://ollama.com/v1` · <strong><a href="https://ollama.com/setting
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
-| <a href="https://freellm.net/models/ollama-cloud/deepseek-v4-pro/" target="_blank" rel="noopener"><code>deepseek-v4-pro:0813</code></a> | 1M | 131K | Text, Reasoning | Session/weekly limits (unpublished) |
-| <a href="https://freellm.net/models/ollama-cloud/minimax-m3/" target="_blank" rel="noopener"><code>minimax-m3</code></a> | 512K | 131K | Multimodal | Session/weekly limits (unpublished) |
+| <a href="https://freellm.net/models/ollama-cloud/deepseek-v4-pro/" target="_blank" rel="noopener"><code>deepseek-v4-pro:0813</code></a> | 1M | 131K | Text, Reason | Session/weekly limits (unpublished) |
+| <a href="https://freellm.net/models/ollama-cloud/minimax-m3/" target="_blank" rel="noopener"><code>minimax-m3</code></a> | 512K | 131K | Text, Img, Vid | Session/weekly limits (unpublished) |
 
 #### <a href="https://freellm.net/providers/siliconflow" target="_blank" rel="noopener">SiliconFlow</a>
 
