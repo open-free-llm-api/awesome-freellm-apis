@@ -1,7 +1,7 @@
 <p align="center">
   <h1 align="center">awesome-free-llm-apis</h1>
   <!-- AUTO_STATS -->
-  <p align="center"><strong>297+ 免费大模型 API，来自 21 个提供商</strong> — 每日自动同步，每 3 天探针实测。</p>
+  <p align="center"><strong>297+ 免费大模型 API，来自 21 个提供商</strong> — 每日自动同步 · 每 3 天探针实测 · 人工核验。</p>
 <!-- END_AUTO_STATS -->
 </p>
 

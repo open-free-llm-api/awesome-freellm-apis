@@ -1,7 +1,7 @@
 <p align="center">
   <h1 align="center">awesome-free-llm-apis</h1>
   <!-- AUTO_STATS -->
-  <p align="center"><strong>21プロバイダー、297+の無料LLM API</strong> — 毎日自動同期・3日ごとにプローブ実測。</p>
+  <p align="center"><strong>21プロバイダー、297+の無料LLM API</strong> — 毎日自動同期・3日ごとにプローブ実測・手動確認。</p>
 <!-- END_AUTO_STATS -->
 </p>
 

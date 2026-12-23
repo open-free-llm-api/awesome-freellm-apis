@@ -53,5 +53,6 @@
 1. **Live Protocol Verification**: Endpoints are verified against standard protocols (OpenAI Chat Completions, Responses API, Gemini Native API, Cohere v2).
 2. **Zero-Balance Authenticated Probing**: Live models are evaluated using zero-balance test accounts; paid-only models or subscription paywalls are actively flagged and excluded.
 3. **Daily Automatic Reconciliation**: Provider status is automatically refreshed daily alongside our model catalog.
+4. **Manual Review**: Free-tier policies, credit card requirements, and retiring endpoints are periodically reviewed by maintainers.
 
 For real-time latency graphs, rate limit comparison, and copyable client configs, visit [freellm.net/free-llm-api-status](https://freellm.net/free-llm-api-status).
