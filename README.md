@@ -1,7 +1,7 @@
 <p align="center">
   <h1 align="center">awesome-free-llm-apis</h1>
   <!-- AUTO_STATS -->
-  <p align="center"><strong>297+ free LLM APIs from 21 providers</strong> — synced daily, probed every 3 days.</p>
+  <p align="center"><strong>297+ free LLM APIs from 21 providers</strong> — synced daily, probed every 3 days, manually reviewed.</p>
 <!-- END_AUTO_STATS -->
 </p>
 
