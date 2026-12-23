@@ -415,7 +415,7 @@ Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.sili
 
 Skip hand-editing config files and swapping keys every time a free tier hits `429`.
 
-**Desktop (recommended — 1-click + auto failover):** **<a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a>** puts all your free keys behind one local endpoint (`127.0.0.1:8399`) with automatic `429` failover, lossless cross-protocol translation, and 1-click setup for **Claude Code, Codex, OpenCode, Pi, Antigravity CLI, Hermes & OpenClaw**.
+**Desktop (recommended — 1-click + auto failover):** **<a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a>** (<a href="https://github.com/open-free-llm-api/openlapwing" target="_blank" rel="noopener">GitHub</a>) puts all your free keys behind one local endpoint (`127.0.0.1:8399`) with automatic `429` failover, lossless cross-protocol translation, and 1-click setup for **Claude Code, Codex, OpenCode, Pi, Antigravity CLI, Hermes & OpenClaw**.
 
 <p align="center">
   <a href="https://github.com/open-free-llm-api/openlapwing" target="_blank" rel="noopener">

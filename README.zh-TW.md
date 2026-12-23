@@ -415,7 +415,7 @@ Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.sili
 
 不想手動修改多份設定檔、每次遇到 `429` 限流就手動換 Key？
 
-**桌面端推薦（一鍵接入 + 自動切換）：** **<a href="https://github.com/open-free-llm-api/openlapwing/blob/main/docs/i18n/README.zh-TW.md" target="_blank" rel="noopener">OpenLapwing</a>** 將你的所有免費 Key 匯聚到本地端點（`127.0.0.1:8399`），支援 `429` 自動故障轉移與跨協議無損轉換，一鍵接入 **Claude Code、Codex、OpenCode、Pi、Antigravity CLI、Hermes、OpenClaw**。
+**桌面端推薦（一鍵接入 + 自動切換）：** **<a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a>**（<a href="https://github.com/open-free-llm-api/openlapwing/blob/main/docs/i18n/README.zh-TW.md" target="_blank" rel="noopener">GitHub</a>）將你的所有免費 Key 匯聚到本地端點（`127.0.0.1:8399`），支援 `429` 自動故障轉移與跨協議無損轉換，一鍵接入 **Claude Code、Codex、OpenCode、Pi、Antigravity CLI、Hermes、OpenClaw**。
 
 <p align="center">
   <a href="https://github.com/open-free-llm-api/openlapwing/blob/main/docs/i18n/README.zh-TW.md" target="_blank" rel="noopener">
