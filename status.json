@@ -1,13 +1,13 @@
 {
   "catalog_updated_at": "2026-12-23",
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-24",
   "dashboard_url": "https://freellm.net/free-llm-api-status",
   "summary": {
     "total_providers": 23,
     "operational": 23,
     "degraded": 0,
     "offline": 0,
-    "total_free_models": 304
+    "total_free_models": 302
   },
   "providers": [
     {
@@ -82,7 +82,7 @@
       "provider": "Kilo Code",
       "slug": "kilo-code",
       "status": "Operational",
-      "free_models_count": 18,
+      "free_models_count": 16,
       "max_context": 1000000,
       "verified_protocols": [
         "OpenAI SDK-compatible (Chat Completions)"

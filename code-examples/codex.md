@@ -1,75 +1,44 @@
 # Codex CLI — Free LLM API Config
 
-Use OpenAI's Codex CLI with any free LLM backend — no paid OpenAI tier needed.
+Point Codex CLI at a free API key, or route multiple free keys with automatic `429` failover via **[OpenLapwing](https://openlapwing.org)**.
 
-## How It Works
+## Quick Config (OpenAI-Compatible Providers)
 
-Codex CLI reads `OPENAI_BASE_URL` and `OPENAI_API_KEY` from environment variables. Point them at a free OpenAI-compatible backend, and Codex works identically — without the paid API bill.
-
-## Quick Config
-
-### Groq (fastest, no credit card)
+### Groq (no credit card)
 
 ```bash
 export OPENAI_BASE_URL="https://api.groq.com/openai/v1"
 export OPENAI_API_KEY="gsk_your_groq_api_key"
+codex --model "openai/gpt-oss-120b"
 ```
 
-Get key: [console.groq.com/keys](https://console.groq.com/keys). Model: `llama-3.3-70b-versatile`.
+Get key: [console.groq.com/keys](https://console.groq.com/keys). Other active free models: `openai/gpt-oss-20b`, `qwen/qwen3.8-27b`.
 
-### NVIDIA NIM (no daily token cap)
+### NVIDIA NIM (phone verification, no card)
 
 ```bash
 export OPENAI_BASE_URL="https://integrate.api.nvidia.com/v1"
 export OPENAI_API_KEY="nvapi-your_nvidia_key"
 ```
 
-Get key: [build.nvidia.com](https://build.nvidia.com/settings/api-keys). Model: `meta/llama-3.3-70b-instruct`.
+Get key: [build.nvidia.com/settings/api-keys](https://build.nvidia.com/settings/api-keys).
 
-### OpenRouter (one key, 35+ models)
+### OpenRouter (single key, `:free` models)
 
 ```bash
 export OPENAI_BASE_URL="https://openrouter.ai/api/v1"
 export OPENAI_API_KEY="sk-or-v1-your_openrouter_key"
 ```
 
-Get key: [openrouter.ai/keys](https://openrouter.ai/workspaces/default/keys). Model: `openai/gpt-oss-120b:free`.
+Get key: [openrouter.ai/workspaces/default/keys](https://openrouter.ai/workspaces/default/keys). Free models include `nvidia/nemotron-3.5-super-vl:free` and `nvidia/nemotron-3-ultra-550b-a55b:free` (50 RPD free; 1,000 RPD after one-time $10 credit).
 
-### Cerebras (gpt-oss with no credit card)
-
-```bash
-export OPENAI_BASE_URL="https://api.cerebras.ai/v1"
-export OPENAI_API_KEY="your_cerebras_key"
-```
-
-Get key: [cloud.cerebras.ai](https://cloud.cerebras.ai/). Model: `llama3.1-70b`.
-
-## Persistent Config
+### Cloudflare Workers AI (no credit card, 10K neurons/day)
 
 ```bash
-# ~/.zshrc or ~/.bashrc
-export OPENAI_BASE_URL="https://api.groq.com/openai/v1"
-export OPENAI_API_KEY="gsk_your_key_here"
+export OPENAI_BASE_URL="https://api.cloudflare.com/client/v4/accounts/YOUR_ACCOUNT_ID/ai/v1"
+export OPENAI_API_KEY="your_cloudflare_api_token"
 ```
 
-## Codex-Specific Model Recommendations
+> Note: Codex CLI natively prefers OpenAI Responses (`/v1/responses`). For providers that only support Chat Completions or for automatic `429` failover, use **[OpenLapwing](https://openlapwing.org)** locally at `http://127.0.0.1:8399`.
 
-Codex CLI works best with models that support:
-
-| Capability | Recommended Free Models |
-|---|---|
-| Fast completions | Groq Llama 3.3 70B, Cerebras Llama 3.1 70B |
-| Complex reasoning | DeepSeek R1 (OpenRouter, NVIDIA NIM) |
-| Long context | Gemini 2.5 Flash (Google AI Studio, 1M ctx) |
-| Tool calling | Llama 3.3 70B, Qwen3 Coder 480B |
-| Code generation | Qwen3 Coder, DeepSeek R1, GPT-OSS 120B |
-
-## Caveats
-
-- Codex CLI expects OpenAI-compatible tool calling. Not all free models support this — Llama 3.3 70B+ and DeepSeek R1 handle it best.
-- Set a model name in your Codex config that matches the provider's model ID exactly.
-- Rate limits apply to all free tiers.
-
-## More Configs
-
-Visit [freellm.net/config/codex/](https://freellm.net/config/codex/) for the interactive config generator.
+More tool configs at **[freellm.net/config/#codex](https://freellm.net/config/#codex)**.
