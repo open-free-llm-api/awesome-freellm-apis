@@ -2,66 +2,51 @@
 
 Configure Cursor with any free OpenAI-compatible API in under a minute.
 
-## How It Works
-
-Cursor supports custom API providers via Settings → Models → Add Model. You enter a model name, base URL, and API key — Cursor routes completions through that provider.
-
 ## Step-by-Step
 
-1. **Get a free API key** from one of the providers below
-2. **Open Cursor Settings** → Models → scroll to "OpenAI API Key" section
-3. **Override the API key** — paste your free provider's key into the "OpenAI API Key" field
-4. **Override the base URL** — paste the provider's base URL into "OpenAI Base URL"
-5. **Add the model name** — under "Custom Models", add the model ID (e.g., `gpt-oss-120b`)
+1. Get a free API key from a provider in the [Free Provider Directory](../README.md#free-provider-directory).
+2. Open **Cursor Settings → Models**.
+3. Paste your free provider's key into **OpenAI API Key** and override **OpenAI Base URL**.
+4. Under **Custom Models**, add an active model ID from the table below.
 
-## Recommended Backends
+## Recommended Free Backends
 
-### Groq
+### Groq (no credit card)
 
-```
+```text
 Base URL:  https://api.groq.com/openai/v1
 API Key:   gsk_your_groq_api_key
-Models:    llama-3.3-70b-versatile, qwen-3-32b, deepseek-r1-distill-llama-70b
+Models:    openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b
 ```
 
-Get key: [console.groq.com/keys](https://console.groq.com/keys) — no credit card, instant.
+Get key: [console.groq.com/keys](https://console.groq.com/keys).
 
-### OpenRouter
+### OpenRouter (`:free` models)
 
-```
+```text
 Base URL:  https://openrouter.ai/api/v1
 API Key:   sk-or-v1-your_openrouter_key
-Models:    openai/gpt-oss-120b:free, google/gemini-2.5-flash:free, qwen/qwen3-coder:free
+Models:    nvidia/nemotron-3.5-super-vl:free, nvidia/nemotron-3-ultra-550b-a55b:free
 ```
 
-Get key: [openrouter.ai/keys](https://openrouter.ai/workspaces/default/keys) — 35+ free models.
+Get key: [openrouter.ai/workspaces/default/keys](https://openrouter.ai/workspaces/default/keys) (50 RPD free; 1,000 RPD after one-time $10 credit).
 
-### NVIDIA NIM
+### NVIDIA NIM (phone verification, no card)
 
-```
+```text
 Base URL:  https://integrate.api.nvidia.com/v1
 API Key:   nvapi-your_nvidia_key
-Models:    meta/llama-3.3-70b-instruct, deepseek-ai/deepseek-r1
+Models:    See Provider Details in README.md for current top IDs
 ```
 
-Get key: [build.nvidia.com](https://build.nvidia.com/settings/api-keys) — phone verification required, no credit card.
+Get key: [build.nvidia.com/settings/api-keys](https://build.nvidia.com/settings/api-keys).
 
-### Cloudflare Workers AI
+### Cloudflare Workers AI (no credit card, 10K neurons/day)
 
+```text
+Base URL:  https://api.cloudflare.com/client/v4/accounts/YOUR_ACCOUNT_ID/ai/v1
+API Key:   your_cloudflare_api_token
+Models:    @cf/meta/llama-3.3-70b-instruct-fp8-fast, @cf/openai/gpt-oss-120b
 ```
-Base URL:  https://api.cloudflare.com/client/v4/{account_id}/ai/v1
-API Key:   your_cloudflare_token
-Models:    @cf/meta/llama-3.1-8b-instruct, @cf/deepseek-ai/deepseek-r1-distill-qwen-32b
-```
 
-Get key: [dash.cloudflare.com](https://dash.cloudflare.com/profile/api-tokens) — 10K req/day free.
-
-## Caveats
-
-- Cursor's agent mode (multi-step tool use) works best with models that support tool calling. Stick to Llama 3.3 70B+ or DeepSeek R1 for agent features.
-- Some providers throttle free-tier requests — if you see "rate limit" errors, try a different provider.
-- The model name in Cursor must match the provider's model ID exactly.
-
-## More Configs
-
-Visit [freellm.net/config/cursor/](https://freellm.net/config/cursor/) for the interactive config generator.
+More tool configs at **[freellm.net/config/#cursor](https://freellm.net/config/#cursor)**.
