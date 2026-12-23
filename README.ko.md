@@ -19,11 +19,11 @@
 </p>
 
 <!-- AUTO_UPDATE_BADGE -->
-  <p align="center"><sub>🔄 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a>에서 동기화 · 카탈로그 데이터 업데이트: 2026-12-23 · README 생성: 2026-12-24 · <a href="./STATUS.md">🟢 상태</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">대시보드 →</a></sub></p>
+  <p align="center"><sub>🔄 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a>에서 동기화 · 카탈로그 데이터 업데이트: 2026-12-23 · README 생성: 2026-12-24 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 상태</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">대시보드 →</a></sub></p>
 <!-- END_AUTO_UPDATE_BADGE -->
 
 <p align="center">
-  <sub><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></sub>
+  <sub><a href="README.md" target="_blank" rel="noopener">English</a> · <a href="README.zh-CN.md" target="_blank" rel="noopener">简体中文</a> · <a href="README.zh-TW.md" target="_blank" rel="noopener">繁體中文</a> · <a href="README.ja.md" target="_blank" rel="noopener">日本語</a> · <a href="README.ko.md" target="_blank" rel="noopener">한국어</a></sub>
 </p>
 
 ---
@@ -76,7 +76,7 @@
 
 ## 인기 무료 모델
 
-[freellm.net](https://freellm.net) 일일 모니터링 기준 주간 토큰 사용량 순위입니다.
+<a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> 일일 모니터링 기준 주간 토큰 사용량 순위입니다.
 
 <!-- BEGIN_TOP_MODELS -->
 | Model | Provider | Context | Weekly Usage |
@@ -402,7 +402,7 @@ Base URL: `https://api.siliconflow.cn/v1`
 
 설정 파일을 직접 수정하고 `429` 한도에 걸릴 때마다 키를 바꿀 필요가 없습니다.
 
-**데스크톱 추천(원클릭 + 자동 전환):** **[OpenLapwing](https://openlapwing.org)** 은 모든 무료 API 키를 로컬 엔드포인트(`127.0.0.1:8399`)로 통합해 `429` 자동 페일오버와 프로토콜 변환을 제공하며, **Claude Code, Codex, OpenCode, Pi, Antigravity CLI, Hermes, OpenClaw**를 원클릭으로 연결합니다.
+**데스크톱 추천(원클릭 + 자동 전환):** **<a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a>** 은 모든 무료 API 키를 로컬 엔드포인트(`127.0.0.1:8399`)로 통합해 `429` 자동 페일오버와 프로토콜 변환을 제공하며, **Claude Code, Codex, OpenCode, Pi, Antigravity CLI, Hermes, OpenClaw**를 원클릭으로 연결합니다.
 
 <p align="center">
   <a href="https://github.com/open-free-llm-api/openlapwing" target="_blank" rel="noopener">
@@ -418,13 +418,13 @@ Base URL: `https://api.siliconflow.cn/v1`
   <sub>MIT · 로컬 SQLite · 공식 API 전용 · 클라우드 프록시 없음</sub>
 </p>
 
-**수동 설정:** [`code-examples/`](./code-examples) 스니펫을 복사하거나 **[freellm.net/config/](https://freellm.net/config/)** 에서 설정을 생성하세요.
+**수동 설정:** <a href="./code-examples" target="_blank" rel="noopener"><code>code-examples/</code></a> 스니펫을 복사하거나 **<a href="https://freellm.net/config/" target="_blank" rel="noopener">freellm.net/config/</a>** 에서 설정을 생성하세요.
 
 ---
 
 ## 기여하기
 
-누락된 무료 등급이나 변경된 한도를 발견했다면 [CONTRIBUTING.md](./CONTRIBUTING.md)를 확인하고 [Issue](https://github.com/open-free-llm-api/awesome-freellm-apis/issues) 또는 PR을 열어주세요.
+누락된 무료 등급이나 변경된 한도를 발견했다면 <a href="./CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a>를 확인하고 <a href="https://github.com/open-free-llm-api/awesome-freellm-apis/issues" target="_blank" rel="noopener">Issue</a> 또는 PR을 열어주세요.
 
 <sub>완전 오프라인 로컬 실행이 필요하다면 <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>, <a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a>, <a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noopener">llama.cpp</a>를 참고하세요.</sub>
 
