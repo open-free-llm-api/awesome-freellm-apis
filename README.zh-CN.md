@@ -451,6 +451,16 @@ Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.sili
 - ⚡ **OpenLapwing**：<a href="https://openlapwing.org/" target="_blank" rel="noopener">openlapwing.org</a> — 本地 AI 网关与一键配置，支持 429 自动切换
 - 🐍 **Python 包**：<a href="https://github.com/open-free-llm-api/free-llm-models-python" target="_blank" rel="noopener">free-llm-models</a>
 
+## Star History
+
+<a href="https://www.star-history.com/#open-free-llm-api/awesome-freellm-apis&Date" target="_blank" rel="noopener">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=open-free-llm-api/awesome-freellm-apis&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=open-free-llm-api/awesome-freellm-apis&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=open-free-llm-api/awesome-freellm-apis&type=Date" width="100%" />
+  </picture>
+</a>
+
 ## 许可证
 
 MIT © <a href="https://github.com/open-free-llm-api" target="_blank" rel="noopener">open-free-llm-api</a>
