@@ -97,18 +97,18 @@
 
 ## 提供商詳情
 
-點擊提供商名稱直達 API Key 取得頁面。多數平台相容 OpenAI 協議，原生位址與相容位址可能不同。
+點擊提供商名稱查看 freellm.net 完整參數與限制，或點擊 **取得 API Key →** 直達官方控制台。多數平台相容 OpenAI 協議。
 
 <!-- BEGIN_PROVIDER_DETAILS -->
 ### 模型原廠 API
 
 由模型訓練方直接提供的官方免費 API。
 
-#### <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener">Google Gemini</a>
+#### <a href="https://freellm.net/providers/google-gemini" target="_blank" rel="noopener">Google Gemini</a>
 
 Google AI Studio free tier — 1M context, native multimodal, no credit card.
 
-Base URL: `https://generativelanguage.googleapis.com/v1beta`
+Base URL: `https://generativelanguage.googleapis.com/v1beta` · <strong><a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
@@ -117,13 +117,14 @@ Base URL: `https://generativelanguage.googleapis.com/v1beta`
 | <a href="https://freellm.net/models/google-gemini/gemini-3-8-flash/" target="_blank" rel="noopener"><code>gemini-3.8-flash</code></a> | 1M | 65K | Multimodal | - |
 | <a href="https://freellm.net/models/google-gemini/gemini-3-7-flash/" target="_blank" rel="noopener"><code>gemini-3.7-flash</code></a> | 1M | 65K | Multimodal | - |
 | <a href="https://freellm.net/models/google-gemini/gemini-3-6-flash/" target="_blank" rel="noopener"><code>gemini-3.6-flash</code></a> | 1M | 65K | Multimodal | - |
-| 還有 10 個模型 → <a href="https://freellm.net/providers/google-gemini" target="_blank" rel="noopener">在 freellm.net 查看全部</a> | — | — | — | — |
 
-#### <a href="https://dashboard.cohere.com/api-keys" target="_blank" rel="noopener">Cohere</a>
+<sub>還有 10 個模型 → <a href="https://freellm.net/providers/google-gemini" target="_blank" rel="noopener">在 freellm.net 查看全部</a></sub>
+
+#### <a href="https://freellm.net/providers/cohere" target="_blank" rel="noopener">Cohere</a>
 
 Command A, Aya, and embed models — 1,000 API calls/month.
 
-Base URL: `https://api.cohere.com/v2`
+Base URL: `https://api.cohere.com/v2` · <strong><a href="https://dashboard.cohere.com/api-keys" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
@@ -132,13 +133,14 @@ Base URL: `https://api.cohere.com/v2`
 | <a href="https://freellm.net/models/cohere/command-r7b/" target="_blank" rel="noopener"><code>command-r7b</code></a> | 128K | 4K | Text | 20 RPM |
 | <a href="https://freellm.net/models/cohere/command-a-218b/" target="_blank" rel="noopener"><code>command-a-218b</code></a> | 128K | 64K | Text | 20 RPM |
 | <a href="https://freellm.net/models/cohere/command-a-111b/" target="_blank" rel="noopener"><code>command-a-111b</code></a> | 256K | 8K | Text | 20 RPM |
-| 還有 5 個模型 → <a href="https://freellm.net/providers/cohere" target="_blank" rel="noopener">在 freellm.net 查看全部</a> | — | — | — | — |
 
-#### <a href="https://www.aionlabs.ai/app/api-keys/" target="_blank" rel="noopener">Aion Labs</a>
+<sub>還有 5 個模型 → <a href="https://freellm.net/providers/cohere" target="_blank" rel="noopener">在 freellm.net 查看全部</a></sub>
+
+#### <a href="https://freellm.net/providers/aion-labs" target="_blank" rel="noopener">Aion Labs</a>
 
 Aion 2.0 — daily token allowance, 131K context, no credit card.
 
-Base URL: `https://api.aionlabs.ai/v1`
+Base URL: `https://api.aionlabs.ai/v1` · <strong><a href="https://www.aionlabs.ai/app/api-keys/" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
@@ -147,11 +149,11 @@ Base URL: `https://api.aionlabs.ai/v1`
 | <a href="https://freellm.net/models/aion-labs/aion-labs-aion-2-0/" target="_blank" rel="noopener"><code>aion-labs/aion-2.0</code></a> | 128K | 32K | Text, Reasoning | 15 RPM, 20K TPD |
 | <a href="https://freellm.net/models/aion-labs/aion-labs-aion-rp-llama-3-1-8b/" target="_blank" rel="noopener"><code>aion-labs/aion-rp-llama-3.1-8b</code></a> | 32K | 32K | Text | 15 RPM, 20K TPD |
 
-#### <a href="https://open.bigmodel.cn/usercenter/apikeys" target="_blank" rel="noopener">Z AI (Zhipu AI)</a>
+#### <a href="https://freellm.net/providers/z-ai-zhipu-ai" target="_blank" rel="noopener">Z AI (Zhipu AI)</a>
 
 Zhipu GLM-4.7-Flash — 200K context, no credit card, 1 concurrent request.
 
-Base URL: `https://open.bigmodel.cn/api/paas/v4`
+Base URL: `https://open.bigmodel.cn/api/paas/v4` · <strong><a href="https://open.bigmodel.cn/usercenter/apikeys" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
@@ -160,11 +162,11 @@ Base URL: `https://open.bigmodel.cn/api/paas/v4`
 | <a href="https://freellm.net/models/z-ai-zhipu-ai/glm-4-5-air/" target="_blank" rel="noopener"><code>glm-4.5-air</code></a> | 131K | 98K | Text, Reasoning | - |
 | <a href="https://freellm.net/models/z-ai-zhipu-ai/glm-4-5-flash/" target="_blank" rel="noopener"><code>glm-4.5-flash</code></a> | 128K | 96K | Text, Reasoning | 1 concurrent request |
 
-#### <a href="https://console.x.ai/" target="_blank" rel="noopener">Grok (xAI)</a>
+#### <a href="https://freellm.net/providers/grok-xai" target="_blank" rel="noopener">Grok (xAI)</a>
 
 Grok-2 and Grok-2 Mini from xAI — $25/month free credits.
 
-Base URL: `https://api.x.ai/v1`
+Base URL: `https://api.x.ai/v1` · <strong><a href="https://console.x.ai/" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
@@ -175,11 +177,11 @@ Base URL: `https://api.x.ai/v1`
 
 託管開源或多廠商模型的聚合與推理平台。
 
-#### <a href="https://build.nvidia.com/settings/api-keys" target="_blank" rel="noopener">NVIDIA NIM</a>
+#### <a href="https://freellm.net/providers/nvidia-nim" target="_blank" rel="noopener">NVIDIA NIM</a>
 
 100+ open models from NVIDIA — no credit card, 40 RPM.
 
-Base URL: `https://integrate.api.nvidia.com/v1`
+Base URL: `https://integrate.api.nvidia.com/v1` · <strong><a href="https://build.nvidia.com/settings/api-keys" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
@@ -188,13 +190,14 @@ Base URL: `https://integrate.api.nvidia.com/v1`
 | <a href="https://freellm.net/models/nvidia-nim/moonshotai-kimi-k3-1-pro/" target="_blank" rel="noopener"><code>moonshotai/kimi-k3.1-pro</code></a> | 1M | 943K | Multimodal | Up to 40 RPM |
 | <a href="https://freellm.net/models/nvidia-nim/nvidia-nemotron-3-5-embed-8b/" target="_blank" rel="noopener"><code>nvidia/nemotron-3.5-embed-8b</code></a> | 131K | 8K | Embedding | Up to 40 RPM |
 | <a href="https://freellm.net/models/nvidia-nim/nvidia-llama-nemotron-embed-vl-1b-v2/" target="_blank" rel="noopener"><code>nvidia/llama-nemotron-embed-vl-1b-v2</code></a> | 131K | 8K | Text, Vision | Up to 40 RPM |
-| 還有 78 個模型 → <a href="https://freellm.net/providers/nvidia-nim" target="_blank" rel="noopener">在 freellm.net 查看全部</a> | — | — | — | — |
 
-#### <a href="https://modelscope.cn/my/myaccesstoken" target="_blank" rel="noopener">ModelScope</a>
+<sub>還有 78 個模型 → <a href="https://freellm.net/providers/nvidia-nim" target="_blank" rel="noopener">在 freellm.net 查看全部</a></sub>
+
+#### <a href="https://freellm.net/providers/modelscope" target="_blank" rel="noopener">ModelScope</a>
 
 Alibaba ModelScope — Qwen3.5, DeepSeek at 2,000 RPD free.
 
-Base URL: `https://api-inference.modelscope.cn/v1`
+Base URL: `https://api-inference.modelscope.cn/v1` · <strong><a href="https://modelscope.cn/my/myaccesstoken" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
@@ -203,13 +206,14 @@ Base URL: `https://api-inference.modelscope.cn/v1`
 | <a href="https://freellm.net/models/modelscope/nex-agi%2FNex-N2.5-Pro/" target="_blank" rel="noopener"><code>nex-agi/Nex-N2.5-Pro</code></a> | 8K | 4K | Text | - |
 | <a href="https://freellm.net/models/modelscope/Qwen%2FQwen3.8-Flash-Next/" target="_blank" rel="noopener"><code>Qwen/Qwen3.8-Flash-Next</code></a> | 8K | 4K | Text | - |
 | <a href="https://freellm.net/models/modelscope/early-access%2FEA-29B-A4B/" target="_blank" rel="noopener"><code>early-access/EA-29B-A4B</code></a> | 8K | 4K | Text | - |
-| 還有 30 個模型 → <a href="https://freellm.net/providers/modelscope" target="_blank" rel="noopener">在 freellm.net 查看全部</a> | — | — | — | — |
 
-#### <a href="https://openrouter.ai/workspaces/default/keys" target="_blank" rel="noopener">OpenRouter</a>
+<sub>還有 30 個模型 → <a href="https://freellm.net/providers/modelscope" target="_blank" rel="noopener">在 freellm.net 查看全部</a></sub>
+
+#### <a href="https://freellm.net/providers/openrouter" target="_blank" rel="noopener">OpenRouter</a>
 
 Single API key for 300+ models from every major lab. 50 RPD free; one-time $10 lifetime credit unlocks 1,000 RPD.
 
-Base URL: `https://openrouter.ai/api/v1`
+Base URL: `https://openrouter.ai/api/v1` · <strong><a href="https://openrouter.ai/workspaces/default/keys" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
@@ -218,13 +222,14 @@ Base URL: `https://openrouter.ai/api/v1`
 | <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-ultra-550b-a55b/" target="_blank" rel="noopener"><code>nvidia/nemotron-3-ultra-550b-a55b:free</code></a> | 1M | 65K | Text, Reasoning | See provider |
 | <a href="https://freellm.net/models/openrouter/dots-studio-dots-3-note-preview/" target="_blank" rel="noopener"><code>dots-studio/dots-3-note-preview:free</code></a> | 512K | 460K | Text, Vision, Reasoning | See provider |
 | <a href="https://freellm.net/models/openrouter/stealth-tinsel-alpha/" target="_blank" rel="noopener"><code>stealth/tinsel-alpha</code></a> | 1M | 943K | Multimodal | See provider |
-| 還有 22 個模型 → <a href="https://freellm.net/providers/openrouter" target="_blank" rel="noopener">在 freellm.net 查看全部</a> | — | — | — | — |
 
-#### <a href="https://dash.cloudflare.com/profile/api-tokens" target="_blank" rel="noopener">Cloudflare Workers AI</a>
+<sub>還有 22 個模型 → <a href="https://freellm.net/providers/openrouter" target="_blank" rel="noopener">在 freellm.net 查看全部</a></sub>
+
+#### <a href="https://freellm.net/providers/cloudflare-workers-ai" target="_blank" rel="noopener">Cloudflare Workers AI</a>
 
 Edge AI inference — 10,000 neurons/day, 50+ models.
 
-Base URL: `https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run`
+Base URL: `https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run` · <strong><a href="https://dash.cloudflare.com/profile/api-tokens" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
@@ -233,13 +238,14 @@ Base URL: `https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run`
 | <a href="https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fthinkingmachines%2Finkling-2-small/" target="_blank" rel="noopener"><code>@cf/thinkingmachines/inkling-2-small</code></a> | 8K | 4K | Text | - |
 | <a href="https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fzai-org%2Fglm-5.3/" target="_blank" rel="noopener"><code>@cf/zai-org/glm-5.3</code></a> | 8K | 4K | Text | - |
 | <a href="https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fdaily-co%2Fphonellm-mini-alpha-2/" target="_blank" rel="noopener"><code>@cf/daily-co/phonellm-mini-alpha-2</code></a> | 8K | 4K | Text | - |
-| 還有 20 個模型 → <a href="https://freellm.net/providers/cloudflare-workers-ai" target="_blank" rel="noopener">在 freellm.net 查看全部</a> | — | — | — | — |
 
-#### <a href="https://opencode.ai/auth" target="_blank" rel="noopener">OpenCode Zen</a>
+<sub>還有 20 個模型 → <a href="https://freellm.net/providers/cloudflare-workers-ai" target="_blank" rel="noopener">在 freellm.net 查看全部</a></sub>
+
+#### <a href="https://freellm.net/providers/opencode" target="_blank" rel="noopener">OpenCode Zen</a>
 
 OpenCode Zen provides no-card API access to coding and reasoning models for terminal-first AI workflows.
 
-Base URL: `https://opencode.ai/zen/v1`
+Base URL: `https://opencode.ai/zen/v1` · <strong><a href="https://opencode.ai/auth" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
@@ -248,13 +254,14 @@ Base URL: `https://opencode.ai/zen/v1`
 | <a href="https://freellm.net/models/opencode/mimo-v2-6-flash-free/" target="_blank" rel="noopener"><code>mimo-v2.6-flash-free</code></a> | 200K | — | Text | See provider |
 | <a href="https://freellm.net/models/opencode/deepseek-v4-1-flash-free/" target="_blank" rel="noopener"><code>deepseek-v4.1-flash-free</code></a> | 200K | — | Text | See provider |
 | <a href="https://freellm.net/models/opencode/iceman-free/" target="_blank" rel="noopener"><code>iceman-free</code></a> | 262K | — | Text | See provider |
-| 還有 15 個模型 → <a href="https://freellm.net/providers/opencode" target="_blank" rel="noopener">在 freellm.net 查看全部</a> | — | — | — | — |
 
-#### <a href="https://app.kilo.ai/profile" target="_blank" rel="noopener">Kilo Code</a>
+<sub>還有 15 個模型 → <a href="https://freellm.net/providers/opencode" target="_blank" rel="noopener">在 freellm.net 查看全部</a></sub>
+
+#### <a href="https://freellm.net/providers/kilo-code" target="_blank" rel="noopener">Kilo Code</a>
 
 Coding-optimized API gateway — routes to the best coding model.
 
-Base URL: `https://api.kilo.ai/api/gateway`
+Base URL: `https://api.kilo.ai/api/gateway` · <strong><a href="https://app.kilo.ai/profile" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
@@ -263,13 +270,14 @@ Base URL: `https://api.kilo.ai/api/gateway`
 | <a href="https://freellm.net/models/kilo-code/nvidia-nemotron-3-5-super-vl-free/" target="_blank" rel="noopener"><code>nvidia/nemotron-3.5-super-vl:free</code></a> | 1M | 131K | Multimodal | 200 req/hr |
 | <a href="https://freellm.net/models/kilo-code/stealth-glyph-cluster/" target="_blank" rel="noopener"><code>stealth/glyph-cluster</code></a> | 256K | 256K | Text, Reasoning | 200 req/hr |
 | <a href="https://freellm.net/models/kilo-code/dots-studio-dots-3-note-preview-free/" target="_blank" rel="noopener"><code>dots-studio/dots-3-note-preview:free</code></a> | 512K | 460K | Text, Vision, Reasoning | 200 req/hr |
-| 還有 11 個模型 → <a href="https://freellm.net/providers/kilo-code" target="_blank" rel="noopener">在 freellm.net 查看全部</a> | — | — | — | — |
 
-#### <a href="https://token.llm7.io" target="_blank" rel="noopener">LLM7.io</a>
+<sub>還有 11 個模型 → <a href="https://freellm.net/providers/kilo-code" target="_blank" rel="noopener">在 freellm.net 查看全部</a></sub>
+
+#### <a href="https://freellm.net/providers/llm7-io" target="_blank" rel="noopener">LLM7.io</a>
 
 Free OpenAI-compatible API hosting GPT-OSS, DeepSeek, Codestral &amp; Mistral.
 
-Base URL: `https://api.llm7.io/v1`
+Base URL: `https://api.llm7.io/v1` · <strong><a href="https://token.llm7.io" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
@@ -278,13 +286,14 @@ Base URL: `https://api.llm7.io/v1`
 | <a href="https://freellm.net/models/llm7-io/deepseek-v4-flash-0731/" target="_blank" rel="noopener"><code>DeepSeek-V4-Flash-0731</code></a> | 400K | 131K | Text, Reasoning | 60 RPM, 250 req/hr (free token) |
 | <a href="https://freellm.net/models/llm7-io/glm-5.2/" target="_blank" rel="noopener"><code>glm-5.2</code></a> | 1M | 131K | Text, Reasoning | - |
 | <a href="https://freellm.net/models/llm7-io/minimax-m3/" target="_blank" rel="noopener"><code>minimax-m3</code></a> | 1M | 512K | Multimodal | - |
-| 還有 6 個模型 → <a href="https://freellm.net/providers/llm7-io" target="_blank" rel="noopener">在 freellm.net 查看全部</a> | — | — | — | — |
 
-#### <a href="https://console.mistral.ai/api-keys" target="_blank" rel="noopener">Mistral AI</a>
+<sub>還有 6 個模型 → <a href="https://freellm.net/providers/llm7-io" target="_blank" rel="noopener">在 freellm.net 查看全部</a></sub>
+
+#### <a href="https://freellm.net/providers/mistral-ai" target="_blank" rel="noopener">Mistral AI</a>
 
 Monthly API credits — $10 observed on a Free account; metered pricing applies.
 
-Base URL: `https://api.mistral.ai/v1`
+Base URL: `https://api.mistral.ai/v1` · <strong><a href="https://console.mistral.ai/api-keys" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
@@ -293,13 +302,14 @@ Base URL: `https://api.mistral.ai/v1`
 | <a href="https://freellm.net/models/mistral-ai/mistral-small-4/" target="_blank" rel="noopener"><code>mistral-small-4</code></a> | 256K | 131K | Text | &#126;1 RPS, 500K TPM |
 | <a href="https://freellm.net/models/mistral-ai/mistral-large-3/" target="_blank" rel="noopener"><code>mistral-large-3</code></a> | 256K | 131K | Text | &#126;1 RPS, 500K TPM |
 | <a href="https://freellm.net/models/mistral-ai/ministral-3-8b/" target="_blank" rel="noopener"><code>ministral-3-8b</code></a> | 256K | 131K | Text | &#126;1 RPS, 500K TPM |
-| 還有 5 個模型 → <a href="https://freellm.net/providers/mistral-ai" target="_blank" rel="noopener">在 freellm.net 查看全部</a> | — | — | — | — |
 
-#### <a href="https://console.groq.com/keys" target="_blank" rel="noopener">Groq</a>
+<sub>還有 5 個模型 → <a href="https://freellm.net/providers/mistral-ai" target="_blank" rel="noopener">在 freellm.net 查看全部</a></sub>
+
+#### <a href="https://freellm.net/providers/groq" target="_blank" rel="noopener">Groq</a>
 
 World's fastest LLM inference — ultra-low latency, free tier.
 
-Base URL: `https://api.groq.com/openai/v1`
+Base URL: `https://api.groq.com/openai/v1` · <strong><a href="https://console.groq.com/keys" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
@@ -308,13 +318,14 @@ Base URL: `https://api.groq.com/openai/v1`
 | <a href="https://freellm.net/models/groq/openai-gpt-oss-120b-2/" target="_blank" rel="noopener"><code>openai/gpt-oss-120b</code></a> | 131K | 65K | Text, Reasoning | 30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD |
 | <a href="https://freellm.net/models/groq/meta-llama%2Fllama-prompt-guard-2-22m/" target="_blank" rel="noopener"><code>meta-llama/llama-prompt-guard-2-22m</code></a> | 8K | 4K | Text | - |
 | <a href="https://freellm.net/models/groq/meta-llama%2Fllama-prompt-guard-2-86m/" target="_blank" rel="noopener"><code>meta-llama/llama-prompt-guard-2-86m</code></a> | 8K | 4K | Text | - |
-| 還有 4 個模型 → <a href="https://freellm.net/providers/groq" target="_blank" rel="noopener">在 freellm.net 查看全部</a> | — | — | — | — |
 
-#### <a href="https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/" target="_blank" rel="noopener">OVHcloud AI Endpoints</a>
+<sub>還有 4 個模型 → <a href="https://freellm.net/providers/groq" target="_blank" rel="noopener">在 freellm.net 查看全部</a></sub>
+
+#### <a href="https://freellm.net/providers/ovhcloud-ai-endpoints" target="_blank" rel="noopener">OVHcloud AI Endpoints</a>
 
 EU-hosted free LLM APIs — GDPR compliant, no registration for anonymous tier.
 
-Base URL: `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1`
+Base URL: `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` · <strong><a href="https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
@@ -323,13 +334,14 @@ Base URL: `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1`
 | <a href="https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-5-9b/" target="_blank" rel="noopener"><code>qwen3.5-9b</code></a> | 262K | 8K | Multimodal | 2 RPM (anonymous) |
 | <a href="https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-5-397b-a17b/" target="_blank" rel="noopener"><code>qwen3.5-397b-a17b</code></a> | 262K | 32K | Multimodal | 2 RPM (anonymous) |
 | <a href="https://freellm.net/models/ovhcloud-ai-endpoints/gpt-oss-120b/" target="_blank" rel="noopener"><code>gpt-oss-120b</code></a> | 131K | 32K | Text, Reasoning | 2 RPM (anonymous) |
-| 還有 3 個模型 → <a href="https://freellm.net/providers/ovhcloud-ai-endpoints" target="_blank" rel="noopener">在 freellm.net 查看全部</a> | — | — | — | — |
 
-#### <a href="https://platform.agnes-ai.com/settings/apiKeys" target="_blank" rel="noopener">Agnes AI</a>
+<sub>還有 3 個模型 → <a href="https://freellm.net/providers/ovhcloud-ai-endpoints" target="_blank" rel="noopener">在 freellm.net 查看全部</a></sub>
+
+#### <a href="https://freellm.net/providers/agnes-ai" target="_blank" rel="noopener">Agnes AI</a>
 
 Advanced multimodal models by Sapiens AI for agentic, visual, and creative applications.
 
-Base URL: `https://apihub.agnes-ai.com/v1`
+Base URL: `https://apihub.agnes-ai.com/v1` · <strong><a href="https://platform.agnes-ai.com/settings/apiKeys" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
@@ -338,11 +350,12 @@ Base URL: `https://apihub.agnes-ai.com/v1`
 | <a href="https://freellm.net/models/agnes-ai/agnes-2.5-flash/" target="_blank" rel="noopener"><code>agnes-2.5-flash</code></a> | 256K | 64K | Multimodal | Dynamic (30 RPM) |
 | <a href="https://freellm.net/models/agnes-ai/agnes-image-2.1-flash/" target="_blank" rel="noopener"><code>agnes-image-2.1-flash</code></a> | 4K | 4K | Vision | 30 RPM (1K) |
 | <a href="https://freellm.net/models/agnes-ai/agnes-image-2.0-flash/" target="_blank" rel="noopener"><code>agnes-image-2.0-flash</code></a> | 4K | 4K | Vision | 30 RPM (1K) |
-| 還有 1 個模型 → <a href="https://freellm.net/providers/agnes-ai" target="_blank" rel="noopener">在 freellm.net 查看全部</a> | — | — | — | — |
 
-#### <a href="https://app.gonkabroker.com/signup" target="_blank" rel="noopener">Gonka Broker</a>
+<sub>還有 1 個模型 → <a href="https://freellm.net/providers/agnes-ai" target="_blank" rel="noopener">在 freellm.net 查看全部</a></sub>
 
-Base URL: `https://proxy.gonkabroker.com/v1`
+#### <a href="https://freellm.net/providers/gonka-broker" target="_blank" rel="noopener">Gonka Broker</a>
+
+Base URL: `https://proxy.gonkabroker.com/v1` · <strong><a href="https://app.gonkabroker.com/signup" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
@@ -351,44 +364,44 @@ Base URL: `https://proxy.gonkabroker.com/v1`
 | <a href="https://freellm.net/models/gonka-broker/minimaxai-minimax-m2-7/" target="_blank" rel="noopener"><code>MiniMaxAI/MiniMax-M2.7</code></a> | 200K | 16K | Text, Reasoning | &#126;1M tokens/mo (shared, varies by model) |
 | <a href="https://freellm.net/models/gonka-broker/baai-bge-m3/" target="_blank" rel="noopener"><code>BAAI/bge-m3</code></a> | 8K | — | Text | &#126;1M tokens/mo (shared, varies by model) |
 
-#### <a href="https://chutes.ai/" target="_blank" rel="noopener">Chutes.ai</a>
+#### <a href="https://freellm.net/providers/chutes-ai" target="_blank" rel="noopener">Chutes.ai</a>
 
 Community-powered AI — DeepSeek-R1 and Llama 3.1 70B, no card.
 
-Base URL: `https://llm.chutes.ai/v1`
+Base URL: `https://llm.chutes.ai/v1` · <strong><a href="https://chutes.ai/" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
 | <a href="https://freellm.net/models/chutes-ai/deepseek-ai-deepseek-r1/" target="_blank" rel="noopener"><code>deepseek-ai/DeepSeek-R1</code></a> | 131K | 32K | Text, Reasoning | Community-powered, no hard cap |
 | <a href="https://freellm.net/models/chutes-ai/meta-llama-meta-llama-3-1-70b-instruct/" target="_blank" rel="noopener"><code>meta-llama/Meta-Llama-3.1-70B-Instruct</code></a> | 131K | 8K | Text | Community-powered, no hard cap |
 
-#### <a href="https://glhf.chat/" target="_blank" rel="noopener">Glhf.chat</a>
+#### <a href="https://freellm.net/providers/glhf-chat" target="_blank" rel="noopener">Glhf.chat</a>
 
 Unlimited free inference — Llama 3.1 70B and Mixtral 8x7B.
 
-Base URL: `https://glhf.chat/api/openai/v1`
+Base URL: `https://glhf.chat/api/openai/v1` · <strong><a href="https://glhf.chat/" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
 | <a href="https://freellm.net/models/glhf-chat/meta-llama-meta-llama-3-1-70b-instruct-2/" target="_blank" rel="noopener"><code>meta-llama/Meta-Llama-3.1-70B-Instruct</code></a> | 131K | 8K | Text | Unlimited for free models |
 | <a href="https://freellm.net/models/glhf-chat/mistralai-mixtral-8x7b-instruct-v0-1/" target="_blank" rel="noopener"><code>mistralai/Mixtral-8x7B-Instruct-v0.1</code></a> | 32K | 32K | Text | Unlimited for free models |
 
-#### <a href="https://ollama.com/settings/keys" target="_blank" rel="noopener">Ollama Cloud</a>
+#### <a href="https://freellm.net/providers/ollama-cloud" target="_blank" rel="noopener">Ollama Cloud</a>
 
 Ollama Cloud — run Llama, Qwen, Gemma via Ollama API in the cloud.
 
-Base URL: `https://ollama.com/v1`
+Base URL: `https://ollama.com/v1` · <strong><a href="https://ollama.com/settings/keys" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
 | <a href="https://freellm.net/models/ollama-cloud/deepseek-v4-pro/" target="_blank" rel="noopener"><code>deepseek-v4-pro:0813</code></a> | 1M | 131K | Text, Reasoning | Session/weekly limits (unpublished) |
 | <a href="https://freellm.net/models/ollama-cloud/minimax-m3/" target="_blank" rel="noopener"><code>minimax-m3</code></a> | 512K | 131K | Multimodal | Session/weekly limits (unpublished) |
 
-#### <a href="https://cloud.siliconflow.cn/account/ak" target="_blank" rel="noopener">SiliconFlow</a>
+#### <a href="https://freellm.net/providers/siliconflow" target="_blank" rel="noopener">SiliconFlow</a>
 
 Low-latency China &amp; APAC free LLM API — Qwen, DeepSeek &amp; BGE at up to 1,000 RPM.
 
-Base URL: `https://api.siliconflow.cn/v1`
+Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.siliconflow.cn/account/ak" target="_blank" rel="noopener">取得 API Key →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
