@@ -104,7 +104,7 @@ Utilisation hebdomadaire de tokens suivie chaque jour via <a href="https://freel
 
 ## Détails des fournisseurs
 
-Cliquez sur le nom d'un fournisseur pour voir ses caractéristiques complètes sur freellm.net, ou sur **Obtenir la clé →** pour accéder directement à sa console. La plupart proposent un endpoint compatible OpenAI.
+Comparez les offres gratuites permanentes, les fenêtres de contexte et les clés API gratuites. Cliquez sur le nom d'un fournisseur pour voir ses caractéristiques complètes sur freellm.net, ou sur **Obtenir la clé →** pour accéder directement à sa console. La plupart proposent un endpoint compatible OpenAI.
 
 <!-- BEGIN_PROVIDER_DETAILS -->
 > **API des fournisseurs** — API gratuites exploitées directement par les laboratoires qui entraînent les modèles.
@@ -416,7 +416,7 @@ Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.sili
 
 ## Configuration en un clic
 
-Fini d'éditer des fichiers de configuration à la main ou de changer de clé à chaque erreur `429`.
+Fini d'éditer des fichiers de configuration à la main ou de changer vos clés API gratuites à chaque erreur `429` de vos coding agents.
 
 **Desktop (recommandé — 1 clic + bascule auto) :** **<a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a>** (<a href="https://github.com/open-free-llm-api/openlapwing/blob/main/docs/i18n/README.fr.md" target="_blank" rel="noopener">GitHub</a>) regroupe toutes vos clés gratuites derrière un endpoint local (`127.0.0.1:8399`) avec bascule automatique sur `429`, traduction inter-protocoles sans perte et intégration en 1 clic pour **Claude Code, Codex, OpenCode, Pi, Antigravity CLI, Hermes & OpenClaw**.
 
@@ -442,7 +442,7 @@ Fini d'éditer des fichiers de configuration à la main ou de changer de clé à
 
 Vous connaissez une offre gratuite manquante ou une limite obsolète ? Consultez <a href="./CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a> et ouvrez une <a href="https://github.com/open-free-llm-api/awesome-freellm-apis/issues" target="_blank" rel="noopener">issue</a> ou une PR.
 
-<sub>Vous préférez du 100 % local hors ligne ? Essayez <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>, <a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a> ou <a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noopener">llama.cpp</a>.</sub>
+<sub>Vous préférez du 100 % local auto-hébergé hors ligne ? Essayez <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>, <a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a> ou <a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noopener">llama.cpp</a>.</sub>
 
 ## Liens
 
