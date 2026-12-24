@@ -31,6 +31,8 @@
 
 ---
 
+<p align="center"><sub>免费维护、每日同步 · GitHub 月浏览 &#126;79K（&#126;39K 开发者）· <a href="https://freellm.net/submit" target="_blank" rel="noopener">赞助本列表 →</a></sub></p>
+
 ## 目录
 
 - [免费提供商目录](#free-provider-directory)

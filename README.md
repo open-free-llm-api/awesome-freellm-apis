@@ -31,6 +31,8 @@
 
 ---
 
+<p align="center"><sub>Kept free &amp; synced daily · &#126;79K GitHub views/mo (&#126;39K developers) · <a href="https://freellm.net/submit" target="_blank" rel="noopener">Sponsor this list →</a></sub></p>
+
 ## Contents
 
 - [Free Provider Directory](#free-provider-directory)

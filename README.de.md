@@ -31,6 +31,8 @@
 
 ---
 
+<p align="center"><sub>Kostenlos &amp; täglich aktualisiert · &#126;79K GitHub-Aufrufe/Monat (&#126;39K Entwickler) · <a href="https://freellm.net/submit" target="_blank" rel="noopener">Liste sponsern →</a></sub></p>
+
 ## Inhalt
 
 - [Kostenlose Anbieter](#free-provider-directory)
