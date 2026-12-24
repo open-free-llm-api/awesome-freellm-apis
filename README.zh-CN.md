@@ -23,7 +23,7 @@
 <!-- END_AUTO_UPDATE_BADGE -->
 
 <p align="center">
-  <sub><a href="README.md" target="_blank" rel="noopener">English</a> · <a href="README.zh-CN.md" target="_blank" rel="noopener">简体中文</a> · <a href="README.zh-TW.md" target="_blank" rel="noopener">繁體中文</a> · <a href="README.ja.md" target="_blank" rel="noopener">日本語</a> · <a href="README.ko.md" target="_blank" rel="noopener">한국어</a></sub>
+  <sub><a href="README.md" target="_blank" rel="noopener">English</a> · <a href="README.zh-CN.md" target="_blank" rel="noopener">简体中文</a> · <a href="README.zh-TW.md" target="_blank" rel="noopener">繁體中文</a> · <a href="README.ja.md" target="_blank" rel="noopener">日本語</a> · <a href="README.ko.md" target="_blank" rel="noopener">한국어</a> · <a href="README.de.md" target="_blank" rel="noopener">Deutsch</a> · <a href="README.fr.md" target="_blank" rel="noopener">Français</a></sub>
 </p>
 
 ---
