@@ -31,6 +31,8 @@
 
 ---
 
+<p align="center"><sub>무료 유지 · 매일 동기화 · GitHub 월간 &#126;79K 조회(&#126;39K 개발자) · <a href="https://freellm.net/submit" target="_blank" rel="noopener">스폰서 참여 →</a></sub></p>
+
 ## 목차
 
 - [무료 제공업체 디렉토리](#free-provider-directory)

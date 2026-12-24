@@ -31,6 +31,8 @@
 
 ---
 
+<p align="center"><sub>Gratuit et synchronisé chaque jour · &#126;79K vues GitHub/mois (&#126;39K développeurs) · <a href="https://freellm.net/submit" target="_blank" rel="noopener">Sponsoriser cette liste →</a></sub></p>
+
 ## Sommaire
 
 - [Fournisseurs gratuits](#free-provider-directory)

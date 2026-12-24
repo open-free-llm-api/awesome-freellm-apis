@@ -31,6 +31,8 @@
 
 ---
 
+<p align="center"><sub>無料維持・毎日同期 · GitHub 月間 &#126;79K 閲覧（&#126;39K 開発者）· <a href="https://freellm.net/submit" target="_blank" rel="noopener">スポンサーになる →</a></sub></p>
+
 ## 目次
 
 - [無料プロバイダー一覧](#free-provider-directory)
