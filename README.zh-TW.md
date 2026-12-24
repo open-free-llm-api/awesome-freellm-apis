@@ -6,6 +6,10 @@
 </p>
 
 <p align="center">
+  <sub>以上免費 API 皆可透過 <a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a> 統一調度 — 一個入口，告別 429 中斷。</sub>
+</p>
+
+<p align="center">
   <a href="https://freellm.net" target="_blank" rel="noopener"><strong>🌐 freellm.net</strong></a> ·
   <a href="https://freellm.net/models/" target="_blank" rel="noopener">瀏覽模型</a> ·
   <a href="https://freellm.net/playground/" target="_blank" rel="noopener">線上體驗</a> ·

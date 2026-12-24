@@ -6,6 +6,10 @@
 </p>
 
 <p align="center">
+  <sub>これらの無料 API はすべて <a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a> で一括管理できます — 1つのエンドポイントで 429 の中断ゼロ。</sub>
+</p>
+
+<p align="center">
   <a href="https://freellm.net" target="_blank" rel="noopener"><strong>🌐 freellm.net</strong></a> ·
   <a href="https://freellm.net/models/" target="_blank" rel="noopener">モデル一覧</a> ·
   <a href="https://freellm.net/playground/" target="_blank" rel="noopener">プレイグラウンド</a> ·
