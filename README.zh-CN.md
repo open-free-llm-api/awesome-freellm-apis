@@ -1,9 +1,12 @@
+<h1 align="center">awesome-free-llm-apis</h1>
+
 <p align="center">
-  <h1 align="center">awesome-free-llm-apis</h1>
-  <!-- AUTO_STATS -->
+  <a href="https://awesome.re" target="_blank" rel="noopener"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome" /></a>
+</p>
+
+<!-- AUTO_STATS -->
   <p align="center"><strong>296+ 免费大模型 API，来自 21 个提供商</strong> — 每日自动同步 · 每 3 天探针实测 · 人工核验。</p>
 <!-- END_AUTO_STATS -->
-</p>
 
 <p align="center">
   <sub>以上免费 API 均可通过 <a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a> 统一调度 — 一个入口，告别 429 中断。</sub>
@@ -15,16 +18,12 @@
   <a href="https://freellm.net/playground/" target="_blank" rel="noopener">在线体验</a> ·
   <a href="https://freellm.net/config/" target="_blank" rel="noopener">配置生成器</a> ·
   <a href="https://freellm.net/free-llm-api-keys/" target="_blank" rel="noopener">API 密钥</a> ·
-  <a href="https://github.com/open-free-llm-api/openlapwing/blob/main/README_ZH.md" target="_blank" rel="noopener"><strong>OpenLapwing</strong></a>
+  <a href="./STATUS.md" target="_blank" rel="noopener">🟢 状态</a>
 </p>
 
 <p align="center">
   <img alt="Provider Logos" src="assets/provider-logos-marquee.svg" width="100%" />
 </p>
-
-<!-- AUTO_UPDATE_BADGE -->
-  <p align="center"><sub>🔄 同步自 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> · 目录数据更新: 2026-12-24 · README 生成: 2026-12-24 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 服务状态</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">实时看板 →</a></sub></p>
-<!-- END_AUTO_UPDATE_BADGE -->
 
 <p align="center">
   <sub><a href="README.md" target="_blank" rel="noopener">English</a> · <a href="README.zh-CN.md" target="_blank" rel="noopener">简体中文</a> · <a href="README.zh-TW.md" target="_blank" rel="noopener">繁體中文</a> · <a href="README.ja.md" target="_blank" rel="noopener">日本語</a> · <a href="README.ko.md" target="_blank" rel="noopener">한국어</a> · <a href="README.de.md" target="_blank" rel="noopener">Deutsch</a> · <a href="README.fr.md" target="_blank" rel="noopener">Français</a></sub>
@@ -45,6 +44,10 @@
 <!-- AUTO_DIRECTORY_HEADING -->
 ## 21 免费提供商目录
 <!-- END_AUTO_DIRECTORY_HEADING -->
+
+<!-- AUTO_UPDATE_BADGE -->
+<sub>🔄 同步自 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> · 目录数据更新: 2026-12-24 · README 生成: 2026-12-24 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 服务状态</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">实时看板 →</a></sub>
+<!-- END_AUTO_UPDATE_BADGE -->
 
 <!-- BEGIN_PROVIDER_DIRECTORY -->
 | Provider | Models | Access | Max Ctx | Modalities | API Key |

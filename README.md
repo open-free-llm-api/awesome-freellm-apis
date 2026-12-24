@@ -1,9 +1,12 @@
+<h1 align="center">awesome-free-llm-apis</h1>
+
 <p align="center">
-  <h1 align="center">awesome-free-llm-apis</h1>
-  <!-- AUTO_STATS -->
+  <a href="https://awesome.re" target="_blank" rel="noopener"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome" /></a>
+</p>
+
+<!-- AUTO_STATS -->
   <p align="center"><strong>296+ free LLM APIs from 21 providers</strong> — synced daily, probed every 3 days, manually reviewed.</p>
 <!-- END_AUTO_STATS -->
-</p>
 
 <p align="center">
   <sub>All of these free APIs work together in <a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a> — one endpoint, zero 429 downtime.</sub>
@@ -15,16 +18,12 @@
   <a href="https://freellm.net/playground/" target="_blank" rel="noopener">Playground</a> ·
   <a href="https://freellm.net/config/" target="_blank" rel="noopener">Config</a> ·
   <a href="https://freellm.net/free-llm-api-keys/" target="_blank" rel="noopener">API Keys</a> ·
-  <a href="https://openlapwing.org" target="_blank" rel="noopener"><strong>OpenLapwing</strong></a>
+  <a href="./STATUS.md" target="_blank" rel="noopener">🟢 Status</a>
 </p>
 
 <p align="center">
   <img alt="Provider Logos" src="assets/provider-logos-marquee.svg" width="100%" />
 </p>
-
-<!-- AUTO_UPDATE_BADGE -->
-  <p align="center"><sub>🔄 Synced from <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> · Catalog data updated: 2026-12-24 · README generated: 2026-12-24 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 Live Status</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">Dashboard →</a></sub></p>
-<!-- END_AUTO_UPDATE_BADGE -->
 
 <p align="center">
   <sub><a href="README.md" target="_blank" rel="noopener">English</a> · <a href="README.zh-CN.md" target="_blank" rel="noopener">简体中文</a> · <a href="README.zh-TW.md" target="_blank" rel="noopener">繁體中文</a> · <a href="README.ja.md" target="_blank" rel="noopener">日本語</a> · <a href="README.ko.md" target="_blank" rel="noopener">한국어</a> · <a href="README.de.md" target="_blank" rel="noopener">Deutsch</a> · <a href="README.fr.md" target="_blank" rel="noopener">Français</a></sub>
@@ -45,6 +44,10 @@
 <!-- AUTO_DIRECTORY_HEADING -->
 ## 21 Free Provider Directory
 <!-- END_AUTO_DIRECTORY_HEADING -->
+
+<!-- AUTO_UPDATE_BADGE -->
+<sub>🔄 Synced from <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> · Catalog data updated: 2026-12-24 · README generated: 2026-12-24 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 Live Status</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">Dashboard →</a></sub>
+<!-- END_AUTO_UPDATE_BADGE -->
 
 <!-- BEGIN_PROVIDER_DIRECTORY -->
 | Provider | Models | Access | Max Ctx | Modalities | API Key |

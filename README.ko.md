@@ -1,9 +1,12 @@
+<h1 align="center">awesome-free-llm-apis</h1>
+
 <p align="center">
-  <h1 align="center">awesome-free-llm-apis</h1>
-  <!-- AUTO_STATS -->
+  <a href="https://awesome.re" target="_blank" rel="noopener"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome" /></a>
+</p>
+
+<!-- AUTO_STATS -->
   <p align="center"><strong>21개 제공업체, 296+개의 무료 LLM API</strong> — 매일 자동 동기화 · 3일마다 프로브 실측 · 수동 검증.</p>
 <!-- END_AUTO_STATS -->
-</p>
 
 <p align="center">
   <sub>이 모든 무료 API를 <a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a> 하나로 통합 — 단일 엔드포인트, 429 중단 없음.</sub>
@@ -15,16 +18,12 @@
   <a href="https://freellm.net/playground/" target="_blank" rel="noopener">플레이그라운드</a> ·
   <a href="https://freellm.net/config/" target="_blank" rel="noopener">설정 생성</a> ·
   <a href="https://freellm.net/free-llm-api-keys/" target="_blank" rel="noopener">API 키</a> ·
-  <a href="https://openlapwing.org" target="_blank" rel="noopener"><strong>OpenLapwing</strong></a>
+  <a href="./STATUS.md" target="_blank" rel="noopener">🟢 상태</a>
 </p>
 
 <p align="center">
   <img alt="Provider Logos" src="assets/provider-logos-marquee.svg" width="100%" />
 </p>
-
-<!-- AUTO_UPDATE_BADGE -->
-  <p align="center"><sub>🔄 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a>에서 동기화 · 카탈로그 데이터 업데이트: 2026-12-24 · README 생성: 2026-12-24 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 상태</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">대시보드 →</a></sub></p>
-<!-- END_AUTO_UPDATE_BADGE -->
 
 <p align="center">
   <sub><a href="README.md" target="_blank" rel="noopener">English</a> · <a href="README.zh-CN.md" target="_blank" rel="noopener">简体中文</a> · <a href="README.zh-TW.md" target="_blank" rel="noopener">繁體中文</a> · <a href="README.ja.md" target="_blank" rel="noopener">日本語</a> · <a href="README.ko.md" target="_blank" rel="noopener">한국어</a> · <a href="README.de.md" target="_blank" rel="noopener">Deutsch</a> · <a href="README.fr.md" target="_blank" rel="noopener">Français</a></sub>
@@ -45,6 +44,10 @@
 <!-- AUTO_DIRECTORY_HEADING -->
 ## 21 무료 제공업체 디렉토리
 <!-- END_AUTO_DIRECTORY_HEADING -->
+
+<!-- AUTO_UPDATE_BADGE -->
+<sub>🔄 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a>에서 동기화 · 카탈로그 데이터 업데이트: 2026-12-24 · README 생성: 2026-12-24 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 상태</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">대시보드 →</a></sub>
+<!-- END_AUTO_UPDATE_BADGE -->
 
 <!-- BEGIN_PROVIDER_DIRECTORY -->
 | Provider | Models | Access | Max Ctx | Modalities | API Key |
