@@ -464,6 +464,8 @@ Coding Agent가 `429` 한도에 걸릴 때마다 설정 파일과 무료 API 키
   </picture>
 </a>
 
+<p align="center"><sub>GitHub 월간 &#126;79K 조회(&#126;39K 개발자) · &#126;7K stars · <a href="https://freellm.net/submit" target="_blank" rel="noopener">스폰서 되기 →</a></sub></p>
+
 ## 라이선스
 
 MIT © <a href="https://github.com/open-free-llm-api" target="_blank" rel="noopener">open-free-llm-api</a>
