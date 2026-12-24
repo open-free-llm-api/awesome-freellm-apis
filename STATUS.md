@@ -1,6 +1,6 @@
 # 🟢 Free LLM API Live Health & Status Report
 
-> **Catalog Data Updated:** 2026-12-23 · **Report Generated:** 2026-12-23 · Verified via <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a>  
+> **Catalog Data Updated:** 2026-12-24 · **Report Generated:** 2026-12-24 · Verified via <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a>  
 > **Interactive Web Dashboard:** <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">https://freellm.net/free-llm-api-status</a>  
 > **Machine-Readable Snapshot:** [status.json](./status.json)
 
@@ -14,7 +14,7 @@
 | 🟢 **Operational** | **23** (100.0%) |
 | 🟡 **Degraded / Partial** | **0** |
 | 🔴 **Offline** | **0** |
-| **Total Free Models** | **302** |
+| **Total Free Models** | **301** |
 
 ---
 
@@ -24,7 +24,7 @@
 | :--- | :---: | :--- | :---: | :---: | :--- |
 | **NVIDIA NIM** | 🟢 Operational | OpenAI Chat Completions | 83 | 1M | 100+ open models from NVIDIA — no credit card, 40 RPM. |
 | **ModelScope** | 🟢 Operational | OpenAI Chat Completions, OpenAI Responses | 35 | 1M | Alibaba ModelScope — Qwen3.5, DeepSeek at 2,000 RPD free. |
-| **OpenRouter** | 🟢 Operational | OpenAI Chat Completions, OpenAI Responses | 27 | 1M | Single API key for 300+ models from every major lab. |
+| **OpenRouter** | 🟢 Operational | OpenAI Chat Completions, OpenAI Responses | 26 | 1M | Single API key for 300+ models from every major lab. |
 | **Cloudflare Workers AI** | 🟢 Operational | Cloudflare Workers AI native run, OpenAI Chat Completions | 25 | 256K | Edge AI inference — 10,000 neurons/day, 50+ models. |
 | **OpenCode Zen** | 🟢 Operational | OpenAI Chat Completions | 20 | 4M | OpenCode Zen provides no-card API access to coding and reasoning models for termin... |
 | **Kilo Code** | 🟢 Operational | OpenAI SDK-compatible (Chat Completions) | 16 | 1M | Coding-optimized API gateway — routes to the best coding model. |
@@ -36,8 +36,8 @@
 | **OVHcloud AI Endpoints** | 🟢 Operational | OpenAI SDK-compatible (Chat Completions) | 8 | 262K | EU-hosted free LLM APIs — GDPR compliant, no registration for anonymous tier. |
 | **Agnes AI** | 🟢 Operational | OpenAI Chat Completions, OpenAI Responses | 6 | 256K | Advanced multimodal models by Sapiens AI for agentic, visual, and creative applica... |
 | **Aion Labs** | 🟢 Operational | Aion REST API (not OpenAI-compatible) | 4 | 128K | Aion 2.0 — daily token allowance, 131K context, no credit card. |
-| **Gonka Broker** | 🟢 Operational | OpenAI Compatible | 4 | 400K | - |
 | **Z AI (Zhipu AI)** | 🟢 Operational | OpenAI Chat Completions | 4 | 200K | Zhipu GLM-4.7-Flash — 200K context, no credit card, 1 concurrent request. |
+| **Gonka Broker** | 🟢 Operational | OpenAI Compatible | 4 | 400K | - |
 | **Perch AI** | 🟢 Operational | No public API — web, desktop and CLI chat workbench only; bring your own API key on any plan. | 3 | 0 | Free chat workbench with a rotating pool of frontier models — no card, no API. |
 | **Chutes.ai** | 🟢 Operational | OpenAI SDK-compatible (Chat Completions) | 2 | 131K | Community-powered AI — DeepSeek-R1 and Llama 3.1 70B, no card. |
 | **Glhf.chat** | 🟢 Operational | OpenAI SDK-compatible (Chat Completions) | 2 | 131K | Unlimited free inference — Llama 3.1 70B and Mixtral 8x7B. |
