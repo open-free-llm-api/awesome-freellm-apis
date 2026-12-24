@@ -6,6 +6,10 @@
 </p>
 
 <p align="center">
+  <sub>이 모든 무료 API를 <a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a> 하나로 통합 — 단일 엔드포인트, 429 중단 없음.</sub>
+</p>
+
+<p align="center">
   <a href="https://freellm.net" target="_blank" rel="noopener"><strong>🌐 freellm.net</strong></a> ·
   <a href="https://freellm.net/models/" target="_blank" rel="noopener">모델 찾기</a> ·
   <a href="https://freellm.net/playground/" target="_blank" rel="noopener">플레이그라운드</a> ·

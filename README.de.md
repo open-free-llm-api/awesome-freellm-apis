@@ -6,6 +6,10 @@
 </p>
 
 <p align="center">
+  <sub>Alle diese kostenlosen APIs arbeiten in <a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a> zusammen — ein Endpunkt, keine 429-Ausfälle.</sub>
+</p>
+
+<p align="center">
   <a href="https://freellm.net" target="_blank" rel="noopener"><strong>🌐 freellm.net</strong></a> ·
   <a href="https://freellm.net/models/" target="_blank" rel="noopener">Modelle</a> ·
   <a href="https://freellm.net/playground/" target="_blank" rel="noopener">Playground</a> ·

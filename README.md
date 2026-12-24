@@ -6,6 +6,10 @@
 </p>
 
 <p align="center">
+  <sub>All of these free APIs work together in <a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a> — one endpoint, zero 429 downtime.</sub>
+</p>
+
+<p align="center">
   <a href="https://freellm.net" target="_blank" rel="noopener"><strong>🌐 freellm.net</strong></a> ·
   <a href="https://freellm.net/models/" target="_blank" rel="noopener">Models</a> ·
   <a href="https://freellm.net/playground/" target="_blank" rel="noopener">Playground</a> ·
