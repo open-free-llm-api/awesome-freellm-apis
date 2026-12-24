@@ -104,7 +104,7 @@ Weekly token usage tracked daily via <a href="https://freellm.net" target="_blan
 
 ## Provider Details
 
-Click any provider name for full specs on freellm.net, or click **Get API Key →** to open the provider console. Most providers expose an OpenAI-compatible endpoint.
+Compare permanent free tiers, context windows, and free API keys. Click any provider name for full specs on freellm.net, or click **Get API Key →** to open the provider console. Most providers expose an OpenAI-compatible endpoint.
 
 <!-- BEGIN_PROVIDER_DETAILS -->
 > **Provider APIs** — APIs operated directly by the labs that train the models.
@@ -416,7 +416,7 @@ Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.sili
 
 ## One-Click Setup
 
-Skip hand-editing config files and swapping keys every time a free tier hits `429`.
+Skip hand-editing config files and swapping free API keys every time your coding agents hit `429`.
 
 **Desktop (recommended — 1-click + auto failover):** **<a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a>** (<a href="https://github.com/open-free-llm-api/openlapwing" target="_blank" rel="noopener">GitHub</a>) puts all your free keys behind one local endpoint (`127.0.0.1:8399`) with automatic `429` failover, lossless cross-protocol translation, and 1-click setup for **Claude Code, Codex, OpenCode, Pi, Antigravity CLI, Hermes & OpenClaw**.
 
@@ -442,7 +442,7 @@ Skip hand-editing config files and swapping keys every time a free tier hits `42
 
 Found a missing free tier or outdated rate limit? Read <a href="./CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a> and open an <a href="https://github.com/open-free-llm-api/awesome-freellm-apis/issues" target="_blank" rel="noopener">issue</a> or PR.
 
-<sub>Prefer 100% offline local models? Try <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>, <a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a>, or <a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noopener">llama.cpp</a>.</sub>
+<sub>Prefer 100% offline self-hosted local models? Try <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>, <a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a>, or <a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noopener">llama.cpp</a>.</sub>
 
 ## Links
 

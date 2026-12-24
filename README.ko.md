@@ -104,7 +104,7 @@
 
 ## 제공업체 상세
 
-제공업체 이름을 클릭하면 freellm.net 상세 페이지로 이동하며, **API 키 발급 →** 으로 공식 콘솔에 바로 이동할 수 있습니다. 대부분 OpenAI 호환입니다.
+영구 무료 등급, 컨텍스트 윈도우, 무료 API 키를 비교하세요. 제공업체 이름을 클릭하면 freellm.net 상세 페이지로 이동하며, **API 키 발급 →** 으로 공식 콘솔에 바로 이동할 수 있습니다. 대부분 OpenAI 호환입니다.
 
 <!-- BEGIN_PROVIDER_DETAILS -->
 > **공식 모델 API** — 모델 개발사가 직접 제공하는 공식 무료 API.
@@ -416,7 +416,7 @@ Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.sili
 
 ## 원클릭 설정
 
-설정 파일을 직접 수정하고 `429` 한도에 걸릴 때마다 키를 바꿀 필요가 없습니다.
+Coding Agent가 `429` 한도에 걸릴 때마다 설정 파일과 무료 API 키를 직접 바꿀 필요가 없습니다.
 
 **데스크톱 추천(원클릭 + 자동 전환):** **<a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a>** (<a href="https://github.com/open-free-llm-api/openlapwing" target="_blank" rel="noopener">GitHub</a>) 은 모든 무료 API 키를 로컬 엔드포인트(`127.0.0.1:8399`)로 통합해 `429` 자동 페일오버와 프로토콜 변환을 제공하며, **Claude Code, Codex, OpenCode, Pi, Antigravity CLI, Hermes, OpenClaw**를 원클릭으로 연결합니다.
 
@@ -442,7 +442,7 @@ Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.sili
 
 누락된 무료 등급이나 변경된 한도를 발견했다면 <a href="./CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a>를 확인하고 <a href="https://github.com/open-free-llm-api/awesome-freellm-apis/issues" target="_blank" rel="noopener">Issue</a> 또는 PR을 열어주세요.
 
-<sub>완전 오프라인 로컬 실행이 필요하다면 <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>, <a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a>, <a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noopener">llama.cpp</a>를 참고하세요.</sub>
+<sub>완전 오프라인 셀프호스팅 로컬 실행이 필요하다면 <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>, <a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a>, <a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noopener">llama.cpp</a>를 참고하세요.</sub>
 
 ## 링크
 

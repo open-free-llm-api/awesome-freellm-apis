@@ -104,7 +104,7 @@
 
 ## 提供商詳情
 
-點擊提供商名稱查看 freellm.net 完整參數與限制，或點擊 **取得 API Key →** 直達官方控制台。多數平台相容 OpenAI 協議。
+對比永久免費額度、上下文視窗與免費 API Key。點擊提供商名稱查看 freellm.net 完整參數與限制，或點擊 **取得 API Key →** 直達官方控制台。多數平台相容 OpenAI 協議。
 
 <!-- BEGIN_PROVIDER_DETAILS -->
 > **模型原廠 API** — 由模型訓練方直接提供的官方免費 API。
@@ -416,7 +416,7 @@ Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.sili
 
 ## 一鍵配置
 
-不想手動修改多份設定檔、每次遇到 `429` 限流就手動換 Key？
+不想在 Coding Agent 遇 `429` 限流時手動修改多份設定檔、手動換免費 API Key？
 
 **桌面端推薦（一鍵接入 + 自動切換）：** **<a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a>**（<a href="https://github.com/open-free-llm-api/openlapwing/blob/main/docs/i18n/README.zh-TW.md" target="_blank" rel="noopener">GitHub</a>）將你的所有免費 Key 匯聚到本地端點（`127.0.0.1:8399`），支援 `429` 自動故障轉移與跨協議無損轉換，一鍵接入 **Claude Code、Codex、OpenCode、Pi、Antigravity CLI、Hermes、OpenClaw**。
 
@@ -442,7 +442,7 @@ Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.sili
 
 發現缺失的免費額度或過期的速率限制？請參閱 <a href="./CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a>，歡迎提交 <a href="https://github.com/open-free-llm-api/awesome-freellm-apis/issues" target="_blank" rel="noopener">Issue</a> 或 PR。
 
-<sub>需要 100% 離線本地模型？可試試 <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>、<a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a> 或 <a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noopener">llama.cpp</a>。</sub>
+<sub>需要 100% 離線自託管本地模型？可試試 <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>、<a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a> 或 <a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noopener">llama.cpp</a>。</sub>
 
 ## 連結
 

@@ -104,7 +104,7 @@
 
 ## プロバイダー詳細
 
-プロバイダー名をクリックすると freellm.net の詳細ページが開き、**API キー取得 →** から公式コンソールへ直接進めます。多くは OpenAI 互換です。
+永久無料枠・コンテキストウィンドウ・無料 API キーを比較。プロバイダー名をクリックすると freellm.net の詳細ページが開き、**API キー取得 →** から公式コンソールへ直接進めます。多くは OpenAI 互換です。
 
 <!-- BEGIN_PROVIDER_DETAILS -->
 > **プロバイダー公式 API** — モデル開発元が直接提供する公式無料 API。
@@ -416,7 +416,7 @@ Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.sili
 
 ## ワンクリック設定
 
-複数の設定ファイルを手編集したり、`429` レート制限のたびにキーを入れ替える手間をなくしましょう。
+Coding Agent が `429` レート制限に達するたびに、設定ファイルや無料 API キーを手動で入れ替える手間をなくしましょう。
 
 **デスクトップ推奨（ワンクリック + 自動フェイルオーバー）:** **<a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a>**（<a href="https://github.com/open-free-llm-api/openlapwing/blob/main/docs/i18n/README.ja.md" target="_blank" rel="noopener">GitHub</a>）はすべての無料キーをローカルエンドポイント（`127.0.0.1:8399`）に集約し、`429` 自動フェイルオーバーとプロトコル変換で **Claude Code・Codex・OpenCode・Pi・Antigravity CLI・Hermes・OpenClaw** にワンクリックで接続します。
 
@@ -442,7 +442,7 @@ Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.sili
 
 不足している無料枠や古いレート制限を見つけたら、<a href="./CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a> を参照の上、<a href="https://github.com/open-free-llm-api/awesome-freellm-apis/issues" target="_blank" rel="noopener">Issue</a> または PR を送ってください。
 
-<sub>完全オフラインのローカル実行には <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>、<a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a>、<a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noopener">llama.cpp</a> が便利です。</sub>
+<sub>完全オフラインのセルフホスト型ローカル実行には <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>、<a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a>、<a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noopener">llama.cpp</a> が便利です。</sub>
 
 ## リンク
 

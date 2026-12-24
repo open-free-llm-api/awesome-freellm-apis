@@ -104,7 +104,7 @@ Wöchentliche Token-Nutzung, täglich verfolgt über <a href="https://freellm.ne
 
 ## Anbieter-Details
 
-Klicke auf einen Anbieternamen für vollständige Details auf freellm.net oder auf **API-Key holen →**, um direkt zur Anbieter-Konsole zu gelangen. Die meisten Anbieter bieten einen OpenAI-kompatiblen Endpunkt.
+Vergleiche dauerhaft kostenlose Tarife, Kontextfenster und kostenlose API-Keys. Klicke auf einen Anbieternamen für vollständige Details auf freellm.net oder auf **API-Key holen →**, um direkt zur Anbieter-Konsole zu gelangen. Die meisten Anbieter bieten einen OpenAI-kompatiblen Endpunkt.
 
 <!-- BEGIN_PROVIDER_DETAILS -->
 > **Anbieter-APIs** — Direkt von den Modellentwicklern betriebene kostenlose APIs.
@@ -416,7 +416,7 @@ Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.sili
 
 ## Ein-Klick-Einrichtung
 
-Kein manuelles Bearbeiten von Konfigurationsdateien oder Schlüsselwechsel mehr, sobald ein kostenloses Kontingent `429` erreicht.
+Kein manuelles Bearbeiten von Konfigurationsdateien oder Wechseln kostenloser API-Keys mehr, sobald deine Coding-Agents `429` erreichen.
 
 **Desktop (empfohlen — 1-Klick + Auto-Failover):** **<a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a>** (<a href="https://github.com/open-free-llm-api/openlapwing/blob/main/docs/i18n/README.de.md" target="_blank" rel="noopener">GitHub</a>) bündelt alle deine kostenlosen Keys hinter einem lokalen Endpunkt (`127.0.0.1:8399`) mit automatischem `429`-Failover, verlustfreier Protokollübersetzung und 1-Klick-Setup für **Claude Code, Codex, OpenCode, Pi, Antigravity CLI, Hermes & OpenClaw**.
 
@@ -442,7 +442,7 @@ Kein manuelles Bearbeiten von Konfigurationsdateien oder Schlüsselwechsel mehr,
 
 Fehlenden kostenlosen Tarif oder veraltete Limits entdeckt? Sieh dir <a href="./CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a> an und öffne ein <a href="https://github.com/open-free-llm-api/awesome-freellm-apis/issues" target="_blank" rel="noopener">Issue</a> oder einen PR.
 
-<sub>Lieber 100 % offline lokal? Probiere <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>, <a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a> oder <a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noopener">llama.cpp</a>.</sub>
+<sub>Lieber 100 % offline selbst gehostet? Probiere <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>, <a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a> oder <a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noopener">llama.cpp</a>.</sub>
 
 ## Links
 
