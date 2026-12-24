@@ -464,6 +464,8 @@ Coding Agent が `429` レート制限に達するたびに、設定ファイル
   </picture>
 </a>
 
+<p align="center"><sub>GitHub 月間 &#126;79K 閲覧（&#126;39K 開発者）· &#126;7K stars · <a href="https://freellm.net/submit" target="_blank" rel="noopener">スポンサーになる →</a></sub></p>
+
 ## ライセンス
 
 MIT © <a href="https://github.com/open-free-llm-api" target="_blank" rel="noopener">open-free-llm-api</a>

@@ -464,6 +464,8 @@ Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.sili
   </picture>
 </a>
 
+<p align="center"><sub>GitHub 月浏览 &#126;79K（&#126;39K 开发者）· &#126;7K stars · <a href="https://freellm.net/submit" target="_blank" rel="noopener">成为赞助商 →</a></sub></p>
+
 ## 许可证
 
 MIT © <a href="https://github.com/open-free-llm-api" target="_blank" rel="noopener">open-free-llm-api</a>

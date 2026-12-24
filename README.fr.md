@@ -464,6 +464,8 @@ Vous connaissez une offre gratuite manquante ou une limite obsolète ? Consultez
   </picture>
 </a>
 
+<p align="center"><sub>&#126;79K vues GitHub/mois (&#126;39K développeurs) · &#126;7K stars · <a href="https://freellm.net/submit" target="_blank" rel="noopener">Devenir sponsor →</a></sub></p>
+
 ## Licence
 
 MIT © <a href="https://github.com/open-free-llm-api" target="_blank" rel="noopener">open-free-llm-api</a>

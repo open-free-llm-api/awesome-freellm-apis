@@ -464,6 +464,8 @@ Fehlenden kostenlosen Tarif oder veraltete Limits entdeckt? Sieh dir <a href="./
   </picture>
 </a>
 
+<p align="center"><sub>&#126;79K GitHub-Aufrufe/Monat (&#126;39K Entwickler) · &#126;7K Stars · <a href="https://freellm.net/submit" target="_blank" rel="noopener">Sponsor werden →</a></sub></p>
+
 ## Lizenz
 
 MIT © <a href="https://github.com/open-free-llm-api" target="_blank" rel="noopener">open-free-llm-api</a>

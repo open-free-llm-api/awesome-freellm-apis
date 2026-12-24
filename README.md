@@ -464,6 +464,8 @@ Found a missing free tier or outdated rate limit? Read <a href="./CONTRIBUTING.m
   </picture>
 </a>
 
+<p align="center"><sub>&#126;79K GitHub views/mo (&#126;39K developers) · &#126;7K stars · <a href="https://freellm.net/submit" target="_blank" rel="noopener">Become a sponsor →</a></sub></p>
+
 ## License
 
 MIT © <a href="https://github.com/open-free-llm-api" target="_blank" rel="noopener">open-free-llm-api</a>
