@@ -15,9 +15,9 @@
 <p align="center">
   <a href="https://freellm.net" target="_blank" rel="noopener"><strong>🌐 freellm.net</strong></a> ·
   <a href="https://freellm.net/models/" target="_blank" rel="noopener">Modèles</a> ·
-  <a href="https://freellm.net/playground/" target="_blank" rel="noopener">Playground</a> ·
+  <a href="https://freellm.net/playground" target="_blank" rel="noopener">Playground</a> ·
   <a href="https://freellm.net/config/" target="_blank" rel="noopener">Configurateur</a> ·
-  <a href="https://freellm.net/free-llm-api-keys/" target="_blank" rel="noopener">Clés API</a> ·
+  <a href="https://freellm.net/free-llm-api-keys" target="_blank" rel="noopener">Clés API</a> ·
   <a href="./STATUS.md" target="_blank" rel="noopener">🟢 Statut</a>
 </p>
 

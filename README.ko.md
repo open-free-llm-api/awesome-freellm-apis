@@ -15,9 +15,9 @@
 <p align="center">
   <a href="https://freellm.net" target="_blank" rel="noopener"><strong>🌐 freellm.net</strong></a> ·
   <a href="https://freellm.net/models/" target="_blank" rel="noopener">모델 찾기</a> ·
-  <a href="https://freellm.net/playground/" target="_blank" rel="noopener">플레이그라운드</a> ·
+  <a href="https://freellm.net/playground" target="_blank" rel="noopener">플레이그라운드</a> ·
   <a href="https://freellm.net/config/" target="_blank" rel="noopener">설정 생성</a> ·
-  <a href="https://freellm.net/free-llm-api-keys/" target="_blank" rel="noopener">API 키</a> ·
+  <a href="https://freellm.net/free-llm-api-keys" target="_blank" rel="noopener">API 키</a> ·
   <a href="./STATUS.md" target="_blank" rel="noopener">🟢 상태</a>
 </p>
 

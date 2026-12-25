@@ -15,9 +15,9 @@
 <p align="center">
   <a href="https://freellm.net" target="_blank" rel="noopener"><strong>🌐 freellm.net</strong></a> ·
   <a href="https://freellm.net/models/" target="_blank" rel="noopener">浏览模型</a> ·
-  <a href="https://freellm.net/playground/" target="_blank" rel="noopener">在线体验</a> ·
+  <a href="https://freellm.net/playground" target="_blank" rel="noopener">在线体验</a> ·
   <a href="https://freellm.net/config/" target="_blank" rel="noopener">配置生成器</a> ·
-  <a href="https://freellm.net/free-llm-api-keys/" target="_blank" rel="noopener">API 密钥</a> ·
+  <a href="https://freellm.net/free-llm-api-keys" target="_blank" rel="noopener">API 密钥</a> ·
   <a href="./STATUS.md" target="_blank" rel="noopener">🟢 状态</a>
 </p>
 
