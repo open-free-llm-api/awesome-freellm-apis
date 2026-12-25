@@ -3,18 +3,22 @@
   "generated_at": "2026-12-25",
   "dashboard_url": "https://freellm.net/free-llm-api-status",
   "summary": {
-    "total_providers": 23,
-    "operational": 23,
-    "degraded": 0,
+    "total_providers": 20,
+    "operational": 4,
+    "degraded": 10,
     "offline": 0,
-    "total_free_models": 300
+    "unverified": 6,
+    "total_free_models": 239
   },
   "providers": [
     {
       "provider": "NVIDIA NIM",
       "slug": "nvidia-nim",
-      "status": "Operational",
-      "free_models_count": 83,
+      "status": "Degraded",
+      "free_models_count": 40,
+      "probe_ok": 16,
+      "probe_failing": 24,
+      "probe_untested": 0,
       "max_context": 1048576,
       "verified_protocols": [
         "OpenAI Chat Completions"
@@ -26,8 +30,11 @@
     {
       "provider": "ModelScope",
       "slug": "modelscope",
-      "status": "Operational",
+      "status": "Degraded",
       "free_models_count": 35,
+      "probe_ok": 0,
+      "probe_failing": 35,
+      "probe_untested": 0,
       "max_context": 1000000,
       "verified_protocols": [
         "OpenAI Chat Completions",
@@ -40,8 +47,11 @@
     {
       "provider": "OpenRouter",
       "slug": "openrouter",
-      "status": "Operational",
+      "status": "Degraded",
       "free_models_count": 26,
+      "probe_ok": 18,
+      "probe_failing": 7,
+      "probe_untested": 1,
       "max_context": 1048576,
       "verified_protocols": [
         "OpenAI Chat Completions",
@@ -55,7 +65,10 @@
       "provider": "Cloudflare Workers AI",
       "slug": "cloudflare-workers-ai",
       "status": "Operational",
-      "free_models_count": 25,
+      "free_models_count": 21,
+      "probe_ok": 21,
+      "probe_failing": 0,
+      "probe_untested": 0,
       "max_context": 256000,
       "verified_protocols": [
         "Cloudflare Workers AI native run",
@@ -68,8 +81,11 @@
     {
       "provider": "OpenCode Zen",
       "slug": "opencode",
-      "status": "Operational",
+      "status": "Degraded",
       "free_models_count": 20,
+      "probe_ok": 0,
+      "probe_failing": 9,
+      "probe_untested": 11,
       "max_context": 4194304,
       "verified_protocols": [
         "OpenAI Chat Completions"
@@ -81,8 +97,11 @@
     {
       "provider": "Kilo Code",
       "slug": "kilo-code",
-      "status": "Operational",
+      "status": "Unverified",
       "free_models_count": 16,
+      "probe_ok": 0,
+      "probe_failing": 0,
+      "probe_untested": 16,
       "max_context": 1000000,
       "verified_protocols": [
         "OpenAI SDK-compatible (Chat Completions)"
@@ -94,8 +113,11 @@
     {
       "provider": "Google Gemini",
       "slug": "google-gemini",
-      "status": "Operational",
+      "status": "Degraded",
       "free_models_count": 15,
+      "probe_ok": 13,
+      "probe_failing": 2,
+      "probe_untested": 0,
       "max_context": 1048576,
       "verified_protocols": [
         "Google Gemini native generateContent",
@@ -106,23 +128,13 @@
       "api_key_url": "https://aistudio.google.com/app/apikey"
     },
     {
-      "provider": "LLM7.io",
-      "slug": "llm7-io",
-      "status": "Operational",
-      "free_models_count": 11,
-      "max_context": 1048576,
-      "verified_protocols": [
-        "OpenAI Chat Completions"
-      ],
-      "tagline": "Free OpenAI-compatible API hosting GPT-OSS, DeepSeek, Codestral & Mistral.",
-      "base_url": "https://api.llm7.io/v1",
-      "api_key_url": "https://token.llm7.io"
-    },
-    {
       "provider": "Mistral AI",
       "slug": "mistral-ai",
-      "status": "Operational",
+      "status": "Degraded",
       "free_models_count": 10,
+      "probe_ok": 0,
+      "probe_failing": 1,
+      "probe_untested": 9,
       "max_context": 256000,
       "verified_protocols": [
         "OpenAI Chat Completions"
@@ -134,8 +146,11 @@
     {
       "provider": "Cohere",
       "slug": "cohere",
-      "status": "Operational",
+      "status": "Unverified",
       "free_models_count": 10,
+      "probe_ok": 0,
+      "probe_failing": 0,
+      "probe_untested": 10,
       "max_context": 256000,
       "verified_protocols": [
         "OpenAI SDK-compatible (Chat Completions v2)"
@@ -149,6 +164,9 @@
       "slug": "groq",
       "status": "Operational",
       "free_models_count": 9,
+      "probe_ok": 9,
+      "probe_failing": 0,
+      "probe_untested": 0,
       "max_context": 131072,
       "verified_protocols": [
         "OpenAI Chat Completions",
@@ -163,6 +181,9 @@
       "slug": "ovhcloud-ai-endpoints",
       "status": "Operational",
       "free_models_count": 8,
+      "probe_ok": 1,
+      "probe_failing": 0,
+      "probe_untested": 7,
       "max_context": 262000,
       "verified_protocols": [
         "OpenAI SDK-compatible (Chat Completions)"
@@ -174,8 +195,11 @@
     {
       "provider": "Agnes AI",
       "slug": "agnes-ai",
-      "status": "Operational",
+      "status": "Degraded",
       "free_models_count": 6,
+      "probe_ok": 2,
+      "probe_failing": 4,
+      "probe_untested": 0,
       "max_context": 256000,
       "verified_protocols": [
         "OpenAI Chat Completions",
@@ -188,8 +212,11 @@
     {
       "provider": "Aion Labs",
       "slug": "aion-labs",
-      "status": "Operational",
+      "status": "Unverified",
       "free_models_count": 4,
+      "probe_ok": 0,
+      "probe_failing": 0,
+      "probe_untested": 4,
       "max_context": 128000,
       "verified_protocols": [
         "Aion REST API (not OpenAI-compatible)"
@@ -201,8 +228,11 @@
     {
       "provider": "Z AI (Zhipu AI)",
       "slug": "z-ai-zhipu-ai",
-      "status": "Operational",
+      "status": "Degraded",
       "free_models_count": 4,
+      "probe_ok": 0,
+      "probe_failing": 4,
+      "probe_untested": 0,
       "max_context": 200000,
       "verified_protocols": [
         "OpenAI Chat Completions"
@@ -214,8 +244,11 @@
     {
       "provider": "Gonka Broker",
       "slug": "gonka-broker",
-      "status": "Operational",
+      "status": "Unverified",
       "free_models_count": 4,
+      "probe_ok": 0,
+      "probe_failing": 0,
+      "probe_untested": 4,
       "max_context": 400000,
       "verified_protocols": [
         "OpenAI Compatible"
@@ -225,23 +258,29 @@
       "api_key_url": "https://app.gonkabroker.com/signup"
     },
     {
-      "provider": "Perch AI",
-      "slug": "perch-ai",
-      "status": "Operational",
+      "provider": "LLM7.io",
+      "slug": "llm7-io",
+      "status": "Degraded",
       "free_models_count": 3,
-      "max_context": 0,
+      "probe_ok": 2,
+      "probe_failing": 1,
+      "probe_untested": 0,
+      "max_context": 262144,
       "verified_protocols": [
-        "No public API \u2014 web, desktop and CLI chat workbench only; bring your own API key on any plan."
+        "OpenAI Chat Completions"
       ],
-      "tagline": "Free chat workbench with a rotating pool of frontier models \u2014 no card, no API.",
-      "base_url": "",
-      "api_key_url": ""
+      "tagline": "Free OpenAI-compatible API \u2014 gpt-oss, Gemma 4 & Mistral Nemo turbo tier (no card).",
+      "base_url": "https://api.llm7.io/v1",
+      "api_key_url": "https://token.llm7.io"
     },
     {
       "provider": "Chutes.ai",
       "slug": "chutes-ai",
-      "status": "Operational",
+      "status": "Unverified",
       "free_models_count": 2,
+      "probe_ok": 0,
+      "probe_failing": 0,
+      "probe_untested": 2,
       "max_context": 131072,
       "verified_protocols": [
         "OpenAI SDK-compatible (Chat Completions)"
@@ -255,6 +294,9 @@
       "slug": "glhf-chat",
       "status": "Operational",
       "free_models_count": 2,
+      "probe_ok": 1,
+      "probe_failing": 0,
+      "probe_untested": 1,
       "max_context": 131072,
       "verified_protocols": [
         "OpenAI SDK-compatible (Chat Completions)"
@@ -264,23 +306,13 @@
       "api_key_url": "https://glhf.chat/"
     },
     {
-      "provider": "Grok (xAI)",
-      "slug": "grok-(xai)",
-      "status": "Operational",
-      "free_models_count": 2,
-      "max_context": 131072,
-      "verified_protocols": [
-        "OpenAI SDK-compatible (Chat Completions)"
-      ],
-      "tagline": "Grok-2 and Grok-2 Mini from xAI \u2014 $25/month free credits.",
-      "base_url": "https://api.x.ai/v1",
-      "api_key_url": "https://console.x.ai/"
-    },
-    {
       "provider": "SiliconFlow",
       "slug": "siliconflow",
-      "status": "Operational",
+      "status": "Unverified",
       "free_models_count": 2,
+      "probe_ok": 0,
+      "probe_failing": 0,
+      "probe_untested": 2,
       "max_context": 0,
       "verified_protocols": [
         "OpenAI Chat Completions"
@@ -292,8 +324,11 @@
     {
       "provider": "Ollama Cloud",
       "slug": "ollama-cloud",
-      "status": "Operational",
+      "status": "Degraded",
       "free_models_count": 2,
+      "probe_ok": 0,
+      "probe_failing": 2,
+      "probe_untested": 0,
       "max_context": 1000000,
       "verified_protocols": [
         "Ollama API + OpenAI-compatible wrapper"
@@ -301,19 +336,6 @@
       "tagline": "Ollama Cloud \u2014 run Llama, Qwen, Gemma via Ollama API in the cloud.",
       "base_url": "https://ollama.com/v1",
       "api_key_url": "https://ollama.com/settings/keys"
-    },
-    {
-      "provider": "Cline",
-      "slug": "cline",
-      "status": "Operational",
-      "free_models_count": 1,
-      "max_context": 0,
-      "verified_protocols": [
-        "Cline has a separate OpenAI-compatible API; the promotional FREE models listed here are CLI/IDE only"
-      ],
-      "tagline": "Rotating free model promotions for Cline CLI and IDE users.",
-      "base_url": "",
-      "api_key_url": ""
     }
   ]
 }
