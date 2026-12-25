@@ -52,29 +52,29 @@
 <!-- END_AUTO_UPDATE_BADGE -->
 
 <!-- BEGIN_PROVIDER_DIRECTORY -->
-| Provider | Models | Access | Max Ctx | Modalities | API Key |
+| Provider | Models | Access | Max Ctx | Modalities | Guide |
 | :--- | :---: | :--- | :---: | :--- | :---: |
-| [NVIDIA NIM](#nvidia-nim) | 40 | Phone verify | 1M | Text, Img, Aud, Vid, Embed | <a href="https://build.nvidia.com/settings/api-keys" target="_blank" rel="noopener">Get Key →</a> |
-| [ModelScope](#modelscope) <sub>CN/Global</sub> | 35 | Phone + ID | 1M | Text, Img, Vid | <a href="https://modelscope.ai/my/myaccesstoken" target="_blank" rel="noopener">Get Key →</a> |
-| [OpenRouter](#openrouter) | 26 | Free* | 1M | Text, Img, Aud, Vid, PDF | <a href="https://openrouter.ai/workspaces/default/keys" target="_blank" rel="noopener">Get Key →</a> |
-| [Cloudflare Workers AI](#cloudflare-workers-ai) | 21 | No card | 256K | Text, Img | <a href="https://dash.cloudflare.com/profile/api-tokens" target="_blank" rel="noopener">Get Key →</a> |
-| [OpenCode Zen](#opencode-zen) | 20 | No card | 4M | Text, Img, Vid | <a href="https://opencode.ai/auth" target="_blank" rel="noopener">Get Key →</a> |
-| [Kilo Code](#kilo-code) | 16 | No card | 1M | Text, Img, Aud, Vid | <a href="https://app.kilo.ai/profile" target="_blank" rel="noopener">Get Key →</a> |
-| [Google Gemini](#google-gemini) | 15 | No card | 1M | Text, Img, Aud, Vid, PDF | <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener">Get Key →</a> |
-| [AMD Radeon Cloud](#amd-radeon-cloud) <sub>CN</sub> | 13 | Phone verify | 1M | Text, Img | <a href="https://developer.amd.com.cn/radeon/tokenfactory" target="_blank" rel="noopener">Get Key →</a> |
-| [Cohere](#cohere) | 10 | No card | 256K | Text, Img | <a href="https://dashboard.cohere.com/api-keys" target="_blank" rel="noopener">Get Key →</a> |
-| [Mistral AI](#mistral-ai) | 10 | Credits† | 256K | Text, Img, PDF | <a href="https://console.mistral.ai/api-keys" target="_blank" rel="noopener">Get Key →</a> |
-| [Groq](#groq) | 9 | No card | 131K | Text, Img, Aud, Vid | <a href="https://console.groq.com/keys" target="_blank" rel="noopener">Get Key →</a> |
-| [OVHcloud AI Endpoints](#ovhcloud-ai-endpoints) | 8 | No card | 262K | Text, Img, Vid | <a href="https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/" target="_blank" rel="noopener">Get Key →</a> |
-| [Agnes AI](#agnes-ai) | 6 | No card | 256K | Text, Img, Vid | <a href="https://platform.agnes-ai.com/settings/apiKeys" target="_blank" rel="noopener">Get Key →</a> |
-| [Aion Labs](#aion-labs) | 4 | No card | 128K | Text, Reason | <a href="https://www.aionlabs.ai/app/api-keys/" target="_blank" rel="noopener">Get Key →</a> |
-| [Gonka Broker](#gonka-broker) | 4 | No card | 400K | Text, Img, Vid, PDF | <a href="https://app.gonkabroker.com/signup" target="_blank" rel="noopener">Get Key →</a> |
-| [Z AI (Zhipu AI)](#z-ai-zhipu-ai) | 4 | Phone verify | 200K | Text, Img, Vid | <a href="https://open.bigmodel.cn/usercenter/apikeys" target="_blank" rel="noopener">Get Key →</a> |
-| [LLM7.io](#llm7io) | 3 | No card | 262K | Text, Img | <a href="https://token.llm7.io" target="_blank" rel="noopener">Get Key →</a> |
-| [Chutes.ai](#chutesai) | 2 | No card | 131K | Text, Reason | <a href="https://chutes.ai/" target="_blank" rel="noopener">Get Key →</a> |
-| [Glhf.chat](#glhfchat) | 2 | No card | 131K | Text | <a href="https://glhf.chat/" target="_blank" rel="noopener">Get Key →</a> |
-| [Ollama Cloud](#ollama-cloud) | 2 | No card | 1M | Text, Img, Vid | <a href="https://ollama.com/settings/keys" target="_blank" rel="noopener">Get Key →</a> |
-| [SiliconFlow](#siliconflow) <sub>CN/Global</sub> | 2 | Phone verify | — | Text | <a href="https://cloud.siliconflow.com/account/ak" target="_blank" rel="noopener">Get Key →</a> |
+| [NVIDIA NIM](#nvidia-nim) | 40 | Phone verify | 1M | Text, Img, Aud, Vid, Embed | <a href="https://freellm.net/providers/nvidia-nim" target="_blank" rel="noopener">Guide →</a> |
+| [ModelScope](#modelscope) <sub>CN/Global</sub> | 35 | Phone + ID | 1M | Text, Img, Vid | <a href="https://freellm.net/providers/modelscope" target="_blank" rel="noopener">Guide →</a> |
+| [OpenRouter](#openrouter) | 26 | Free* | 1M | Text, Img, Aud, Vid, PDF | <a href="https://freellm.net/providers/openrouter" target="_blank" rel="noopener">Guide →</a> |
+| [Cloudflare Workers AI](#cloudflare-workers-ai) | 21 | No card | 256K | Text, Img | <a href="https://freellm.net/providers/cloudflare-workers-ai" target="_blank" rel="noopener">Guide →</a> |
+| [OpenCode Zen](#opencode-zen) | 20 | No card | 4M | Text, Img, Vid | <a href="https://freellm.net/providers/opencode" target="_blank" rel="noopener">Guide →</a> |
+| [Kilo Code](#kilo-code) | 16 | No card | 1M | Text, Img, Aud, Vid | <a href="https://freellm.net/providers/kilo-code" target="_blank" rel="noopener">Guide →</a> |
+| [Google Gemini](#google-gemini) | 15 | No card | 1M | Text, Img, Aud, Vid, PDF | <a href="https://freellm.net/providers/google-gemini" target="_blank" rel="noopener">Guide →</a> |
+| [AMD Radeon Cloud](#amd-radeon-cloud) <sub>CN</sub> | 13 | Phone verify | 1M | Text, Img | <a href="https://freellm.net/providers/amd" target="_blank" rel="noopener">Guide →</a> |
+| [Cohere](#cohere) | 10 | No card | 256K | Text, Img | <a href="https://freellm.net/providers/cohere" target="_blank" rel="noopener">Guide →</a> |
+| [Mistral AI](#mistral-ai) | 10 | Credits† | 256K | Text, Img, PDF | <a href="https://freellm.net/providers/mistral-ai" target="_blank" rel="noopener">Guide →</a> |
+| [Groq](#groq) | 9 | No card | 131K | Text, Img, Aud, Vid | <a href="https://freellm.net/providers/groq" target="_blank" rel="noopener">Guide →</a> |
+| [OVHcloud AI Endpoints](#ovhcloud-ai-endpoints) | 8 | No card | 262K | Text, Img, Vid | <a href="https://freellm.net/providers/ovhcloud-ai-endpoints" target="_blank" rel="noopener">Guide →</a> |
+| [Agnes AI](#agnes-ai) | 6 | No card | 256K | Text, Img, Vid | <a href="https://freellm.net/providers/agnes-ai" target="_blank" rel="noopener">Guide →</a> |
+| [Aion Labs](#aion-labs) | 4 | No card | 128K | Text, Reason | <a href="https://freellm.net/providers/aion-labs" target="_blank" rel="noopener">Guide →</a> |
+| [Gonka Broker](#gonka-broker) | 4 | No card | 400K | Text, Img, Vid, PDF | <a href="https://freellm.net/providers/gonka-broker" target="_blank" rel="noopener">Guide →</a> |
+| [Z AI (Zhipu AI)](#z-ai-zhipu-ai) | 4 | Phone verify | 200K | Text, Img, Vid | <a href="https://freellm.net/providers/z-ai-zhipu-ai" target="_blank" rel="noopener">Guide →</a> |
+| [LLM7.io](#llm7io) | 3 | No card | 262K | Text, Img | <a href="https://freellm.net/providers/llm7-io" target="_blank" rel="noopener">Guide →</a> |
+| [Chutes.ai](#chutesai) | 2 | No card | 131K | Text, Reason | <a href="https://freellm.net/providers/chutes-ai" target="_blank" rel="noopener">Guide →</a> |
+| [Glhf.chat](#glhfchat) | 2 | No card | 131K | Text | <a href="https://freellm.net/providers/glhf-chat" target="_blank" rel="noopener">Guide →</a> |
+| [Ollama Cloud](#ollama-cloud) | 2 | No card | 1M | Text, Img, Vid | <a href="https://freellm.net/providers/ollama-cloud" target="_blank" rel="noopener">Guide →</a> |
+| [SiliconFlow](#siliconflow) <sub>CN/Global</sub> | 2 | Phone verify | — | Text | <a href="https://freellm.net/providers/siliconflow" target="_blank" rel="noopener">Guide →</a> |
 
 <sub>*OpenRouter: 50 RPD free; one-time $10 lifetime credit unlocks 1,000 RPD. †Mistral AI: monthly API credits, metered pricing. RPM = req/min · RPD = req/day · TPM = tokens/min · TPD = tokens/day.</sub>
 
