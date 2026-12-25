@@ -1,13 +1,13 @@
 {
-  "catalog_updated_at": "2026-12-24",
-  "generated_at": "2026-12-24",
+  "catalog_updated_at": "2026-12-25",
+  "generated_at": "2026-12-25",
   "dashboard_url": "https://freellm.net/free-llm-api-status",
   "summary": {
     "total_providers": 23,
     "operational": 23,
     "degraded": 0,
     "offline": 0,
-    "total_free_models": 301
+    "total_free_models": 300
   },
   "providers": [
     {
@@ -306,7 +306,7 @@
       "provider": "Cline",
       "slug": "cline",
       "status": "Operational",
-      "free_models_count": 2,
+      "free_models_count": 1,
       "max_context": 0,
       "verified_protocols": [
         "Cline has a separate OpenAI-compatible API; the promotional FREE models listed here are CLI/IDE only"
