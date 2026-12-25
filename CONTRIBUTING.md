@@ -1,39 +1,22 @@
 # Contributing to Awesome Free LLM APIs
 
-First of all, thank you for considering contributing to this repository! We want to build a high-quality global resource for free LLM APIs.
+Thank you for helping keep this directory accurate and useful for developers worldwide!
 
-To ensure this list remains useful and high-quality, please review the following guidelines.
+> **Important:** `README.md`, localized `README.*.md` files, `STATUS.md`, and `status.json` are **automatically generated and synced daily** from [freellm.net](https://freellm.net). Please **do not manually edit the generated provider/model tables** in Pull Requests — manual edits will conflict or be overwritten by the next sync.
 
-## Submission Guidelines
+## How to Contribute
 
-### 1. No Spam or Pure Advertising
-This repository is dedicated to APIs that offer **genuine free tiers** for developers. 
-- Do **NOT** submit PRs or Issues that are purely promotional for paid-only services.
-- Submissions just asking for inclusion without clear details on the free tier limits will be rejected.
-- We welcome services that have paid tiers, provided they have a distinct, usable free tier.
+### 1. Suggest a Free LLM API or Report Outdated Info
+- **Report broken links, retired models, or quota changes:** Open a GitHub Issue with verifiable official documentation or probe evidence.
+- **Suggest an established, globally accessible free API tier:** Open an Issue using the **Submit a Free LLM API** template. The service must provide a programmatic developer API (endpoint + API key/token), not only a consumer web chat interface.
+- **Promote an independent, new, or sponsored provider:** Because this curated GitHub list focuses on established, globally accessible free tiers without paywalls, independent/commercial provider promotion and listing requests go through [freellm.net/submit](https://freellm.net/submit).
 
-### 2. Formatting Your Contribution
-When adding a new API to the list, please ensure you use the existing Markdown table format.
+### 2. Inclusion Criteria
+- **Genuine ongoing free tier:** No immediate payment or deposit required to unlock free models.
+- **Global developer access:** We prioritize APIs accessible to developers globally with transparent docs, clear limits, and identifiable operators.
+- **No spam, referral codes, or anonymous relays:** Referral/invite codes, pure paid-service ads, and unverified anonymous third-party proxy/relay stations are closed without inclusion.
 
-**Example Entry:**
-```markdown
-| Provider | Free Quota | Models | Require CC | Note |
-| --- | --- | --- | --- | --- |
-| [Provider Name](URL) | 100k tokens / day | Llama-3 | No | Some useful note |
-```
+### 3. Pull Requests
+Pull Requests are welcome for **repository templates, tooling, documentation (like this file), or code examples** under `code-examples/`. Please leave the auto-synced README tables to the automated pipeline.
 
-### 3. Global Project
-This is a global project with READMEs in multiple languages (`README.md`, `README.zh-CN.md`, etc.).
-- When adding an API, please add it to the primary `README.md` (English) at a minimum.
-- If you can, we highly appreciate updates to the localized README files to keep them in sync.
-
-## How to Submit
-
-1. Fork the repository.
-2. Create a new branch (`git checkout -b add-new-api`).
-3. Add your changes following the formatting guidelines above.
-4. Commit your changes (`git commit -m 'Add NewAPI to the list'`).
-5. Push to the branch (`git push origin add-new-api`).
-6. Open a Pull Request and complete the PR checklist.
-
-Thank you for your contributions!
+Thank you for contributing!
