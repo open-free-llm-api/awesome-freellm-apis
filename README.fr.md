@@ -5,7 +5,7 @@
 </p>
 
 <!-- AUTO_STATS -->
-  <p align="center"><strong>239+ API LLM gratuites de 20 fournisseurs</strong> — synchronisées chaque jour · testées tous les 3 jours · vérifiées manuellement.</p>
+  <p align="center"><strong>252+ API LLM gratuites de 21 fournisseurs</strong> — synchronisées chaque jour · testées tous les 3 jours · vérifiées manuellement.</p>
 <!-- END_AUTO_STATS -->
 
 <p align="center">
@@ -44,7 +44,7 @@
 <a id="free-provider-directory"></a>
 
 <!-- AUTO_DIRECTORY_HEADING -->
-## 20 Fournisseurs gratuits
+## 21 Fournisseurs gratuits
 <!-- END_AUTO_DIRECTORY_HEADING -->
 
 <!-- AUTO_UPDATE_BADGE -->
@@ -55,12 +55,13 @@
 | Provider | Models | Access | Max Ctx | Modalities | API Key |
 | :--- | :---: | :--- | :---: | :--- | :---: |
 | [NVIDIA NIM](#nvidia-nim) | 40 | Phone verify | 1M | Text, Img, Aud, Vid, Embed | <a href="https://build.nvidia.com/settings/api-keys" target="_blank" rel="noopener">Get Key →</a> |
-| [ModelScope](#modelscope) | 35 | Phone + ID | 1M | Text, Img, Vid | <a href="https://modelscope.cn/my/myaccesstoken" target="_blank" rel="noopener">Get Key →</a> |
+| [ModelScope](#modelscope) <sub>CN/Global</sub> | 35 | Phone + ID | 1M | Text, Img, Vid | <a href="https://modelscope.cn/my/myaccesstoken" target="_blank" rel="noopener">Get Key →</a> |
 | [OpenRouter](#openrouter) | 26 | Free* | 1M | Text, Img, Aud, Vid, PDF | <a href="https://openrouter.ai/workspaces/default/keys" target="_blank" rel="noopener">Get Key →</a> |
 | [Cloudflare Workers AI](#cloudflare-workers-ai) | 21 | No card | 256K | Text, Img | <a href="https://dash.cloudflare.com/profile/api-tokens" target="_blank" rel="noopener">Get Key →</a> |
 | [OpenCode Zen](#opencode-zen) | 20 | No card | 4M | Text, Img, Vid | <a href="https://opencode.ai/auth" target="_blank" rel="noopener">Get Key →</a> |
 | [Kilo Code](#kilo-code) | 16 | No card | 1M | Text, Img, Aud, Vid | <a href="https://app.kilo.ai/profile" target="_blank" rel="noopener">Get Key →</a> |
 | [Google Gemini](#google-gemini) | 15 | No card | 1M | Text, Img, Aud, Vid, PDF | <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener">Get Key →</a> |
+| [AMD Radeon Cloud](#amd-radeon-cloud) <sub>CN</sub> | 13 | Phone verify | 1M | Text, Img | <a href="https://developer.amd.com.cn/radeon/tokenfactory" target="_blank" rel="noopener">Get Key →</a> |
 | [Cohere](#cohere) | 10 | No card | 256K | Text, Img | <a href="https://dashboard.cohere.com/api-keys" target="_blank" rel="noopener">Get Key →</a> |
 | [Mistral AI](#mistral-ai) | 10 | Credits† | 256K | Text, Img, PDF | <a href="https://console.mistral.ai/api-keys" target="_blank" rel="noopener">Get Key →</a> |
 | [Groq](#groq) | 9 | No card | 131K | Text, Img, Aud, Vid | <a href="https://console.groq.com/keys" target="_blank" rel="noopener">Get Key →</a> |
@@ -73,7 +74,7 @@
 | [Chutes.ai](#chutesai) | 2 | No card | 131K | Text, Reason | <a href="https://chutes.ai/" target="_blank" rel="noopener">Get Key →</a> |
 | [Glhf.chat](#glhfchat) | 2 | No card | 131K | Text | <a href="https://glhf.chat/" target="_blank" rel="noopener">Get Key →</a> |
 | [Ollama Cloud](#ollama-cloud) | 2 | No card | 1M | Text, Img, Vid | <a href="https://ollama.com/settings/keys" target="_blank" rel="noopener">Get Key →</a> |
-| [SiliconFlow](#siliconflow) | 2 | Phone verify | — | Text | <a href="https://cloud.siliconflow.cn/account/ak" target="_blank" rel="noopener">Get Key →</a> |
+| [SiliconFlow](#siliconflow) <sub>CN/Global</sub> | 2 | Phone verify | — | Text | <a href="https://cloud.siliconflow.cn/account/ak" target="_blank" rel="noopener">Get Key →</a> |
 
 <sub>*OpenRouter : 50 RPD gratuits ; un crédit unique de 10 $ débloque 1 000 RPD. †Mistral AI : crédits API mensuels, facturation à l'usage. RPM = req/min · RPD = req/jour · TPM = tokens/min · TPD = tokens/jour.</sub>
 
@@ -188,7 +189,7 @@ Base URL: `https://integrate.api.nvidia.com/v1` · <strong><a href="https://buil
 
 ### <img src="assets/logos/modelscope.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/modelscope" target="_blank" rel="noopener">ModelScope</a>
 
-Alibaba ModelScope — Qwen3.5, DeepSeek at 2,000 RPD free.
+Alibaba ModelScope (CN .cn / Global .ai) — Qwen3.5, DeepSeek at 2,000 RPD free.
 
 Base URL: `https://api-inference.modelscope.cn/v1` · <strong><a href="https://modelscope.cn/my/myaccesstoken" target="_blank" rel="noopener">Obtenir la clé →</a></strong>
 
@@ -220,7 +221,7 @@ Base URL: `https://openrouter.ai/api/v1` · <strong><a href="https://openrouter.
 
 ### <img src="assets/logos/cloudflare-workers-ai.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/cloudflare-workers-ai" target="_blank" rel="noopener">Cloudflare Workers AI</a>
 
-Edge AI inference — 10,000 neurons/day, 50+ models.
+Edge AI inference — 10,000 neurons/day free tier on open models.
 
 Base URL: `https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run` · <strong><a href="https://dash.cloudflare.com/profile/api-tokens" target="_blank" rel="noopener">Obtenir la clé →</a></strong>
 
@@ -265,6 +266,22 @@ Base URL: `https://api.kilo.ai/api/gateway` · <strong><a href="https://app.kilo
 | <a href="https://freellm.net/models/kilo-code/dots-studio-dots-3-note-preview-free" target="_blank" rel="noopener"><code>dots-studio/dots-3-note-preview:free</code></a> | 512K | 460K | Text, Img | 200 req/hr |
 
 <sub>+ 11 autres modèles → <a href="https://freellm.net/providers/kilo-code" target="_blank" rel="noopener">Tout voir sur freellm.net</a></sub>
+
+### <img src="assets/logos/amd.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/amd" target="_blank" rel="noopener">AMD Radeon Cloud</a>
+
+AMD Radeon Cloud Token Factory (CN .cn) — daily free credits, no card.
+
+Base URL: `https://developer.amd.com.cn/radeon/api/v1` · <strong><a href="https://developer.amd.com.cn/radeon/tokenfactory" target="_blank" rel="noopener">Obtenir la clé →</a></strong>
+
+| Model ID | Context | Max Output | Modality | Rate Limit |
+| :--- | :---: | :---: | :--- | :--- |
+| <a href="https://freellm.net/models/amd/glm-5-3-flash" target="_blank" rel="noopener"><code>GLM-5.3-Flash</code></a> | 262K | 131K | Text | 1 credit/day (5/day first 14 days), resets 00:00 Beijing time |
+| <a href="https://freellm.net/models/amd/minicpm-v-4-7-1b" target="_blank" rel="noopener"><code>MiniCPM-V-4.7-1B</code></a> | 262K | 262K | Text, Img | 1 credit/day (5/day first 14 days), resets 00:00 Beijing time |
+| <a href="https://freellm.net/models/amd/qwen3-8-flash-next" target="_blank" rel="noopener"><code>Qwen3.8-Flash-Next</code></a> | 262K | 131K | Text, Img | 1 credit/day (5/day first 14 days), resets 00:00 Beijing time |
+| <a href="https://freellm.net/models/amd/deepseek-v4-flash-vision-exp" target="_blank" rel="noopener"><code>DeepSeek-V4-Flash-Vision-Exp</code></a> | 1M | 384K | Text, Img | 1 credit/day (5/day first 14 days), resets 00:00 Beijing time |
+| <a href="https://freellm.net/models/amd/qwen4-35b-a3b" target="_blank" rel="noopener"><code>Qwen4-35B-A3B</code></a> | 1M | 262K | Text, Img | 1 credit/day (5/day first 14 days), resets 00:00 Beijing time |
+
+<sub>+ 8 autres modèles → <a href="https://freellm.net/providers/amd" target="_blank" rel="noopener">Tout voir sur freellm.net</a></sub>
 
 ### <img src="assets/logos/mistral-ai.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/mistral-ai" target="_blank" rel="noopener">Mistral AI</a>
 
@@ -388,7 +405,7 @@ Base URL: `https://ollama.com/v1` · <strong><a href="https://ollama.com/setting
 
 ### <img src="assets/logos/siliconflow.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/siliconflow" target="_blank" rel="noopener">SiliconFlow</a>
 
-Low-latency China &amp; APAC free LLM API — Qwen, DeepSeek &amp; BGE at up to 1,000 RPM.
+SiliconFlow (CN .cn / Global .com) — Qwen, DeepSeek &amp; BGE at up to 1,000 RPM.
 
 Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.siliconflow.cn/account/ak" target="_blank" rel="noopener">Obtenir la clé →</a></strong>
 

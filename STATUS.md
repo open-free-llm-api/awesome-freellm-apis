@@ -10,12 +10,12 @@
 
 | Metric | Value |
 | :--- | :--- |
-| **Total Tracked API Providers** | **20** |
-| 🟢 **Operational** | **4** (20.0%) |
+| **Total Tracked API Providers** | **21** |
+| 🟢 **Operational** | **4** (19.0%) |
 | 🟡 **Degraded / Partial** | **10** |
 | 🔴 **Offline** | **0** |
-| ⚪ **Unverified (no recent probe)** | **6** |
-| **Total Public-API Free Models** | **239** |
+| ⚪ **Unverified (no recent probe)** | **7** |
+| **Total Public-API Free Models** | **252** |
 
 ---
 
@@ -24,12 +24,13 @@
 | Provider | Status | Probe Pass | Verified Protocols | Free Models | Max Context | Highlights |
 | :--- | :---: | :---: | :--- | :---: | :---: | :--- |
 | **NVIDIA NIM** | 🟡 Degraded | 16/40 ok | OpenAI Chat Completions | 40 | 1M | 100+ open models from NVIDIA — no credit card, 40 RPM. |
-| **ModelScope** | 🟡 Degraded | 0/35 ok | OpenAI Chat Completions, OpenAI Responses | 35 | 1M | Alibaba ModelScope — Qwen3.5, DeepSeek at 2,000 RPD free. |
+| **ModelScope** | 🟡 Degraded | 0/35 ok | OpenAI Chat Completions, OpenAI Responses | 35 | 1M | Alibaba ModelScope (CN .cn / Global .ai) — Qwen3.5, DeepSeek at 2,000 RPD free. |
 | **OpenRouter** | 🟡 Degraded | 18/25 ok | OpenAI Chat Completions, OpenAI Responses | 26 | 1M | Single API key for 300+ models from every major lab. |
-| **Cloudflare Workers AI** | 🟢 Operational | 21/21 ok | Cloudflare Workers AI native run, OpenAI Chat Completions | 21 | 256K | Edge AI inference — 10,000 neurons/day, 50+ models. |
+| **Cloudflare Workers AI** | 🟢 Operational | 21/21 ok | Cloudflare Workers AI native run, OpenAI Chat Completions | 21 | 256K | Edge AI inference — 10,000 neurons/day free tier on open models. |
 | **OpenCode Zen** | 🟡 Degraded | 0/9 ok | OpenAI Chat Completions | 20 | 4M | OpenCode Zen provides no-card API access to coding and reasoning models for termin... |
 | **Kilo Code** | ⚪ Unverified | Untested | OpenAI SDK-compatible (Chat Completions) | 16 | 1M | Coding-optimized API gateway — routes to the best coding model. |
 | **Google Gemini** | 🟡 Degraded | 13/15 ok | Google Gemini native generateContent, OpenAI Chat Completions | 15 | 1M | Google AI Studio free tier — 1M context, native multimodal, no credit card. |
+| **AMD Radeon Cloud** | ⚪ Unverified | Untested | OpenAI-compatible (Chat Completions) and Anthropic-compatible | 13 | 1M | AMD Radeon Cloud Token Factory (CN .cn) — daily free credits, no card. |
 | **Mistral AI** | 🟡 Degraded | 0/1 ok | OpenAI Chat Completions | 10 | 256K | Monthly API credits — $10 observed on a Free account; metered pricing applies. |
 | **Cohere** | ⚪ Unverified | Untested | OpenAI SDK-compatible (Chat Completions v2) | 10 | 256K | Command A, Aya, and embed models — 1,000 API calls/month. |
 | **Groq** | 🟢 Operational | 9/9 ok | OpenAI Chat Completions, OpenAI Responses | 9 | 131K | World's fastest LLM inference — ultra-low latency, free tier. |
@@ -41,7 +42,7 @@
 | **LLM7.io** | 🟡 Degraded | 2/3 ok | OpenAI Chat Completions | 3 | 262K | Free OpenAI-compatible API — gpt-oss, Gemma 4 &amp; Mistral Nemo turbo tier (no card). |
 | **Chutes.ai** | ⚪ Unverified | Untested | OpenAI SDK-compatible (Chat Completions) | 2 | 131K | Community-powered AI — DeepSeek-R1 and Llama 3.1 70B, no card. |
 | **Glhf.chat** | 🟢 Operational | 1/1 ok | OpenAI SDK-compatible (Chat Completions) | 2 | 131K | Unlimited free inference — Llama 3.1 70B and Mixtral 8x7B. |
-| **SiliconFlow** | ⚪ Unverified | Untested | OpenAI Chat Completions | 2 | 0 | Low-latency China &amp; APAC free LLM API — Qwen, DeepSeek &amp; BGE at up to 1,000 RPM. |
+| **SiliconFlow** | ⚪ Unverified | Untested | OpenAI Chat Completions | 2 | 0 | SiliconFlow (CN .cn / Global .com) — Qwen, DeepSeek &amp; BGE at up to 1,000 RPM. |
 | **Ollama Cloud** | 🟡 Degraded | 0/2 ok | Ollama API + OpenAI-compatible wrapper | 2 | 1M | Ollama Cloud — run Llama, Qwen, Gemma via Ollama API in the cloud. |
 
 ---

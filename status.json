@@ -3,12 +3,12 @@
   "generated_at": "2026-12-25",
   "dashboard_url": "https://freellm.net/free-llm-api-status",
   "summary": {
-    "total_providers": 20,
+    "total_providers": 21,
     "operational": 4,
     "degraded": 10,
     "offline": 0,
-    "unverified": 6,
-    "total_free_models": 239
+    "unverified": 7,
+    "total_free_models": 252
   },
   "providers": [
     {
@@ -40,7 +40,7 @@
         "OpenAI Chat Completions",
         "OpenAI Responses"
       ],
-      "tagline": "Alibaba ModelScope \u2014 Qwen3.5, DeepSeek at 2,000 RPD free.",
+      "tagline": "Alibaba ModelScope (CN .cn / Global .ai) \u2014 Qwen3.5, DeepSeek at 2,000 RPD free.",
       "base_url": "https://api-inference.modelscope.cn/v1",
       "api_key_url": "https://modelscope.cn/my/myaccesstoken"
     },
@@ -74,7 +74,7 @@
         "Cloudflare Workers AI native run",
         "OpenAI Chat Completions"
       ],
-      "tagline": "Edge AI inference \u2014 10,000 neurons/day, 50+ models.",
+      "tagline": "Edge AI inference \u2014 10,000 neurons/day free tier on open models.",
       "base_url": "https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run",
       "api_key_url": "https://dash.cloudflare.com/profile/api-tokens"
     },
@@ -126,6 +126,22 @@
       "tagline": "Google AI Studio free tier \u2014 1M context, native multimodal, no credit card.",
       "base_url": "https://generativelanguage.googleapis.com/v1beta",
       "api_key_url": "https://aistudio.google.com/app/apikey"
+    },
+    {
+      "provider": "AMD Radeon Cloud",
+      "slug": "amd",
+      "status": "Unverified",
+      "free_models_count": 13,
+      "probe_ok": 0,
+      "probe_failing": 0,
+      "probe_untested": 13,
+      "max_context": 1048576,
+      "verified_protocols": [
+        "OpenAI-compatible (Chat Completions) and Anthropic-compatible"
+      ],
+      "tagline": "AMD Radeon Cloud Token Factory (CN .cn) \u2014 daily free credits, no card.",
+      "base_url": "https://developer.amd.com.cn/radeon/api/v1",
+      "api_key_url": "https://developer.amd.com.cn/radeon/tokenfactory"
     },
     {
       "provider": "Mistral AI",
@@ -317,7 +333,7 @@
       "verified_protocols": [
         "OpenAI Chat Completions"
       ],
-      "tagline": "Low-latency China & APAC free LLM API \u2014 Qwen, DeepSeek & BGE at up to 1,000 RPM.",
+      "tagline": "SiliconFlow (CN .cn / Global .com) \u2014 Qwen, DeepSeek & BGE at up to 1,000 RPM.",
       "base_url": "https://api.siliconflow.cn/v1",
       "api_key_url": "https://cloud.siliconflow.cn/account/ak"
     },
