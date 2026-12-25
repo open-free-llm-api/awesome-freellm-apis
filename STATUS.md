@@ -1,6 +1,6 @@
 # 🟢 Free LLM API Live Health & Status Report
 
-> **Catalog Data Updated:** 2026-12-24 · **Report Generated:** 2026-12-24 · Verified via <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a>  
+> **Catalog Data Updated:** 2026-12-25 · **Report Generated:** 2026-12-25 · Verified via <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a>  
 > **Interactive Web Dashboard:** <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">https://freellm.net/free-llm-api-status</a>  
 > **Machine-Readable Snapshot:** [status.json](./status.json)
 
@@ -14,7 +14,7 @@
 | 🟢 **Operational** | **23** (100.0%) |
 | 🟡 **Degraded / Partial** | **0** |
 | 🔴 **Offline** | **0** |
-| **Total Free Models** | **301** |
+| **Total Free Models** | **300** |
 
 ---
 
@@ -44,7 +44,7 @@
 | **Grok (xAI)** | 🟢 Operational | OpenAI SDK-compatible (Chat Completions) | 2 | 131K | Grok-2 and Grok-2 Mini from xAI — $25/month free credits. |
 | **SiliconFlow** | 🟢 Operational | OpenAI Chat Completions | 2 | 0 | Low-latency China &amp; APAC free LLM API — Qwen, DeepSeek &amp; BGE at up to 1,000 RPM. |
 | **Ollama Cloud** | 🟢 Operational | Ollama API + OpenAI-compatible wrapper | 2 | 1M | Ollama Cloud — run Llama, Qwen, Gemma via Ollama API in the cloud. |
-| **Cline** | 🟢 Operational | Cline has a separate OpenAI-compatible API; the promotional FREE models listed here are CLI/IDE only | 2 | 0 | Rotating free model promotions for Cline CLI and IDE users. |
+| **Cline** | 🟢 Operational | Cline has a separate OpenAI-compatible API; the promotional FREE models listed here are CLI/IDE only | 1 | 0 | Rotating free model promotions for Cline CLI and IDE users. |
 
 ---
 
