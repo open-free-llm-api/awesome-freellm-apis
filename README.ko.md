@@ -1,8 +1,15 @@
+<h1 align="center">awesome-free-llm-apis</h1>
+
 <p align="center">
-  <h1 align="center">awesome-free-llm-apis</h1>
-  <!-- AUTO_STATS -->
-  <p align="center"><strong>21개 제공업체, 297+개의 무료 LLM API</strong> — 매일 자동 동기화 · 3일마다 프로브 실측 · 수동 검증.</p>
+  <a href="https://awesome.re" target="_blank" rel="noopener"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome" /></a>
+</p>
+
+<!-- AUTO_STATS -->
+  <p align="center"><strong>21개 제공업체, 296+개의 무료 LLM API</strong> — 매일 자동 동기화 · 3일마다 프로브 실측 · 수동 검증.</p>
 <!-- END_AUTO_STATS -->
+
+<p align="center">
+  <sub>이 모든 무료 API를 <a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a> 하나로 통합 — 단일 엔드포인트, 429 중단 없음.</sub>
 </p>
 
 <p align="center">
@@ -11,22 +18,20 @@
   <a href="https://freellm.net/playground/" target="_blank" rel="noopener">플레이그라운드</a> ·
   <a href="https://freellm.net/config/" target="_blank" rel="noopener">설정 생성</a> ·
   <a href="https://freellm.net/free-llm-api-keys/" target="_blank" rel="noopener">API 키</a> ·
-  <a href="https://openlapwing.org" target="_blank" rel="noopener"><strong>OpenLapwing</strong></a>
+  <a href="./STATUS.md" target="_blank" rel="noopener">🟢 상태</a>
 </p>
 
 <p align="center">
   <img alt="Provider Logos" src="assets/provider-logos-marquee.svg" width="100%" />
 </p>
 
-<!-- AUTO_UPDATE_BADGE -->
-  <p align="center"><sub>🔄 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a>에서 동기화 · 카탈로그 데이터 업데이트: 2026-12-23 · README 생성: 2026-12-23 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 상태</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">대시보드 →</a></sub></p>
-<!-- END_AUTO_UPDATE_BADGE -->
-
 <p align="center">
-  <sub><a href="README.md" target="_blank" rel="noopener">English</a> · <a href="README.zh-CN.md" target="_blank" rel="noopener">简体中文</a> · <a href="README.zh-TW.md" target="_blank" rel="noopener">繁體中文</a> · <a href="README.ja.md" target="_blank" rel="noopener">日本語</a> · <a href="README.ko.md" target="_blank" rel="noopener">한국어</a></sub>
+  <sub><a href="README.md" target="_blank" rel="noopener">English</a> · <a href="README.zh-CN.md" target="_blank" rel="noopener">简体中文</a> · <a href="README.zh-TW.md" target="_blank" rel="noopener">繁體中文</a> · <a href="README.ja.md" target="_blank" rel="noopener">日本語</a> · <a href="README.ko.md" target="_blank" rel="noopener">한국어</a> · <a href="README.de.md" target="_blank" rel="noopener">Deutsch</a> · <a href="README.fr.md" target="_blank" rel="noopener">Français</a></sub>
 </p>
 
 ---
+
+<p align="center"><sub>무료 유지 · 매일 동기화 · GitHub 월간 &#126;79K 조회(&#126;39K 개발자) · <a href="https://freellm.net/submit" target="_blank" rel="noopener">스폰서 참여 →</a></sub></p>
 
 ## 목차
 
@@ -42,12 +47,16 @@
 ## 21 무료 제공업체 디렉토리
 <!-- END_AUTO_DIRECTORY_HEADING -->
 
+<!-- AUTO_UPDATE_BADGE -->
+<sub>🔄 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a>에서 동기화 · 카탈로그 데이터 업데이트: 2026-12-25 · README 생성: 2026-12-25 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 상태</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">대시보드 →</a></sub>
+<!-- END_AUTO_UPDATE_BADGE -->
+
 <!-- BEGIN_PROVIDER_DIRECTORY -->
 | Provider | Models | Access | Max Ctx | Modalities | API Key |
 | :--- | :---: | :--- | :---: | :--- | :---: |
 | [NVIDIA NIM](#nvidia-nim) | 83 | Phone verify | 1M | Text, Img, Aud, Vid, Embed | <a href="https://build.nvidia.com/settings/api-keys" target="_blank" rel="noopener">Get Key →</a> |
 | [ModelScope](#modelscope) | 35 | No card | 1M | Text, Img, Vid | <a href="https://modelscope.cn/my/myaccesstoken" target="_blank" rel="noopener">Get Key →</a> |
-| [OpenRouter](#openrouter) | 27 | Free* | 1M | Text, Img, Aud, Vid, PDF | <a href="https://openrouter.ai/workspaces/default/keys" target="_blank" rel="noopener">Get Key →</a> |
+| [OpenRouter](#openrouter) | 26 | Free* | 1M | Text, Img, Aud, Vid, PDF | <a href="https://openrouter.ai/workspaces/default/keys" target="_blank" rel="noopener">Get Key →</a> |
 | [Cloudflare Workers AI](#cloudflare-workers-ai) | 25 | No card | 256K | Text, Img | <a href="https://dash.cloudflare.com/profile/api-tokens" target="_blank" rel="noopener">Get Key →</a> |
 | [OpenCode Zen](#opencode-zen) | 20 | No card | 4M | Text, Img, Vid | <a href="https://opencode.ai/auth" target="_blank" rel="noopener">Get Key →</a> |
 | [Kilo Code](#kilo-code) | 16 | No card | 1M | Text, Img, Aud, Vid | <a href="https://app.kilo.ai/profile" target="_blank" rel="noopener">Get Key →</a> |
@@ -82,13 +91,13 @@
 | Model | Provider | Context | Weekly Usage |
 |---|---|---|---|
 | <a href="https://freellm.net/models/openrouter/stealth-crouton-alpha/" target="_blank" rel="noopener">Crouton Alpha</a> | OpenRouter | 1M | 4265B tokens |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3.5-super-vl/" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Super VL (free)</a> | OpenRouter | 1M | 4257B tokens |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-ultra-550b-a55b/" target="_blank" rel="noopener">NVIDIA: Nemotron 3 Ultra (free)</a> | OpenRouter | 1M | 2316B tokens |
+| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3.5-super-vl/" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Super VL (free)</a> | OpenRouter | 1M | 3992B tokens |
+| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-ultra-550b-a55b/" target="_blank" rel="noopener">NVIDIA: Nemotron 3 Ultra (free)</a> | OpenRouter | 1M | 1567B tokens |
 | <a href="https://freellm.net/models/openrouter/dots-studio-dots-3-note-preview/" target="_blank" rel="noopener">Dots Studio: Dots3-Note Preview (free)</a> | OpenRouter | 512K | 738B tokens |
 | <a href="https://freellm.net/models/openrouter/stealth-tinsel-alpha/" target="_blank" rel="noopener">Tinsel Alpha</a> | OpenRouter | 1M | 686B tokens |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3.5-lightning/" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Lightning (free)</a> | OpenRouter | 1M | 547B tokens |
-| <a href="https://freellm.net/models/openrouter/recursive-flint-v1.1/" target="_blank" rel="noopener">Recursive: Flint 1.1 (free)</a> | OpenRouter | 262K | 410B tokens |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/" target="_blank" rel="noopener">NVIDIA: Nemotron 3 Nano Omni (free)</a> | OpenRouter | 256K | 234B tokens |
+| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3.5-lightning/" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Lightning (free)</a> | OpenRouter | 1M | 562B tokens |
+| <a href="https://freellm.net/models/openrouter/recursive-flint-v1.1/" target="_blank" rel="noopener">Recursive: Flint 1.1 (free)</a> | OpenRouter | 262K | 432B tokens |
+| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning/" target="_blank" rel="noopener">NVIDIA: Nemotron 3 Nano Omni (free)</a> | OpenRouter | 256K | 204B tokens |
 | <a href="https://freellm.net/models/openrouter/recursive-flint-v1.0/" target="_blank" rel="noopener">Recursive: Flint (free)</a> | OpenRouter | 262K | 192B tokens |
 | <a href="https://freellm.net/models/openrouter/cohere-north-mini-code/" target="_blank" rel="noopener">Cohere: North Mini Code (free)</a> | OpenRouter | 256K | 189B tokens |
 <!-- END_TOP_MODELS -->
@@ -97,14 +106,12 @@
 
 ## 제공업체 상세
 
-제공업체 이름을 클릭하면 freellm.net 상세 페이지로 이동하며, **API 키 발급 →** 으로 공식 콘솔에 바로 이동할 수 있습니다. 대부분 OpenAI 호환입니다.
+영구 무료 등급, 컨텍스트 윈도우, 무료 API 키를 비교하세요. 제공업체 이름을 클릭하면 freellm.net 상세 페이지로 이동하며, **API 키 발급 →** 으로 공식 콘솔에 바로 이동할 수 있습니다. 대부분 OpenAI 호환입니다.
 
 <!-- BEGIN_PROVIDER_DETAILS -->
-### 공식 모델 API
+> **공식 모델 API** — 모델 개발사가 직접 제공하는 공식 무료 API.
 
-모델 개발사가 직접 제공하는 공식 무료 API.
-
-#### <a href="https://freellm.net/providers/google-gemini" target="_blank" rel="noopener">Google Gemini</a>
+### <img src="assets/logos/google-gemini.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/google-gemini" target="_blank" rel="noopener">Google Gemini</a>
 
 Google AI Studio free tier — 1M context, native multimodal, no credit card.
 
@@ -120,7 +127,7 @@ Base URL: `https://generativelanguage.googleapis.com/v1beta` · <strong><a href=
 
 <sub>외 10개 모델 → <a href="https://freellm.net/providers/google-gemini" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
-#### <a href="https://freellm.net/providers/cohere" target="_blank" rel="noopener">Cohere</a>
+### <img src="assets/logos/cohere.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/cohere" target="_blank" rel="noopener">Cohere</a>
 
 Command A, Aya, and embed models — 1,000 API calls/month.
 
@@ -136,7 +143,7 @@ Base URL: `https://api.cohere.com/v2` · <strong><a href="https://dashboard.cohe
 
 <sub>외 5개 모델 → <a href="https://freellm.net/providers/cohere" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
-#### <a href="https://freellm.net/providers/aion-labs" target="_blank" rel="noopener">Aion Labs</a>
+### <img src="assets/logos/aion-labs.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/aion-labs" target="_blank" rel="noopener">Aion Labs</a>
 
 Aion 2.0 — daily token allowance, 131K context, no credit card.
 
@@ -149,7 +156,7 @@ Base URL: `https://api.aionlabs.ai/v1` · <strong><a href="https://www.aionlabs.
 | <a href="https://freellm.net/models/aion-labs/aion-labs-aion-2-0/" target="_blank" rel="noopener"><code>aion-labs/aion-2.0</code></a> | 128K | 32K | Text, Reason | 15 RPM, 20K TPD |
 | <a href="https://freellm.net/models/aion-labs/aion-labs-aion-rp-llama-3-1-8b/" target="_blank" rel="noopener"><code>aion-labs/aion-rp-llama-3.1-8b</code></a> | 32K | 32K | Text | 15 RPM, 20K TPD |
 
-#### <a href="https://freellm.net/providers/z-ai-zhipu-ai" target="_blank" rel="noopener">Z AI (Zhipu AI)</a>
+### <img src="assets/logos/z-ai-zhipu-ai.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/z-ai-zhipu-ai" target="_blank" rel="noopener">Z AI (Zhipu AI)</a>
 
 Zhipu GLM-4.7-Flash — 200K context, no credit card, 1 concurrent request.
 
@@ -159,10 +166,10 @@ Base URL: `https://open.bigmodel.cn/api/paas/v4` · <strong><a href="https://ope
 | :--- | :---: | :---: | :--- | :--- |
 | <a href="https://freellm.net/models/z-ai-zhipu-ai/glm-4-7-flash/" target="_blank" rel="noopener"><code>glm-4.7-flash</code></a> | 200K | 128K | Text, Reason | 1 concurrent request |
 | <a href="https://freellm.net/models/z-ai-zhipu-ai/glm-4-6v-flash/" target="_blank" rel="noopener"><code>glm-4.6v-flash</code></a> | 128K | 32K | Text, Img, Vid | 1 concurrent request |
-| <a href="https://freellm.net/models/z-ai-zhipu-ai/glm-4-5-air/" target="_blank" rel="noopener"><code>glm-4.5-air</code></a> | 131K | 98K | Text, Reason | - |
 | <a href="https://freellm.net/models/z-ai-zhipu-ai/glm-4-5-flash/" target="_blank" rel="noopener"><code>glm-4.5-flash</code></a> | 128K | 96K | Text, Reason | 1 concurrent request |
+| <a href="https://freellm.net/models/z-ai-zhipu-ai/glm-4-5-air/" target="_blank" rel="noopener"><code>glm-4.5-air</code></a> | 131K | 98K | Text, Reason | - |
 
-#### <a href="https://freellm.net/providers/grok-xai" target="_blank" rel="noopener">Grok (xAI)</a>
+### <img src="assets/logos/grok-xai.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/grok-xai" target="_blank" rel="noopener">Grok (xAI)</a>
 
 Grok-2 and Grok-2 Mini from xAI — $25/month free credits.
 
@@ -173,11 +180,9 @@ Base URL: `https://api.x.ai/v1` · <strong><a href="https://console.x.ai/" targe
 | <a href="https://freellm.net/models/grok-(xai)/grok-2-mini/" target="_blank" rel="noopener"><code>grok-2-mini</code></a> | 131K | — | Text | $25/month free credits, resets monthly |
 | <a href="https://freellm.net/models/grok-(xai)/grok-2/" target="_blank" rel="noopener"><code>grok-2</code></a> | 131K | — | Text | $25/month free credits, resets monthly |
 
-### 추론 제공업체
+> **추론 제공업체** — 오픈웨이트 및 멀티랩 모델을 호스팅하는 플랫폼.
 
-오픈웨이트 및 멀티랩 모델을 호스팅하는 플랫폼.
-
-#### <a href="https://freellm.net/providers/nvidia-nim" target="_blank" rel="noopener">NVIDIA NIM</a>
+### <img src="assets/logos/nvidia-nim.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/nvidia-nim" target="_blank" rel="noopener">NVIDIA NIM</a>
 
 100+ open models from NVIDIA — no credit card, 40 RPM.
 
@@ -188,12 +193,12 @@ Base URL: `https://integrate.api.nvidia.com/v1` · <strong><a href="https://buil
 | <a href="https://freellm.net/models/nvidia-nim/z-ai-glm-5-3-flash/" target="_blank" rel="noopener"><code>z-ai/glm-5.3-flash</code></a> | 1M | 943K | Text, Img, Vid, PDF | Up to 40 RPM |
 | <a href="https://freellm.net/models/nvidia-nim/poolside-laguna-xs-2-1/" target="_blank" rel="noopener"><code>poolside/laguna-xs-2.1</code></a> | 262K | 32K | Text, Reason | Up to 40 RPM |
 | <a href="https://freellm.net/models/nvidia-nim/moonshotai-kimi-k3-1-pro/" target="_blank" rel="noopener"><code>moonshotai/kimi-k3.1-pro</code></a> | 1M | 943K | Text, Img, Vid | Up to 40 RPM |
-| <a href="https://freellm.net/models/nvidia-nim/nvidia-nemotron-3-5-embed-8b/" target="_blank" rel="noopener"><code>nvidia/nemotron-3.5-embed-8b</code></a> | 131K | 8K | Embed | Up to 40 RPM |
 | <a href="https://freellm.net/models/nvidia-nim/nvidia-llama-nemotron-embed-vl-1b-v2/" target="_blank" rel="noopener"><code>nvidia/llama-nemotron-embed-vl-1b-v2</code></a> | 131K | 8K | Text, Img, Embed | Up to 40 RPM |
+| <a href="https://freellm.net/models/nvidia-nim/nvidia-nemotron-3-embed-1b/" target="_blank" rel="noopener"><code>nvidia/nemotron-3-embed-1b</code></a> | 131K | 8K | Embed | Up to 40 RPM |
 
 <sub>외 78개 모델 → <a href="https://freellm.net/providers/nvidia-nim" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
-#### <a href="https://freellm.net/providers/modelscope" target="_blank" rel="noopener">ModelScope</a>
+### <img src="assets/logos/modelscope.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/modelscope" target="_blank" rel="noopener">ModelScope</a>
 
 Alibaba ModelScope — Qwen3.5, DeepSeek at 2,000 RPD free.
 
@@ -209,7 +214,7 @@ Base URL: `https://api-inference.modelscope.cn/v1` · <strong><a href="https://m
 
 <sub>외 30개 모델 → <a href="https://freellm.net/providers/modelscope" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
-#### <a href="https://freellm.net/providers/openrouter" target="_blank" rel="noopener">OpenRouter</a>
+### <img src="assets/logos/openrouter.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/openrouter" target="_blank" rel="noopener">OpenRouter</a>
 
 Single API key for 300+ models from every major lab. 50 RPD free; one-time $10 lifetime credit unlocks 1,000 RPD.
 
@@ -223,9 +228,9 @@ Base URL: `https://openrouter.ai/api/v1` · <strong><a href="https://openrouter.
 | <a href="https://freellm.net/models/openrouter/dots-studio-dots-3-note-preview/" target="_blank" rel="noopener"><code>dots-studio/dots-3-note-preview:free</code></a> | 512K | 460K | Text, Img | See provider |
 | <a href="https://freellm.net/models/openrouter/stealth-tinsel-alpha/" target="_blank" rel="noopener"><code>stealth/tinsel-alpha</code></a> | 1M | 943K | Text, Img, Aud, Vid, PDF | See provider |
 
-<sub>외 22개 모델 → <a href="https://freellm.net/providers/openrouter" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
+<sub>외 21개 모델 → <a href="https://freellm.net/providers/openrouter" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
-#### <a href="https://freellm.net/providers/cloudflare-workers-ai" target="_blank" rel="noopener">Cloudflare Workers AI</a>
+### <img src="assets/logos/cloudflare-workers-ai.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/cloudflare-workers-ai" target="_blank" rel="noopener">Cloudflare Workers AI</a>
 
 Edge AI inference — 10,000 neurons/day, 50+ models.
 
@@ -241,7 +246,7 @@ Base URL: `https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run` ·
 
 <sub>외 20개 모델 → <a href="https://freellm.net/providers/cloudflare-workers-ai" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
-#### <a href="https://freellm.net/providers/opencode" target="_blank" rel="noopener">OpenCode Zen</a>
+### <img src="assets/logos/opencode.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/opencode" target="_blank" rel="noopener">OpenCode Zen</a>
 
 OpenCode Zen provides no-card API access to coding and reasoning models for terminal-first AI workflows.
 
@@ -257,7 +262,7 @@ Base URL: `https://opencode.ai/zen/v1` · <strong><a href="https://opencode.ai/a
 
 <sub>외 15개 모델 → <a href="https://freellm.net/providers/opencode" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
-#### <a href="https://freellm.net/providers/kilo-code" target="_blank" rel="noopener">Kilo Code</a>
+### <img src="assets/logos/kilo-code.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/kilo-code" target="_blank" rel="noopener">Kilo Code</a>
 
 Coding-optimized API gateway — routes to the best coding model.
 
@@ -273,7 +278,7 @@ Base URL: `https://api.kilo.ai/api/gateway` · <strong><a href="https://app.kilo
 
 <sub>외 11개 모델 → <a href="https://freellm.net/providers/kilo-code" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
-#### <a href="https://freellm.net/providers/llm7-io" target="_blank" rel="noopener">LLM7.io</a>
+### <img src="assets/logos/llm7-io.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/llm7-io" target="_blank" rel="noopener">LLM7.io</a>
 
 Free OpenAI-compatible API hosting GPT-OSS, DeepSeek, Codestral &amp; Mistral.
 
@@ -289,7 +294,7 @@ Base URL: `https://api.llm7.io/v1` · <strong><a href="https://token.llm7.io" ta
 
 <sub>외 6개 모델 → <a href="https://freellm.net/providers/llm7-io" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
-#### <a href="https://freellm.net/providers/mistral-ai" target="_blank" rel="noopener">Mistral AI</a>
+### <img src="assets/logos/mistral-ai.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/mistral-ai" target="_blank" rel="noopener">Mistral AI</a>
 
 Monthly API credits — $10 observed on a Free account; metered pricing applies.
 
@@ -305,7 +310,7 @@ Base URL: `https://api.mistral.ai/v1` · <strong><a href="https://console.mistra
 
 <sub>외 5개 모델 → <a href="https://freellm.net/providers/mistral-ai" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
-#### <a href="https://freellm.net/providers/groq" target="_blank" rel="noopener">Groq</a>
+### <img src="assets/logos/groq.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/groq" target="_blank" rel="noopener">Groq</a>
 
 World's fastest LLM inference — ultra-low latency, free tier.
 
@@ -314,14 +319,14 @@ Base URL: `https://api.groq.com/openai/v1` · <strong><a href="https://console.g
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
 | <a href="https://freellm.net/models/groq/openai-gpt-oss-safeguard-20b-2/" target="_blank" rel="noopener"><code>openai/gpt-oss-safeguard-20b</code></a> | 131K | 65K | Text, Reason | 3 RPM, 1,000 RPD, 2,000 TPM, 200,000 TPD |
-| <a href="https://freellm.net/models/groq/openai-gpt-oss-20b-2/" target="_blank" rel="noopener"><code>openai/gpt-oss-20b</code></a> | 131K | 65K | Text, Reason | 30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD |
 | <a href="https://freellm.net/models/groq/openai-gpt-oss-120b-2/" target="_blank" rel="noopener"><code>openai/gpt-oss-120b</code></a> | 131K | 65K | Text, Reason | 30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD |
+| <a href="https://freellm.net/models/groq/openai-gpt-oss-20b-2/" target="_blank" rel="noopener"><code>openai/gpt-oss-20b</code></a> | 131K | 65K | Text, Reason | 30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD |
 | <a href="https://freellm.net/models/groq/meta-llama%2Fllama-prompt-guard-2-22m/" target="_blank" rel="noopener"><code>meta-llama/llama-prompt-guard-2-22m</code></a> | 8K | 4K | Text | - |
 | <a href="https://freellm.net/models/groq/meta-llama%2Fllama-prompt-guard-2-86m/" target="_blank" rel="noopener"><code>meta-llama/llama-prompt-guard-2-86m</code></a> | 8K | 4K | Text | - |
 
 <sub>외 4개 모델 → <a href="https://freellm.net/providers/groq" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
-#### <a href="https://freellm.net/providers/ovhcloud-ai-endpoints" target="_blank" rel="noopener">OVHcloud AI Endpoints</a>
+### <img src="assets/logos/ovhcloud-ai-endpoints.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/ovhcloud-ai-endpoints" target="_blank" rel="noopener">OVHcloud AI Endpoints</a>
 
 EU-hosted free LLM APIs — GDPR compliant, no registration for anonymous tier.
 
@@ -337,7 +342,7 @@ Base URL: `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` · <strong><a href=
 
 <sub>외 3개 모델 → <a href="https://freellm.net/providers/ovhcloud-ai-endpoints" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
-#### <a href="https://freellm.net/providers/agnes-ai" target="_blank" rel="noopener">Agnes AI</a>
+### <img src="assets/logos/agnes-ai.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/agnes-ai" target="_blank" rel="noopener">Agnes AI</a>
 
 Advanced multimodal models by Sapiens AI for agentic, visual, and creative applications.
 
@@ -353,7 +358,7 @@ Base URL: `https://apihub.agnes-ai.com/v1` · <strong><a href="https://platform.
 
 <sub>외 1개 모델 → <a href="https://freellm.net/providers/agnes-ai" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
-#### <a href="https://freellm.net/providers/gonka-broker" target="_blank" rel="noopener">Gonka Broker</a>
+### <img src="assets/logos/gonka-broker.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/gonka-broker" target="_blank" rel="noopener">Gonka Broker</a>
 
 Base URL: `https://proxy.gonkabroker.com/v1` · <strong><a href="https://app.gonkabroker.com/signup" target="_blank" rel="noopener">API 키 발급 →</a></strong>
 
@@ -364,7 +369,7 @@ Base URL: `https://proxy.gonkabroker.com/v1` · <strong><a href="https://app.gon
 | <a href="https://freellm.net/models/gonka-broker/minimaxai-minimax-m2-7/" target="_blank" rel="noopener"><code>MiniMaxAI/MiniMax-M2.7</code></a> | 200K | 16K | Text, Reason | &#126;1M tokens/mo (shared, varies by model) |
 | <a href="https://freellm.net/models/gonka-broker/baai-bge-m3/" target="_blank" rel="noopener"><code>BAAI/bge-m3</code></a> | 8K | — | Text | &#126;1M tokens/mo (shared, varies by model) |
 
-#### <a href="https://freellm.net/providers/chutes-ai" target="_blank" rel="noopener">Chutes.ai</a>
+### <img src="assets/logos/chutes-ai.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/chutes-ai" target="_blank" rel="noopener">Chutes.ai</a>
 
 Community-powered AI — DeepSeek-R1 and Llama 3.1 70B, no card.
 
@@ -375,7 +380,7 @@ Base URL: `https://llm.chutes.ai/v1` · <strong><a href="https://chutes.ai/" tar
 | <a href="https://freellm.net/models/chutes-ai/deepseek-ai-deepseek-r1/" target="_blank" rel="noopener"><code>deepseek-ai/DeepSeek-R1</code></a> | 131K | 32K | Text, Reason | Community-powered, no hard cap |
 | <a href="https://freellm.net/models/chutes-ai/meta-llama-meta-llama-3-1-70b-instruct/" target="_blank" rel="noopener"><code>meta-llama/Meta-Llama-3.1-70B-Instruct</code></a> | 131K | 8K | Text | Community-powered, no hard cap |
 
-#### <a href="https://freellm.net/providers/glhf-chat" target="_blank" rel="noopener">Glhf.chat</a>
+### <a href="https://freellm.net/providers/glhf-chat" target="_blank" rel="noopener">Glhf.chat</a>
 
 Unlimited free inference — Llama 3.1 70B and Mixtral 8x7B.
 
@@ -386,7 +391,7 @@ Base URL: `https://glhf.chat/api/openai/v1` · <strong><a href="https://glhf.cha
 | <a href="https://freellm.net/models/glhf-chat/meta-llama-meta-llama-3-1-70b-instruct-2/" target="_blank" rel="noopener"><code>meta-llama/Meta-Llama-3.1-70B-Instruct</code></a> | 131K | 8K | Text | Unlimited for free models |
 | <a href="https://freellm.net/models/glhf-chat/mistralai-mixtral-8x7b-instruct-v0-1/" target="_blank" rel="noopener"><code>mistralai/Mixtral-8x7B-Instruct-v0.1</code></a> | 32K | 32K | Text | Unlimited for free models |
 
-#### <a href="https://freellm.net/providers/ollama-cloud" target="_blank" rel="noopener">Ollama Cloud</a>
+### <img src="assets/logos/ollama-cloud.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/ollama-cloud" target="_blank" rel="noopener">Ollama Cloud</a>
 
 Ollama Cloud — run Llama, Qwen, Gemma via Ollama API in the cloud.
 
@@ -397,7 +402,7 @@ Base URL: `https://ollama.com/v1` · <strong><a href="https://ollama.com/setting
 | <a href="https://freellm.net/models/ollama-cloud/deepseek-v4-pro/" target="_blank" rel="noopener"><code>deepseek-v4-pro:0813</code></a> | 1M | 131K | Text, Reason | Session/weekly limits (unpublished) |
 | <a href="https://freellm.net/models/ollama-cloud/minimax-m3/" target="_blank" rel="noopener"><code>minimax-m3</code></a> | 512K | 131K | Text, Img, Vid | Session/weekly limits (unpublished) |
 
-#### <a href="https://freellm.net/providers/siliconflow" target="_blank" rel="noopener">SiliconFlow</a>
+### <img src="assets/logos/siliconflow.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/siliconflow" target="_blank" rel="noopener">SiliconFlow</a>
 
 Low-latency China &amp; APAC free LLM API — Qwen, DeepSeek &amp; BGE at up to 1,000 RPM.
 
@@ -413,7 +418,7 @@ Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.sili
 
 ## 원클릭 설정
 
-설정 파일을 직접 수정하고 `429` 한도에 걸릴 때마다 키를 바꿀 필요가 없습니다.
+Coding Agent가 `429` 한도에 걸릴 때마다 설정 파일과 무료 API 키를 직접 바꿀 필요가 없습니다.
 
 **데스크톱 추천(원클릭 + 자동 전환):** **<a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a>** (<a href="https://github.com/open-free-llm-api/openlapwing" target="_blank" rel="noopener">GitHub</a>) 은 모든 무료 API 키를 로컬 엔드포인트(`127.0.0.1:8399`)로 통합해 `429` 자동 페일오버와 프로토콜 변환을 제공하며, **Claude Code, Codex, OpenCode, Pi, Antigravity CLI, Hermes, OpenClaw**를 원클릭으로 연결합니다.
 
@@ -439,7 +444,7 @@ Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.sili
 
 누락된 무료 등급이나 변경된 한도를 발견했다면 <a href="./CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a>를 확인하고 <a href="https://github.com/open-free-llm-api/awesome-freellm-apis/issues" target="_blank" rel="noopener">Issue</a> 또는 PR을 열어주세요.
 
-<sub>완전 오프라인 로컬 실행이 필요하다면 <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>, <a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a>, <a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noopener">llama.cpp</a>를 참고하세요.</sub>
+<sub>완전 오프라인 셀프호스팅 로컬 실행이 필요하다면 <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a>, <a href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a>, <a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noopener">llama.cpp</a>를 참고하세요.</sub>
 
 ## 링크
 
@@ -461,6 +466,8 @@ Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.sili
   </picture>
 </a>
 
+<p align="center"><sub>GitHub 월간 &#126;79K 조회(&#126;39K 개발자) · &#126;7K stars · <a href="https://freellm.net/submit" target="_blank" rel="noopener">스폰서 되기 →</a></sub></p>
+
 ## 라이선스
 
 MIT © <a href="https://github.com/open-free-llm-api" target="_blank" rel="noopener">open-free-llm-api</a>
@@ -469,6 +476,6 @@ MIT © <a href="https://github.com/open-free-llm-api" target="_blank" rel="noope
 
 <p align="center">
   <sub>마지막 업데이트: <!-- AUTO_LAST_UPDATED -->
-2026-12-23
+2026-12-25
 <!-- END_AUTO_LAST_UPDATED --></sub>
 </p>
