@@ -55,7 +55,7 @@
 | Provider | Models | Access | Max Ctx | Modalities | API Key |
 | :--- | :---: | :--- | :---: | :--- | :---: |
 | [NVIDIA NIM](#nvidia-nim) | 40 | Phone verify | 1M | Text, Img, Aud, Vid, Embed | <a href="https://build.nvidia.com/settings/api-keys" target="_blank" rel="noopener">Get Key →</a> |
-| [ModelScope](#modelscope) <sub>CN/Global</sub> | 35 | Phone + ID | 1M | Text, Img, Vid | <a href="https://modelscope.cn/my/myaccesstoken" target="_blank" rel="noopener">Get Key →</a> |
+| [ModelScope](#modelscope) <sub>CN/Global</sub> | 35 | Phone + ID | 1M | Text, Img, Vid | <a href="https://modelscope.ai/my/myaccesstoken" target="_blank" rel="noopener">Get Key →</a> |
 | [OpenRouter](#openrouter) | 26 | Free* | 1M | Text, Img, Aud, Vid, PDF | <a href="https://openrouter.ai/workspaces/default/keys" target="_blank" rel="noopener">Get Key →</a> |
 | [Cloudflare Workers AI](#cloudflare-workers-ai) | 21 | No card | 256K | Text, Img | <a href="https://dash.cloudflare.com/profile/api-tokens" target="_blank" rel="noopener">Get Key →</a> |
 | [OpenCode Zen](#opencode-zen) | 20 | No card | 4M | Text, Img, Vid | <a href="https://opencode.ai/auth" target="_blank" rel="noopener">Get Key →</a> |
@@ -74,7 +74,7 @@
 | [Chutes.ai](#chutesai) | 2 | No card | 131K | Text, Reason | <a href="https://chutes.ai/" target="_blank" rel="noopener">Get Key →</a> |
 | [Glhf.chat](#glhfchat) | 2 | No card | 131K | Text | <a href="https://glhf.chat/" target="_blank" rel="noopener">Get Key →</a> |
 | [Ollama Cloud](#ollama-cloud) | 2 | No card | 1M | Text, Img, Vid | <a href="https://ollama.com/settings/keys" target="_blank" rel="noopener">Get Key →</a> |
-| [SiliconFlow](#siliconflow) <sub>CN/Global</sub> | 2 | Phone verify | — | Text | <a href="https://cloud.siliconflow.cn/account/ak" target="_blank" rel="noopener">Get Key →</a> |
+| [SiliconFlow](#siliconflow) <sub>CN/Global</sub> | 2 | Phone verify | — | Text | <a href="https://cloud.siliconflow.com/account/ak" target="_blank" rel="noopener">Get Key →</a> |
 
 <sub>*OpenRouter: 무료 50 RPD, $10 일회성 충전 시 1,000 RPD. †Mistral AI: 월간 API 크레딧(종량제). RPM = 분당 요청 · RPD = 일일 요청 · TPM = 분당 토큰 · TPD = 일일 토큰.</sub>
 
@@ -203,7 +203,8 @@ Base URL: `https://integrate.api.nvidia.com/v1` · <strong><a href="https://buil
 
 Alibaba ModelScope (CN .cn / Global .ai) — Qwen3.5, DeepSeek at 2,000 RPD free.
 
-Base URL: `https://api-inference.modelscope.cn/v1` · <strong><a href="https://modelscope.cn/my/myaccesstoken" target="_blank" rel="noopener">API 키 발급 →</a></strong>
+- **Global:** `https://api-inference.modelscope.ai/v1` · <strong><a href="https://modelscope.ai/my/myaccesstoken" target="_blank" rel="noopener">API 키 발급 →</a></strong>
+- **CN:** `https://api-inference.modelscope.cn/v1` · <strong><a href="https://modelscope.cn/my/myaccesstoken" target="_blank" rel="noopener">API 키 발급 →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
@@ -449,7 +450,8 @@ Base URL: `https://ollama.com/v1` · <strong><a href="https://ollama.com/setting
 
 SiliconFlow (CN .cn / Global .com) — Qwen, DeepSeek &amp; BGE at up to 1,000 RPM.
 
-Base URL: `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.siliconflow.cn/account/ak" target="_blank" rel="noopener">API 키 발급 →</a></strong>
+- **Global:** `https://api.siliconflow.com/v1` · <strong><a href="https://cloud.siliconflow.com/account/ak" target="_blank" rel="noopener">API 키 발급 →</a></strong>
+- **CN:** `https://api.siliconflow.cn/v1` · <strong><a href="https://cloud.siliconflow.cn/account/ak" target="_blank" rel="noopener">API 키 발급 →</a></strong>
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
