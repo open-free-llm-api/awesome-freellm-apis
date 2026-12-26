@@ -1,6 +1,6 @@
 # 🟢 Free LLM API Live Health & Status Report
 
-> **Catalog Data Updated:** 2026-12-25 · **Report Generated:** 2026-12-25 · Verified via <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a>  
+> **Catalog Data Updated:** 2026-12-26 · **Report Generated:** 2026-12-26 · Verified via <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a>  
 > **Interactive Web Dashboard:** <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">https://freellm.net/free-llm-api-status</a>  
 > **Machine-Readable Snapshot:** [status.json](./status.json)
 
@@ -15,7 +15,7 @@
 | 🟡 **Degraded / Partial** | **10** |
 | 🔴 **Offline** | **0** |
 | ⚪ **Unverified (no recent probe)** | **7** |
-| **Total Public-API Free Models** | **252** |
+| **Total Public-API Free Models** | **254** |
 
 ---
 
@@ -23,10 +23,10 @@
 
 | Provider | Status | Probe Pass | Verified Protocols | Free Models | Max Context | Highlights |
 | :--- | :---: | :---: | :--- | :---: | :---: | :--- |
-| **NVIDIA NIM** | 🟡 Degraded | 16/40 ok | OpenAI Chat Completions | 40 | 1M | 100+ open models from NVIDIA — no credit card, 40 RPM. |
+| **NVIDIA NIM** | 🟡 Degraded | 16/39 ok | OpenAI Chat Completions | 39 | 1M | 100+ open models from NVIDIA — no credit card, 40 RPM. |
 | **ModelScope** | 🟡 Degraded | 0/35 ok | OpenAI Chat Completions, OpenAI Responses | 35 | 1M | Alibaba ModelScope (CN .cn / Global .ai) — Qwen3.5, DeepSeek at 2,000 RPD free. |
-| **OpenRouter** | 🟡 Degraded | 18/25 ok | OpenAI Chat Completions, OpenAI Responses | 26 | 1M | Single API key for 300+ models from every major lab. |
-| **Cloudflare Workers AI** | 🟢 Operational | 21/21 ok | Cloudflare Workers AI native run, OpenAI Chat Completions | 21 | 256K | Edge AI inference — 10,000 neurons/day free tier on open models. |
+| **OpenRouter** | 🟡 Degraded | 17/24 ok | OpenAI Chat Completions, OpenAI Responses | 25 | 1M | Single API key for 300+ models from every major lab. |
+| **Cloudflare Workers AI** | 🟢 Operational | 25/25 ok | Cloudflare Workers AI native run, OpenAI Chat Completions | 25 | 256K | Edge AI inference — 10,000 neurons/day free tier on open models. |
 | **OpenCode Zen** | 🟡 Degraded | 0/9 ok | OpenAI Chat Completions | 20 | 4M | OpenCode Zen provides no-card API access to coding and reasoning models for termin... |
 | **Kilo Code** | ⚪ Unverified | Untested | OpenAI SDK-compatible (Chat Completions) | 16 | 1M | Coding-optimized API gateway — routes to the best coding model. |
 | **Google Gemini** | 🟡 Degraded | 13/15 ok | Google Gemini native generateContent, OpenAI Chat Completions | 15 | 1M | Google AI Studio free tier — 1M context, native multimodal, no credit card. |
