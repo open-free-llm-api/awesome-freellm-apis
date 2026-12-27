@@ -1,6 +1,6 @@
 # 🟢 Free LLM API Live Health & Status Report
 
-> **Catalog Data Updated:** 2026-12-26 · **Report Generated:** 2026-12-26 · Verified via <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a>  
+> **Catalog Data Updated:** 2026-12-27 · **Report Generated:** 2026-12-27 · Verified via <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a>  
 > **Interactive Web Dashboard:** <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">https://freellm.net/free-llm-api-status</a>  
 > **Machine-Readable Snapshot:** [status.json](./status.json)
 
@@ -15,7 +15,7 @@
 | 🟡 **Degraded / Partial** | **10** |
 | 🔴 **Offline** | **0** |
 | ⚪ **Unverified (no recent probe)** | **7** |
-| **Total Public-API Free Models** | **254** |
+| **Total Public-API Free Models** | **256** |
 
 ---
 
@@ -30,14 +30,14 @@
 | **OpenCode Zen** | 🟡 Degraded | 0/9 ok | OpenAI Chat Completions | 20 | 4M | OpenCode Zen provides no-card API access to coding and reasoning models for termin... |
 | **Kilo Code** | ⚪ Unverified | Untested | OpenAI SDK-compatible (Chat Completions) | 16 | 1M | Coding-optimized API gateway — routes to the best coding model. |
 | **Google Gemini** | 🟡 Degraded | 13/15 ok | Google Gemini native generateContent, OpenAI Chat Completions | 15 | 1M | Google AI Studio free tier — 1M context, native multimodal, no credit card. |
-| **AMD Radeon Cloud** | ⚪ Unverified | Untested | OpenAI-compatible (Chat Completions) and Anthropic-compatible | 13 | 1M | AMD Radeon Cloud Token Factory (CN .cn) — daily free credits, no card. |
+| **AMD Radeon Cloud** | ⚪ Unverified | Untested | OpenAI-compatible (Chat Completions &amp; Embeddings) and Anthropic-compatible | 15 | 1M | AMD Radeon Cloud Token Factory (CN .cn) — daily free credits, no card. |
 | **Mistral AI** | 🟡 Degraded | 0/1 ok | OpenAI Chat Completions | 10 | 256K | Monthly API credits — $10 observed on a Free account; metered pricing applies. |
 | **Cohere** | ⚪ Unverified | Untested | OpenAI SDK-compatible (Chat Completions v2) | 10 | 256K | Command A, Aya, and embed models — 1,000 API calls/month. |
 | **Groq** | 🟢 Operational | 9/9 ok | OpenAI Chat Completions, OpenAI Responses | 9 | 131K | World's fastest LLM inference — ultra-low latency, free tier. |
 | **OVHcloud AI Endpoints** | 🟢 Operational | 1/1 ok | OpenAI SDK-compatible (Chat Completions) | 8 | 262K | EU-hosted free LLM APIs — GDPR compliant, no registration for anonymous tier. |
 | **Agnes AI** | 🟡 Degraded | 2/6 ok | OpenAI Chat Completions, OpenAI Responses | 6 | 256K | Advanced multimodal models by Sapiens AI for agentic, visual, and creative applica... |
 | **Aion Labs** | ⚪ Unverified | Untested | Aion REST API (not OpenAI-compatible) | 4 | 128K | Aion 2.0 — daily token allowance, 131K context, no credit card. |
-| **Z AI (Zhipu AI)** | 🟡 Degraded | 0/4 ok | OpenAI Chat Completions | 4 | 200K | Zhipu GLM-4.7-Flash — 200K context, no credit card, 1 concurrent request. |
+| **Z AI (Zhipu AI)** | 🟡 Degraded | 0/4 ok | OpenAI Chat Completions | 4 | 200K | Z AI (Zhipu BigModel) — Free GLM-4.7-Flash (200K) &amp; GLM-4.6V-Flash vision API; GLM... |
 | **Gonka Broker** | ⚪ Unverified | Untested | OpenAI Compatible | 4 | 400K | - |
 | **LLM7.io** | 🟡 Degraded | 2/3 ok | OpenAI Chat Completions | 3 | 262K | Free OpenAI-compatible API — gpt-oss, Gemma 4 &amp; Mistral Nemo turbo tier (no card). |
 | **Chutes.ai** | ⚪ Unverified | Untested | OpenAI SDK-compatible (Chat Completions) | 2 | 131K | Community-powered AI — DeepSeek-R1 and Llama 3.1 70B, no card. |

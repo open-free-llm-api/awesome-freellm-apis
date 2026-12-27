@@ -1,6 +1,6 @@
 {
-  "catalog_updated_at": "2026-12-26",
-  "generated_at": "2026-12-26",
+  "catalog_updated_at": "2026-12-27",
+  "generated_at": "2026-12-27",
   "dashboard_url": "https://freellm.net/free-llm-api-status",
   "summary": {
     "total_providers": 21,
@@ -8,7 +8,7 @@
     "degraded": 10,
     "offline": 0,
     "unverified": 7,
-    "total_free_models": 254
+    "total_free_models": 256
   },
   "providers": [
     {
@@ -131,13 +131,13 @@
       "provider": "AMD Radeon Cloud",
       "slug": "amd",
       "status": "Unverified",
-      "free_models_count": 13,
+      "free_models_count": 15,
       "probe_ok": 0,
       "probe_failing": 0,
-      "probe_untested": 13,
+      "probe_untested": 15,
       "max_context": 1048576,
       "verified_protocols": [
-        "OpenAI-compatible (Chat Completions) and Anthropic-compatible"
+        "OpenAI-compatible (Chat Completions & Embeddings) and Anthropic-compatible"
       ],
       "tagline": "AMD Radeon Cloud Token Factory (CN .cn) \u2014 daily free credits, no card.",
       "base_url": "https://developer.amd.com.cn/radeon/api/v1",
@@ -253,7 +253,7 @@
       "verified_protocols": [
         "OpenAI Chat Completions"
       ],
-      "tagline": "Zhipu GLM-4.7-Flash \u2014 200K context, no credit card, 1 concurrent request.",
+      "tagline": "Z AI (Zhipu BigModel) \u2014 Free GLM-4.7-Flash (200K) & GLM-4.6V-Flash vision API; GLM-5.3 hosted free on partner clouds.",
       "base_url": "https://open.bigmodel.cn/api/paas/v4",
       "api_key_url": "https://open.bigmodel.cn/usercenter/apikeys"
     },
