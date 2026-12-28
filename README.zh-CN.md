@@ -48,7 +48,7 @@
 <!-- END_AUTO_DIRECTORY_HEADING -->
 
 <!-- AUTO_UPDATE_BADGE -->
-<sub>🔄 同步自 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> · 目录数据更新: 2026-12-27 · README 生成: 2026-12-27 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 服务状态</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">实时看板 →</a></sub>
+<sub>🔄 同步自 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> · 目录数据更新: 2026-12-28 · README 生成: 2026-12-28 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 服务状态</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">实时看板 →</a></sub>
 <!-- END_AUTO_UPDATE_BADGE -->
 
 <!-- BEGIN_PROVIDER_DIRECTORY -->
@@ -91,15 +91,15 @@
 | Model | Provider | Context | Weekly Usage |
 |---|---|---|---|
 | <a href="https://freellm.net/models/openrouter/stealth-crouton-alpha" target="_blank" rel="noopener">Crouton Alpha</a> | OpenRouter | 1M | 4265B tokens |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-super-vl" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Super VL (free)</a> | OpenRouter | 1M | 3754B tokens |
+| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-super-vl" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Super VL (free)</a> | OpenRouter | 1M | 3561B tokens |
 | <a href="https://freellm.net/models/openrouter/dots-studio-dots-3-note-preview" target="_blank" rel="noopener">Dots Studio: Dots3-Note Preview (free)</a> | OpenRouter | 512K | 738B tokens |
 | <a href="https://freellm.net/models/openrouter/stealth-tinsel-alpha" target="_blank" rel="noopener">Tinsel Alpha</a> | OpenRouter | 1M | 686B tokens |
 | <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-ultra-550b-a55b" target="_blank" rel="noopener">NVIDIA: Nemotron 3 Ultra (free)</a> | OpenRouter | 1M | 655B tokens |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-lightning" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Lightning (free)</a> | OpenRouter | 1M | 577B tokens |
-| <a href="https://freellm.net/models/openrouter/scaledown-toolcall" target="_blank" rel="noopener">ScaleDown: Toolcall (free)</a> | OpenRouter | 1M | 502B tokens |
-| <a href="https://freellm.net/models/openrouter/recursive-flint-v1-1" target="_blank" rel="noopener">Recursive: Flint 1.1 (free)</a> | OpenRouter | 262K | 433B tokens |
-| <a href="https://freellm.net/models/openrouter/z-ai-glm-5-3" target="_blank" rel="noopener">Z.ai: GLM 5.3 (free)</a> | OpenRouter | 1M | 326B tokens |
-| <a href="https://freellm.net/models/nvidia-nim/z-ai-glm-5-3-flash" target="_blank" rel="noopener">z-ai/glm-5.3-flash</a> | NVIDIA NIM | 1M | 326B tokens |
+| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-lightning" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Lightning (free)</a> | OpenRouter | 1M | 559B tokens |
+| <a href="https://freellm.net/models/openrouter/recursive-flint-v1-1" target="_blank" rel="noopener">Recursive: Flint 1.1 (free)</a> | OpenRouter | 262K | 420B tokens |
+| <a href="https://freellm.net/models/openrouter/scaledown-toolcall" target="_blank" rel="noopener">ScaleDown: Toolcall (free)</a> | OpenRouter | 1M | 403B tokens |
+| <a href="https://freellm.net/models/openrouter/z-ai-glm-5-3" target="_blank" rel="noopener">Z.ai: GLM 5.3 (free)</a> | OpenRouter | 1M | 395B tokens |
+| <a href="https://freellm.net/models/nvidia-nim/z-ai-glm-5-3-flash" target="_blank" rel="noopener">z-ai/glm-5.3-flash</a> | NVIDIA NIM | 1M | 395B tokens |
 <!-- END_TOP_MODELS -->
 
 ---
@@ -300,9 +300,9 @@ Base URL: `https://developer.amd.com.cn/radeon/api/v1` · <strong><a href="https
 | :--- | :---: | :---: | :--- | :--- |
 | <a href="https://freellm.net/models/amd/minicpm-v-4-7-1b" target="_blank" rel="noopener"><code>MiniCPM-V-4.7-1B</code></a> | 262K | 262K | Text, Img | 1 credit/day (5/day first 14 days), resets 00:00 Beijing time |
 | <a href="https://freellm.net/models/amd/minicpm-v-4-7-35b-a3b" target="_blank" rel="noopener"><code>MiniCPM-V-4.7-35B-A3B</code></a> | 262K | 262K | Text, Img | 1 credit/day (5/day first 14 days), resets 00:00 Beijing time |
-| <a href="https://freellm.net/models/amd/hy4-1-flash" target="_blank" rel="noopener"><code>Hy4.1-flash</code></a> | 256K | 64K | Text, Img | 1 credit/day (5/day first 14 days), resets 00:00 Beijing time |
 | <a href="https://freellm.net/models/amd/muse-glimmer-1-5-30b" target="_blank" rel="noopener"><code>Muse-Glimmer-1.5-30B</code></a> | 262K | 65K | Text, Img | 1 credit/day (5/day first 14 days), resets 00:00 Beijing time |
 | <a href="https://freellm.net/models/amd/rocm-handbook-27b" target="_blank" rel="noopener"><code>ROCm-Handbook-27B</code></a> | 262K | 65K | Text, Img | 1 credit/day (5/day first 14 days), resets 00:00 Beijing time |
+| <a href="https://freellm.net/models/amd/qwen3-embedding-8b" target="_blank" rel="noopener"><code>Qwen3-Embedding-8B</code></a> | 32K | — | Embed | 1 credit/day (5/day first 14 days), resets 00:00 Beijing time |
 
 <sub>还有 10 个模型 → <a href="https://freellm.net/providers/amd" target="_blank" rel="noopener">在 freellm.net 查看全部</a></sub>
 
@@ -521,6 +521,6 @@ MIT © <a href="https://github.com/open-free-llm-api" target="_blank" rel="noope
 
 <p align="center">
   <sub>最后更新: <!-- AUTO_LAST_UPDATED -->
-2026-12-27
+2026-12-28
 <!-- END_AUTO_LAST_UPDATED --></sub>
 </p>
