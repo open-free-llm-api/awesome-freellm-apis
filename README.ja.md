@@ -9,7 +9,7 @@
 <!-- END_AUTO_STATS -->
 
 <p align="center">
-  <sub>これらの無料 API はすべて <a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a> で一括管理できます — 1つのエンドポイントで 429 の中断ゼロ。</sub>
+  <sub>これらの無料 API はすべて <a href="https://github.com/open-free-llm-api/openlapwing" target="_blank" rel="noopener">OpenLapwing</a> で一括管理できます — 1つのエンドポイントで 429 の中断ゼロ。</sub>
 </p>
 
 <p align="center">

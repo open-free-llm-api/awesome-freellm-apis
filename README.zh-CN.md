@@ -9,7 +9,7 @@
 <!-- END_AUTO_STATS -->
 
 <p align="center">
-  <sub>以上免费 API 均可通过 <a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a> 统一调度 — 一个入口，告别 429 中断。</sub>
+  <sub>以上免费 API 均可通过 <a href="https://github.com/open-free-llm-api/openlapwing" target="_blank" rel="noopener">OpenLapwing</a> 统一调度 — 一个入口，告别 429 中断。</sub>
 </p>
 
 <p align="center">

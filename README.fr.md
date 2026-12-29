@@ -9,7 +9,7 @@
 <!-- END_AUTO_STATS -->
 
 <p align="center">
-  <sub>Toutes ces API gratuites fonctionnent ensemble dans <a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a> — un seul endpoint, zéro interruption 429.</sub>
+  <sub>Toutes ces API gratuites fonctionnent ensemble dans <a href="https://github.com/open-free-llm-api/openlapwing" target="_blank" rel="noopener">OpenLapwing</a> — un seul endpoint, zéro interruption 429.</sub>
 </p>
 
 <p align="center">

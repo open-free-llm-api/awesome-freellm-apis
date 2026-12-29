@@ -9,7 +9,7 @@
 <!-- END_AUTO_STATS -->
 
 <p align="center">
-  <sub>Alle diese kostenlosen APIs arbeiten in <a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a> zusammen — ein Endpunkt, keine 429-Ausfälle.</sub>
+  <sub>Alle diese kostenlosen APIs arbeiten in <a href="https://github.com/open-free-llm-api/openlapwing" target="_blank" rel="noopener">OpenLapwing</a> zusammen — ein Endpunkt, keine 429-Ausfälle.</sub>
 </p>
 
 <p align="center">

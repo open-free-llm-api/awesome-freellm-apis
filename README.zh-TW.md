@@ -9,7 +9,7 @@
 <!-- END_AUTO_STATS -->
 
 <p align="center">
-  <sub>以上免費 API 皆可透過 <a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a> 統一調度 — 一個入口，告別 429 中斷。</sub>
+  <sub>以上免費 API 皆可透過 <a href="https://github.com/open-free-llm-api/openlapwing" target="_blank" rel="noopener">OpenLapwing</a> 統一調度 — 一個入口，告別 429 中斷。</sub>
 </p>
 
 <p align="center">

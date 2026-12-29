@@ -9,7 +9,7 @@
 <!-- END_AUTO_STATS -->
 
 <p align="center">
-  <sub>이 모든 무료 API를 <a href="https://openlapwing.org" target="_blank" rel="noopener">OpenLapwing</a> 하나로 통합 — 단일 엔드포인트, 429 중단 없음.</sub>
+  <sub>이 모든 무료 API를 <a href="https://github.com/open-free-llm-api/openlapwing" target="_blank" rel="noopener">OpenLapwing</a> 하나로 통합 — 단일 엔드포인트, 429 중단 없음.</sub>
 </p>
 
 <p align="center">
