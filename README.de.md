@@ -48,7 +48,7 @@
 <!-- END_AUTO_DIRECTORY_HEADING -->
 
 <!-- AUTO_UPDATE_BADGE -->
-<sub>🔄 Synchronisiert von <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> · Katalogdaten: 2026-12-29 · README erstellt: 2026-12-29 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 Status</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">Dashboard →</a></sub>
+<sub>🔄 Synchronisiert von <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> · Katalogdaten: 2026-12-30 · README erstellt: 2026-12-30 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 Status</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">Dashboard →</a></sub>
 <!-- END_AUTO_UPDATE_BADGE -->
 
 <!-- BEGIN_PROVIDER_DIRECTORY -->
@@ -90,15 +90,15 @@ Wöchentliche Token-Nutzung, täglich verfolgt über <a href="https://freellm.ne
 | Model | Provider | Context | Weekly Usage |
 |---|---|---|---|
 | <a href="https://freellm.net/models/openrouter/stealth-crouton-alpha" target="_blank" rel="noopener">Crouton Alpha</a> | OpenRouter | 1M | 4265B tokens |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-super-vl" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Super VL (free)</a> | OpenRouter | 1M | 3412B tokens |
+| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-super-vl" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Super VL (free)</a> | OpenRouter | 1M | 3320B tokens |
 | <a href="https://freellm.net/models/openrouter/dots-studio-dots-3-note-preview" target="_blank" rel="noopener">Dots Studio: Dots3-Note Preview (free)</a> | OpenRouter | 512K | 738B tokens |
 | <a href="https://freellm.net/models/openrouter/stealth-tinsel-alpha" target="_blank" rel="noopener">Tinsel Alpha</a> | OpenRouter | 1M | 686B tokens |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-ultra-550b-a55b" target="_blank" rel="noopener">NVIDIA: Nemotron 3 Ultra (free)</a> | OpenRouter | 1M | 655B tokens |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-lightning" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Lightning (free)</a> | OpenRouter | 1M | 551B tokens |
-| <a href="https://freellm.net/models/openrouter/z-ai-glm-5-3" target="_blank" rel="noopener">Z.ai: GLM 5.3 (free)</a> | OpenRouter | 1M | 459B tokens |
-| <a href="https://freellm.net/models/nvidia-nim/z-ai-glm-5-3-flash" target="_blank" rel="noopener">z-ai/glm-5.3-flash</a> | NVIDIA NIM | 1M | 459B tokens |
-| <a href="https://freellm.net/models/openrouter/recursive-flint-v1-1" target="_blank" rel="noopener">Recursive: Flint 1.1 (free)</a> | OpenRouter | 262K | 414B tokens |
-| <a href="https://freellm.net/models/openrouter/scaledown-toolcall" target="_blank" rel="noopener">ScaleDown: Toolcall (free)</a> | OpenRouter | 1M | 309B tokens |
+| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-lightning" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Lightning (free)</a> | OpenRouter | 1M | 560B tokens |
+| <a href="https://freellm.net/models/openrouter/z-ai-glm-5-3" target="_blank" rel="noopener">Z.ai: GLM 5.3 (free)</a> | OpenRouter | 1M | 509B tokens |
+| <a href="https://freellm.net/models/nvidia-nim/z-ai-glm-5-3-flash" target="_blank" rel="noopener">z-ai/glm-5.3-flash</a> | NVIDIA NIM | 1M | 509B tokens |
+| <a href="https://freellm.net/models/openrouter/recursive-flint-v1-1" target="_blank" rel="noopener">Recursive: Flint 1.1 (free)</a> | OpenRouter | 262K | 420B tokens |
+| <a href="https://freellm.net/models/openrouter/particle-ai-particle-1" target="_blank" rel="noopener">Particle AI: Particle-1 (free)</a> | OpenRouter | 1M | 417B tokens |
+| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-ultra-550b-a55b" target="_blank" rel="noopener">NVIDIA: Nemotron 3 Ultra (free)</a> | OpenRouter | 1M | 306B tokens |
 <!-- END_TOP_MODELS -->
 
 ---
@@ -229,7 +229,7 @@ Base URL: `https://openrouter.ai/api/v1` · <strong><a href="https://openrouter.
 | <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-super-vl" target="_blank" rel="noopener"><code>nvidia/nemotron-3.5-super-vl:free</code></a> | 1M | 131K | Text, Img, Vid | See provider |
 | <a href="https://freellm.net/models/openrouter/dots-studio-dots-3-note-preview" target="_blank" rel="noopener"><code>dots-studio/dots-3-note-preview:free</code></a> | 512K | 460K | Text, Img | See provider |
 | <a href="https://freellm.net/models/openrouter/stealth-tinsel-alpha" target="_blank" rel="noopener"><code>stealth/tinsel-alpha</code></a> | 1M | 943K | Text, Img, Aud, Vid, PDF | See provider |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-ultra-550b-a55b" target="_blank" rel="noopener"><code>nvidia/nemotron-3-ultra-550b-a55b:free</code></a> | 1M | 65K | Text, Reason | See provider |
+| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-lightning" target="_blank" rel="noopener"><code>nvidia/nemotron-3.5-lightning:free</code></a> | 1M | 65K | Text, Reason | See provider |
 
 <sub>+ 20 weitere Modelle → <a href="https://freellm.net/providers/openrouter" target="_blank" rel="noopener">Alle auf freellm.net ansehen</a></sub>
 
@@ -507,6 +507,6 @@ MIT © <a href="https://github.com/open-free-llm-api" target="_blank" rel="noope
 
 <p align="center">
   <sub>Zuletzt aktualisiert: <!-- AUTO_LAST_UPDATED -->
-2026-12-29
+2026-12-30
 <!-- END_AUTO_LAST_UPDATED --></sub>
 </p>
