@@ -5,7 +5,7 @@
 </p>
 
 <!-- AUTO_STATS -->
-  <p align="center"><strong>20プロバイダー、242+の無料LLM API</strong> — 毎日自動同期・3日ごとにプローブ実測・手動確認。</p>
+  <p align="center"><strong>20プロバイダー、243+の無料LLM API</strong> — 毎日自動同期・3日ごとにプローブ実測・手動確認。</p>
 <!-- END_AUTO_STATS -->
 
 <p align="center">
@@ -48,7 +48,7 @@
 <!-- END_AUTO_DIRECTORY_HEADING -->
 
 <!-- AUTO_UPDATE_BADGE -->
-<sub>🔄 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> から同期 · カタログデータ更新: 2026-12-30 · README 生成: 2026-12-30 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 稼働状況</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">ダッシュボード →</a></sub>
+<sub>🔄 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a> から同期 · カタログデータ更新: 2026-12-31 · README 生成: 2026-12-31 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 稼働状況</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">ダッシュボード →</a></sub>
 <!-- END_AUTO_UPDATE_BADGE -->
 
 <!-- BEGIN_PROVIDER_DIRECTORY -->
@@ -63,8 +63,8 @@
 | [Google Gemini](#google-gemini) | 15 | No card | 1M | Text, Img, Aud, Vid, PDF | <a href="https://freellm.net/providers/google-gemini" target="_blank" rel="noopener">Guide →</a> | <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener">Key →</a> |
 | [Cohere](#cohere) | 10 | No card | 256K | Text, Img | <a href="https://freellm.net/providers/cohere" target="_blank" rel="noopener">Guide →</a> | <a href="https://dashboard.cohere.com/api-keys" target="_blank" rel="noopener">Key →</a> |
 | [Mistral AI](#mistral-ai) | 10 | Credits† | 256K | Text, Img, PDF | <a href="https://freellm.net/providers/mistral-ai" target="_blank" rel="noopener">Guide →</a> | <a href="https://console.mistral.ai/api-keys" target="_blank" rel="noopener">Key →</a> |
+| [OpenCode Zen](#opencode-zen) | 10 | No card | 1M | Text, Img | <a href="https://freellm.net/providers/opencode" target="_blank" rel="noopener">Guide →</a> | <a href="https://opencode.ai/auth" target="_blank" rel="noopener">Key →</a> |
 | [Groq](#groq) | 9 | No card | 131K | Text, Img, Aud, Vid | <a href="https://freellm.net/providers/groq" target="_blank" rel="noopener">Guide →</a> | <a href="https://console.groq.com/keys" target="_blank" rel="noopener">Key →</a> |
-| [OpenCode Zen](#opencode-zen) | 9 | No card | 1M | Text, Img | <a href="https://freellm.net/providers/opencode" target="_blank" rel="noopener">Guide →</a> | <a href="https://opencode.ai/auth" target="_blank" rel="noopener">Key →</a> |
 | [OVHcloud AI Endpoints](#ovhcloud-ai-endpoints) | 8 | No card | 262K | Text, Img, Vid | <a href="https://freellm.net/providers/ovhcloud-ai-endpoints" target="_blank" rel="noopener">Guide →</a> | <a href="https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/" target="_blank" rel="noopener">Key →</a> |
 | [Agnes AI](#agnes-ai) | 6 | No card | 256K | Text, Img, Vid | <a href="https://freellm.net/providers/agnes-ai" target="_blank" rel="noopener">Guide →</a> | <a href="https://platform.agnes-ai.com/settings/apiKeys" target="_blank" rel="noopener">Key →</a> |
 | [Aion Labs](#aion-labs) | 4 | No card | 128K | Text, Reason | <a href="https://freellm.net/providers/aion-labs" target="_blank" rel="noopener">Guide →</a> | <a href="https://www.aionlabs.ai/app/api-keys/" target="_blank" rel="noopener">Key →</a> |
@@ -90,15 +90,15 @@
 | Model | Provider | Context | Weekly Usage |
 |---|---|---|---|
 | <a href="https://freellm.net/models/openrouter/stealth-crouton-alpha" target="_blank" rel="noopener">Crouton Alpha</a> | OpenRouter | 1M | 4265B tokens |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-super-vl" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Super VL (free)</a> | OpenRouter | 1M | 3320B tokens |
+| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-super-vl" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Super VL (free)</a> | OpenRouter | 1M | 3296B tokens |
 | <a href="https://freellm.net/models/openrouter/dots-studio-dots-3-note-preview" target="_blank" rel="noopener">Dots Studio: Dots3-Note Preview (free)</a> | OpenRouter | 512K | 738B tokens |
 | <a href="https://freellm.net/models/openrouter/stealth-tinsel-alpha" target="_blank" rel="noopener">Tinsel Alpha</a> | OpenRouter | 1M | 686B tokens |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-lightning" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Lightning (free)</a> | OpenRouter | 1M | 560B tokens |
-| <a href="https://freellm.net/models/openrouter/z-ai-glm-5-3" target="_blank" rel="noopener">Z.ai: GLM 5.3 (free)</a> | OpenRouter | 1M | 509B tokens |
-| <a href="https://freellm.net/models/nvidia-nim/z-ai-glm-5-3-flash" target="_blank" rel="noopener">z-ai/glm-5.3-flash</a> | NVIDIA NIM | 1M | 509B tokens |
-| <a href="https://freellm.net/models/openrouter/recursive-flint-v1-1" target="_blank" rel="noopener">Recursive: Flint 1.1 (free)</a> | OpenRouter | 262K | 420B tokens |
-| <a href="https://freellm.net/models/openrouter/particle-ai-particle-1" target="_blank" rel="noopener">Particle AI: Particle-1 (free)</a> | OpenRouter | 1M | 417B tokens |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-ultra-550b-a55b" target="_blank" rel="noopener">NVIDIA: Nemotron 3 Ultra (free)</a> | OpenRouter | 1M | 306B tokens |
+| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-lightning" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Lightning (free)</a> | OpenRouter | 1M | 566B tokens |
+| <a href="https://freellm.net/models/openrouter/z-ai-glm-5-3" target="_blank" rel="noopener">Z.ai: GLM 5.3 (free)</a> | OpenRouter | 1M | 554B tokens |
+| <a href="https://freellm.net/models/nvidia-nim/z-ai-glm-5-3-flash" target="_blank" rel="noopener">z-ai/glm-5.3-flash</a> | NVIDIA NIM | 1M | 554B tokens |
+| <a href="https://freellm.net/models/openrouter/particle-ai-particle-1" target="_blank" rel="noopener">Particle AI: Particle-1 (free)</a> | OpenRouter | 1M | 525B tokens |
+| <a href="https://freellm.net/models/openrouter/recursive-flint-v1-1" target="_blank" rel="noopener">Recursive: Flint 1.1 (free)</a> | OpenRouter | 262K | 418B tokens |
+| <a href="https://freellm.net/models/openrouter/scaledown-toolcall" target="_blank" rel="noopener">ScaleDown: Toolcall (free)</a> | OpenRouter | 1M | 294B tokens |
 <!-- END_TOP_MODELS -->
 
 ---
@@ -305,6 +305,24 @@ Base URL: `https://api.mistral.ai/v1` · <strong><a href="https://console.mistra
 
 <sub>他 5 モデル → <a href="https://freellm.net/providers/mistral-ai" target="_blank" rel="noopener">freellm.net で全て表示</a></sub>
 
+<a id="opencode-zen"></a>
+
+### <img src="assets/logos/opencode.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/opencode" target="_blank" rel="noopener">OpenCode Zen</a>
+
+OpenCode Zen provides no-card API access to coding and reasoning models for terminal-first AI workflows.
+
+Base URL: `https://opencode.ai/zen/v1` · <strong><a href="https://opencode.ai/auth" target="_blank" rel="noopener">API キー取得 →</a></strong>
+
+| Model ID | Context | Max Output | Modality | Rate Limit |
+| :--- | :---: | :---: | :--- | :--- |
+| <a href="https://freellm.net/models/opencode/crux-alpha-free" target="_blank" rel="noopener"><code>crux-alpha-free</code></a> | 1M | — | Text | See provider |
+| <a href="https://freellm.net/models/opencode/flint-v1-1-free" target="_blank" rel="noopener"><code>flint-v1.1-free</code></a> | 262K | — | Text | See provider |
+| <a href="https://freellm.net/models/opencode/muse-ember-1-1-free" target="_blank" rel="noopener"><code>muse-ember-1.1-free</code></a> | 1M | — | Text | See provider |
+| <a href="https://freellm.net/models/opencode/mimo-v2-6-flash-free" target="_blank" rel="noopener"><code>mimo-v2.6-flash-free</code></a> | 200K | — | Text | See provider |
+| <a href="https://freellm.net/models/opencode/deepseek-v4-1-flash-free" target="_blank" rel="noopener"><code>deepseek-v4.1-flash-free</code></a> | 200K | — | Text | See provider |
+
+<sub>他 5 モデル → <a href="https://freellm.net/providers/opencode" target="_blank" rel="noopener">freellm.net で全て表示</a></sub>
+
 <a id="groq"></a>
 
 ### <img src="assets/logos/groq.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/groq" target="_blank" rel="noopener">Groq</a>
@@ -322,24 +340,6 @@ Base URL: `https://api.groq.com/openai/v1` · <strong><a href="https://console.g
 | <a href="https://freellm.net/models/groq/meta-llama-llama-prompt-guard-2-86m" target="_blank" rel="noopener"><code>meta-llama/llama-prompt-guard-2-86m</code></a> | 8K | 4K | Text | - |
 
 <sub>他 4 モデル → <a href="https://freellm.net/providers/groq" target="_blank" rel="noopener">freellm.net で全て表示</a></sub>
-
-<a id="opencode-zen"></a>
-
-### <img src="assets/logos/opencode.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/opencode" target="_blank" rel="noopener">OpenCode Zen</a>
-
-OpenCode Zen provides no-card API access to coding and reasoning models for terminal-first AI workflows.
-
-Base URL: `https://opencode.ai/zen/v1` · <strong><a href="https://opencode.ai/auth" target="_blank" rel="noopener">API キー取得 →</a></strong>
-
-| Model ID | Context | Max Output | Modality | Rate Limit |
-| :--- | :---: | :---: | :--- | :--- |
-| <a href="https://freellm.net/models/opencode/flint-v1-1-free" target="_blank" rel="noopener"><code>flint-v1.1-free</code></a> | 262K | — | Text | See provider |
-| <a href="https://freellm.net/models/opencode/muse-ember-1-1-free" target="_blank" rel="noopener"><code>muse-ember-1.1-free</code></a> | 1M | — | Text | See provider |
-| <a href="https://freellm.net/models/opencode/mimo-v2-6-flash-free" target="_blank" rel="noopener"><code>mimo-v2.6-flash-free</code></a> | 200K | — | Text | See provider |
-| <a href="https://freellm.net/models/opencode/deepseek-v4-1-flash-free" target="_blank" rel="noopener"><code>deepseek-v4.1-flash-free</code></a> | 200K | — | Text | See provider |
-| <a href="https://freellm.net/models/opencode/iceman-free" target="_blank" rel="noopener"><code>iceman-free</code></a> | 262K | — | Text | See provider |
-
-<sub>他 4 モデル → <a href="https://freellm.net/providers/opencode" target="_blank" rel="noopener">freellm.net で全て表示</a></sub>
 
 <a id="ovhcloud-ai-endpoints"></a>
 
@@ -507,6 +507,6 @@ MIT © <a href="https://github.com/open-free-llm-api" target="_blank" rel="noope
 
 <p align="center">
   <sub>最終更新: <!-- AUTO_LAST_UPDATED -->
-2026-12-30
+2026-12-31
 <!-- END_AUTO_LAST_UPDATED --></sub>
 </p>

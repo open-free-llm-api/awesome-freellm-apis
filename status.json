@@ -1,6 +1,6 @@
 {
-  "catalog_updated_at": "2026-12-30",
-  "generated_at": "2026-12-30",
+  "catalog_updated_at": "2026-12-31",
+  "generated_at": "2026-12-31",
   "dashboard_url": "https://freellm.net/free-llm-api-status",
   "summary": {
     "total_providers": 20,
@@ -8,7 +8,7 @@
     "degraded": 9,
     "offline": 0,
     "unverified": 7,
-    "total_free_models": 242
+    "total_free_models": 243
   },
   "providers": [
     {
@@ -49,8 +49,8 @@
       "slug": "openrouter",
       "status": "Degraded",
       "free_models_count": 25,
-      "probe_ok": 17,
-      "probe_failing": 7,
+      "probe_ok": 18,
+      "probe_failing": 6,
       "probe_untested": 1,
       "max_context": 1048576,
       "verified_protocols": [
@@ -99,8 +99,8 @@
       "slug": "google-gemini",
       "status": "Degraded",
       "free_models_count": 15,
-      "probe_ok": 13,
-      "probe_failing": 2,
+      "probe_ok": 14,
+      "probe_failing": 1,
       "probe_untested": 0,
       "max_context": 1048576,
       "verified_protocols": [
@@ -160,6 +160,22 @@
       "api_key_url": "https://dashboard.cohere.com/api-keys"
     },
     {
+      "provider": "OpenCode Zen",
+      "slug": "opencode",
+      "status": "Degraded",
+      "free_models_count": 10,
+      "probe_ok": 0,
+      "probe_failing": 2,
+      "probe_untested": 8,
+      "max_context": 1048576,
+      "verified_protocols": [
+        "OpenAI Chat Completions"
+      ],
+      "tagline": "OpenCode Zen provides no-card API access to coding and reasoning models for terminal-first AI workflows.",
+      "base_url": "https://opencode.ai/zen/v1",
+      "api_key_url": "https://opencode.ai/auth"
+    },
+    {
       "provider": "Groq",
       "slug": "groq",
       "status": "Operational",
@@ -175,22 +191,6 @@
       "tagline": "World's fastest LLM inference \u2014 ultra-low latency, free tier.",
       "base_url": "https://api.groq.com/openai/v1",
       "api_key_url": "https://console.groq.com/keys"
-    },
-    {
-      "provider": "OpenCode Zen",
-      "slug": "opencode",
-      "status": "Degraded",
-      "free_models_count": 9,
-      "probe_ok": 0,
-      "probe_failing": 2,
-      "probe_untested": 7,
-      "max_context": 1048576,
-      "verified_protocols": [
-        "OpenAI Chat Completions"
-      ],
-      "tagline": "OpenCode Zen provides no-card API access to coding and reasoning models for terminal-first AI workflows.",
-      "base_url": "https://opencode.ai/zen/v1",
-      "api_key_url": "https://opencode.ai/auth"
     },
     {
       "provider": "OVHcloud AI Endpoints",
