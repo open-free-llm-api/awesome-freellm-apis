@@ -5,7 +5,7 @@
 </p>
 
 <!-- AUTO_STATS -->
-  <p align="center"><strong>20개 제공업체, 243+개의 무료 LLM API</strong> — 매일 자동 동기화 · 3일마다 프로브 실측 · 수동 검증.</p>
+  <p align="center"><strong>20개 제공업체, 244+개의 무료 LLM API</strong> — 매일 자동 동기화 · 3일마다 프로브 실측 · 수동 검증.</p>
 <!-- END_AUTO_STATS -->
 
 <p align="center">
@@ -48,7 +48,7 @@
 <!-- END_AUTO_DIRECTORY_HEADING -->
 
 <!-- AUTO_UPDATE_BADGE -->
-<sub>🔄 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a>에서 동기화 · 카탈로그 데이터 업데이트: 2026-12-31 · README 생성: 2026-12-31 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 상태</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">대시보드 →</a></sub>
+<sub>🔄 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a>에서 동기화 · 카탈로그 데이터 업데이트: 2027-01-01 · README 생성: 2027-01-01 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 상태</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">대시보드 →</a></sub>
 <!-- END_AUTO_UPDATE_BADGE -->
 
 <!-- BEGIN_PROVIDER_DIRECTORY -->
@@ -66,7 +66,7 @@
 | [OpenCode Zen](#opencode-zen) | 10 | No card | 1M | Text, Img | <a href="https://freellm.net/providers/opencode" target="_blank" rel="noopener">Guide →</a> | <a href="https://opencode.ai/auth" target="_blank" rel="noopener">Key →</a> |
 | [Groq](#groq) | 9 | No card | 131K | Text, Img, Aud, Vid | <a href="https://freellm.net/providers/groq" target="_blank" rel="noopener">Guide →</a> | <a href="https://console.groq.com/keys" target="_blank" rel="noopener">Key →</a> |
 | [OVHcloud AI Endpoints](#ovhcloud-ai-endpoints) | 8 | No card | 262K | Text, Img, Vid | <a href="https://freellm.net/providers/ovhcloud-ai-endpoints" target="_blank" rel="noopener">Guide →</a> | <a href="https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/" target="_blank" rel="noopener">Key →</a> |
-| [Agnes AI](#agnes-ai) | 6 | No card | 256K | Text, Img, Vid | <a href="https://freellm.net/providers/agnes-ai" target="_blank" rel="noopener">Guide →</a> | <a href="https://platform.agnes-ai.com/settings/apiKeys" target="_blank" rel="noopener">Key →</a> |
+| [Agnes AI](#agnes-ai) | 7 | No card | 256K | Text, Img, Vid | <a href="https://freellm.net/providers/agnes-ai" target="_blank" rel="noopener">Guide →</a> | <a href="https://platform.agnes-ai.com/settings/apiKeys" target="_blank" rel="noopener">Key →</a> |
 | [Aion Labs](#aion-labs) | 4 | No card | 128K | Text, Reason | <a href="https://freellm.net/providers/aion-labs" target="_blank" rel="noopener">Guide →</a> | <a href="https://www.aionlabs.ai/app/api-keys/" target="_blank" rel="noopener">Key →</a> |
 | [Gonka Broker](#gonka-broker) | 4 | No card | 400K | Text, Img, Vid, PDF | <a href="https://freellm.net/providers/gonka-broker" target="_blank" rel="noopener">Guide →</a> | <a href="https://app.gonkabroker.com/signup" target="_blank" rel="noopener">Key →</a> |
 | [Z AI (Zhipu AI)](#z-ai-zhipu-ai) | 4 | Phone verify | 200K | Text, Img, Vid | <a href="https://freellm.net/providers/z-ai-zhipu-ai" target="_blank" rel="noopener">Guide →</a> | <a href="https://open.bigmodel.cn/usercenter/apikeys" target="_blank" rel="noopener">Key →</a> |
@@ -90,15 +90,15 @@
 | Model | Provider | Context | Weekly Usage |
 |---|---|---|---|
 | <a href="https://freellm.net/models/openrouter/stealth-crouton-alpha" target="_blank" rel="noopener">Crouton Alpha</a> | OpenRouter | 1M | 4265B tokens |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-super-vl" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Super VL (free)</a> | OpenRouter | 1M | 3296B tokens |
+| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-super-vl" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Super VL (free)</a> | OpenRouter | 1M | 3205B tokens |
 | <a href="https://freellm.net/models/openrouter/dots-studio-dots-3-note-preview" target="_blank" rel="noopener">Dots Studio: Dots3-Note Preview (free)</a> | OpenRouter | 512K | 738B tokens |
 | <a href="https://freellm.net/models/openrouter/stealth-tinsel-alpha" target="_blank" rel="noopener">Tinsel Alpha</a> | OpenRouter | 1M | 686B tokens |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-lightning" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Lightning (free)</a> | OpenRouter | 1M | 566B tokens |
-| <a href="https://freellm.net/models/openrouter/z-ai-glm-5-3" target="_blank" rel="noopener">Z.ai: GLM 5.3 (free)</a> | OpenRouter | 1M | 554B tokens |
-| <a href="https://freellm.net/models/nvidia-nim/z-ai-glm-5-3-flash" target="_blank" rel="noopener">z-ai/glm-5.3-flash</a> | NVIDIA NIM | 1M | 554B tokens |
-| <a href="https://freellm.net/models/openrouter/particle-ai-particle-1" target="_blank" rel="noopener">Particle AI: Particle-1 (free)</a> | OpenRouter | 1M | 525B tokens |
-| <a href="https://freellm.net/models/openrouter/recursive-flint-v1-1" target="_blank" rel="noopener">Recursive: Flint 1.1 (free)</a> | OpenRouter | 262K | 418B tokens |
-| <a href="https://freellm.net/models/openrouter/scaledown-toolcall" target="_blank" rel="noopener">ScaleDown: Toolcall (free)</a> | OpenRouter | 1M | 294B tokens |
+| <a href="https://freellm.net/models/openrouter/particle-ai-particle-1" target="_blank" rel="noopener">Particle AI: Particle-1 (free)</a> | OpenRouter | 1M | 628B tokens |
+| <a href="https://freellm.net/models/openrouter/z-ai-glm-5-3" target="_blank" rel="noopener">Z.ai: GLM 5.3 (free)</a> | OpenRouter | 1M | 568B tokens |
+| <a href="https://freellm.net/models/nvidia-nim/z-ai-glm-5-3-flash" target="_blank" rel="noopener">z-ai/glm-5.3-flash</a> | NVIDIA NIM | 1M | 568B tokens |
+| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-lightning" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Lightning (free)</a> | OpenRouter | 1M | 548B tokens |
+| <a href="https://freellm.net/models/openrouter/recursive-flint-v1-1" target="_blank" rel="noopener">Recursive: Flint 1.1 (free)</a> | OpenRouter | 262K | 412B tokens |
+| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-ultra-550b-a55b" target="_blank" rel="noopener">NVIDIA: Nemotron 3 Ultra (free)</a> | OpenRouter | 1M | 354B tokens |
 <!-- END_TOP_MODELS -->
 
 ---
@@ -229,7 +229,7 @@ Base URL: `https://openrouter.ai/api/v1` · <strong><a href="https://openrouter.
 | <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-super-vl" target="_blank" rel="noopener"><code>nvidia/nemotron-3.5-super-vl:free</code></a> | 1M | 131K | Text, Img, Vid | See provider |
 | <a href="https://freellm.net/models/openrouter/dots-studio-dots-3-note-preview" target="_blank" rel="noopener"><code>dots-studio/dots-3-note-preview:free</code></a> | 512K | 460K | Text, Img | See provider |
 | <a href="https://freellm.net/models/openrouter/stealth-tinsel-alpha" target="_blank" rel="noopener"><code>stealth/tinsel-alpha</code></a> | 1M | 943K | Text, Img, Aud, Vid, PDF | See provider |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-lightning" target="_blank" rel="noopener"><code>nvidia/nemotron-3.5-lightning:free</code></a> | 1M | 65K | Text, Reason | See provider |
+| <a href="https://freellm.net/models/openrouter/particle-ai-particle-1" target="_blank" rel="noopener"><code>particle-ai/particle-1:free</code></a> | 1M | 943K | Text, Img | See provider |
 
 <sub>외 20개 모델 → <a href="https://freellm.net/providers/openrouter" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
@@ -263,8 +263,8 @@ Base URL: `https://api.kilo.ai/api/gateway` · <strong><a href="https://app.kilo
 | :--- | :---: | :---: | :--- | :--- |
 | <a href="https://freellm.net/models/kilo-code/recursive-flint-v1-0-free" target="_blank" rel="noopener"><code>recursive/flint-v1.0:free</code></a> | 262K | 235K | Text, Reason | 200 req/hr |
 | <a href="https://freellm.net/models/kilo-code/xingchen-agi-xing4-0-29b-a4b-free" target="_blank" rel="noopener"><code>xingchen-agi/xing4.0-29b-a4b:free</code></a> | 262K | 235K | Text, Reason | 200 req/hr |
-| <a href="https://freellm.net/models/kilo-code/nvidia-nemotron-3-5-super-vl-free" target="_blank" rel="noopener"><code>nvidia/nemotron-3.5-super-vl:free</code></a> | 1M | 131K | Text, Img, Vid | 200 req/hr |
-| <a href="https://freellm.net/models/kilo-code/stealth-glyph-cluster" target="_blank" rel="noopener"><code>stealth/glyph-cluster</code></a> | 256K | 256K | Text, Reason | 200 req/hr |
+| <a href="https://freellm.net/models/kilo-code/nvidia-nemotron-3-5-super-vl-free" target="_blank" rel="noopener"><code>nvidia/nemotron-3.5-super-vl:free</code></a> | 1M | 131K | Text, Img, Vid | - |
+| <a href="https://freellm.net/models/kilo-code/stealth-glyph-cluster" target="_blank" rel="noopener"><code>stealth/glyph-cluster</code></a> | 256K | 256K | Text, Reason | - |
 | <a href="https://freellm.net/models/kilo-code/dots-studio-dots-3-note-preview-free" target="_blank" rel="noopener"><code>dots-studio/dots-3-note-preview:free</code></a> | 512K | 460K | Text, Img | 200 req/hr |
 
 <sub>외 11개 모델 → <a href="https://freellm.net/providers/kilo-code" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
@@ -369,13 +369,13 @@ Base URL: `https://apihub.agnes-ai.com/v1` · <strong><a href="https://platform.
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
+| <a href="https://freellm.net/models/agnes-ai/agnes-3-1-flash" target="_blank" rel="noopener"><code>agnes-3.1-flash</code></a> | 256K | 64K | Text | Dynamic (30 RPM) |
 | <a href="https://freellm.net/models/agnes-ai/agnes-video-2-5-flash" target="_blank" rel="noopener"><code>agnes-video-2.5-flash</code></a> | 4K | 4K | Vid | 2 RPM |
 | <a href="https://freellm.net/models/agnes-ai/agnes-3-0-flash" target="_blank" rel="noopener"><code>agnes-3.0-flash</code></a> | 256K | 64K | Text, Img | Dynamic (30 RPM) |
 | <a href="https://freellm.net/models/agnes-ai/agnes-2-5-flash" target="_blank" rel="noopener"><code>agnes-2.5-flash</code></a> | 256K | 64K | Text, Img | Dynamic (30 RPM) |
 | <a href="https://freellm.net/models/agnes-ai/agnes-image-2-1-flash" target="_blank" rel="noopener"><code>agnes-image-2.1-flash</code></a> | 4K | 4K | Img | 30 RPM (1K) |
-| <a href="https://freellm.net/models/agnes-ai/agnes-image-2-0-flash" target="_blank" rel="noopener"><code>agnes-image-2.0-flash</code></a> | 4K | 4K | Img | 30 RPM (1K) |
 
-<sub>외 1개 모델 → <a href="https://freellm.net/providers/agnes-ai" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
+<sub>외 2개 모델 → <a href="https://freellm.net/providers/agnes-ai" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
 <a id="gonka-broker"></a>
 
@@ -507,6 +507,6 @@ MIT © <a href="https://github.com/open-free-llm-api" target="_blank" rel="noope
 
 <p align="center">
   <sub>마지막 업데이트: <!-- AUTO_LAST_UPDATED -->
-2026-12-31
+2027-01-01
 <!-- END_AUTO_LAST_UPDATED --></sub>
 </p>

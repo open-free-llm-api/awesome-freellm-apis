@@ -1,6 +1,6 @@
 {
-  "catalog_updated_at": "2026-12-31",
-  "generated_at": "2026-12-31",
+  "catalog_updated_at": "2027-01-01",
+  "generated_at": "2027-01-01",
   "dashboard_url": "https://freellm.net/free-llm-api-status",
   "summary": {
     "total_providers": 20,
@@ -8,7 +8,7 @@
     "degraded": 9,
     "offline": 0,
     "unverified": 7,
-    "total_free_models": 243
+    "total_free_models": 244
   },
   "providers": [
     {
@@ -16,8 +16,8 @@
       "slug": "nvidia-nim",
       "status": "Degraded",
       "free_models_count": 39,
-      "probe_ok": 16,
-      "probe_failing": 23,
+      "probe_ok": 17,
+      "probe_failing": 22,
       "probe_untested": 0,
       "max_context": 1048576,
       "verified_protocols": [
@@ -49,8 +49,8 @@
       "slug": "openrouter",
       "status": "Degraded",
       "free_models_count": 25,
-      "probe_ok": 18,
-      "probe_failing": 6,
+      "probe_ok": 20,
+      "probe_failing": 4,
       "probe_untested": 1,
       "max_context": 1048576,
       "verified_protocols": [
@@ -212,8 +212,8 @@
       "provider": "Agnes AI",
       "slug": "agnes-ai",
       "status": "Degraded",
-      "free_models_count": 6,
-      "probe_ok": 2,
+      "free_models_count": 7,
+      "probe_ok": 3,
       "probe_failing": 4,
       "probe_untested": 0,
       "max_context": 256000,
