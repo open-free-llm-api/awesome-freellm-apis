@@ -1,14 +1,14 @@
 {
-  "catalog_updated_at": "2027-01-01",
-  "generated_at": "2027-01-01",
+  "catalog_updated_at": "2027-01-02",
+  "generated_at": "2027-01-02",
   "dashboard_url": "https://freellm.net/free-llm-api-status",
   "summary": {
-    "total_providers": 20,
-    "operational": 4,
+    "total_providers": 21,
+    "operational": 5,
     "degraded": 9,
     "offline": 0,
     "unverified": 7,
-    "total_free_models": 244
+    "total_free_models": 261
   },
   "providers": [
     {
@@ -82,11 +82,11 @@
       "provider": "Kilo Code",
       "slug": "kilo-code",
       "status": "Unverified",
-      "free_models_count": 16,
+      "free_models_count": 24,
       "probe_ok": 0,
       "probe_failing": 0,
-      "probe_untested": 16,
-      "max_context": 1000000,
+      "probe_untested": 24,
+      "max_context": 1048576,
       "verified_protocols": [
         "OpenAI SDK-compatible (Chat Completions)"
       ],
@@ -191,6 +191,23 @@
       "tagline": "World's fastest LLM inference \u2014 ultra-low latency, free tier.",
       "base_url": "https://api.groq.com/openai/v1",
       "api_key_url": "https://console.groq.com/keys"
+    },
+    {
+      "provider": "Adaption Labs",
+      "slug": "adaption-labs",
+      "status": "Operational",
+      "free_models_count": 9,
+      "probe_ok": 9,
+      "probe_failing": 0,
+      "probe_untested": 0,
+      "max_context": 1048576,
+      "verified_protocols": [
+        "OpenAI Chat Completions",
+        "OpenAI Responses"
+      ],
+      "tagline": "1,000+ never-expiring free welcome credits (no card) for DeepSeek V4.1, GLM-5.3, Qwen4, Gemma 4 & SEA-LION.",
+      "base_url": "https://api.prod.adaptionlabs.ai/api/v1",
+      "api_key_url": "https://adaptionlabs.ai"
     },
     {
       "provider": "OVHcloud AI Endpoints",

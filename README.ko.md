@@ -5,7 +5,7 @@
 </p>
 
 <!-- AUTO_STATS -->
-  <p align="center"><strong>20개 제공업체, 244+개의 무료 LLM API</strong> — 매일 자동 동기화 · 3일마다 프로브 실측 · 수동 검증.</p>
+  <p align="center"><strong>21개 제공업체, 261+개의 무료 LLM API</strong> — 매일 자동 동기화 · 3일마다 프로브 실측 · 수동 검증.</p>
 <!-- END_AUTO_STATS -->
 
 <p align="center">
@@ -44,11 +44,11 @@
 <a id="free-provider-directory"></a>
 
 <!-- AUTO_DIRECTORY_HEADING -->
-## 20 무료 제공업체 디렉토리
+## 21 무료 제공업체 디렉토리
 <!-- END_AUTO_DIRECTORY_HEADING -->
 
 <!-- AUTO_UPDATE_BADGE -->
-<sub>🔄 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a>에서 동기화 · 카탈로그 데이터 업데이트: 2027-01-01 · README 생성: 2027-01-01 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 상태</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">대시보드 →</a></sub>
+<sub>🔄 <a href="https://freellm.net" target="_blank" rel="noopener">freellm.net</a>에서 동기화 · 카탈로그 데이터 업데이트: 2027-01-02 · README 생성: 2027-01-02 · <a href="./STATUS.md" target="_blank" rel="noopener">🟢 상태</a> · <a href="https://freellm.net/free-llm-api-status" target="_blank" rel="noopener">대시보드 →</a></sub>
 <!-- END_AUTO_UPDATE_BADGE -->
 
 <!-- BEGIN_PROVIDER_DIRECTORY -->
@@ -58,12 +58,13 @@
 | [ModelScope](#modelscope) <sub>CN/Global</sub> | 35 | Phone + ID | 1M | Text, Img, Vid | <a href="https://freellm.net/providers/modelscope" target="_blank" rel="noopener">Guide →</a> | <a href="https://modelscope.ai/my/myaccesstoken" target="_blank" rel="noopener">Key →</a> |
 | [OpenRouter](#openrouter) | 25 | Free* | 1M | Text, Img, Aud, Vid, PDF | <a href="https://freellm.net/providers/openrouter" target="_blank" rel="noopener">Guide →</a> | <a href="https://openrouter.ai/workspaces/default/keys" target="_blank" rel="noopener">Key →</a> |
 | [Cloudflare Workers AI](#cloudflare-workers-ai) | 24 | No card | 256K | Text, Img | <a href="https://freellm.net/providers/cloudflare-workers-ai" target="_blank" rel="noopener">Guide →</a> | <a href="https://dash.cloudflare.com/profile/api-tokens" target="_blank" rel="noopener">Key →</a> |
-| [Kilo Code](#kilo-code) | 16 | No card | 1M | Text, Img, Aud, Vid | <a href="https://freellm.net/providers/kilo-code" target="_blank" rel="noopener">Guide →</a> | <a href="https://app.kilo.ai/profile" target="_blank" rel="noopener">Key →</a> |
+| [Kilo Code](#kilo-code) | 24 | No card | 1M | Text, Img, Aud, Vid | <a href="https://freellm.net/providers/kilo-code" target="_blank" rel="noopener">Guide →</a> | <a href="https://app.kilo.ai/profile" target="_blank" rel="noopener">Key →</a> |
 | [AMD Radeon Cloud](#amd-radeon-cloud) <sub>CN</sub> | 15 | Phone verify | 1M | Text, Img, Embed | <a href="https://freellm.net/providers/amd" target="_blank" rel="noopener">Guide →</a> | <a href="https://developer.amd.com.cn/radeon/tokenfactory" target="_blank" rel="noopener">Key →</a> |
 | [Google Gemini](#google-gemini) | 15 | No card | 1M | Text, Img, Aud, Vid, PDF | <a href="https://freellm.net/providers/google-gemini" target="_blank" rel="noopener">Guide →</a> | <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener">Key →</a> |
 | [Cohere](#cohere) | 10 | No card | 256K | Text, Img | <a href="https://freellm.net/providers/cohere" target="_blank" rel="noopener">Guide →</a> | <a href="https://dashboard.cohere.com/api-keys" target="_blank" rel="noopener">Key →</a> |
 | [Mistral AI](#mistral-ai) | 10 | Credits† | 256K | Text, Img, PDF | <a href="https://freellm.net/providers/mistral-ai" target="_blank" rel="noopener">Guide →</a> | <a href="https://console.mistral.ai/api-keys" target="_blank" rel="noopener">Key →</a> |
 | [OpenCode Zen](#opencode-zen) | 10 | No card | 1M | Text, Img | <a href="https://freellm.net/providers/opencode" target="_blank" rel="noopener">Guide →</a> | <a href="https://opencode.ai/auth" target="_blank" rel="noopener">Key →</a> |
+| [Adaption Labs](#adaption-labs) | 9 | Credits† | 1M | Text, Img | <a href="https://freellm.net/providers/adaption-labs" target="_blank" rel="noopener">Guide →</a> | <a href="https://adaptionlabs.ai" target="_blank" rel="noopener">Key →</a> |
 | [Groq](#groq) | 9 | No card | 131K | Text, Img, Aud, Vid | <a href="https://freellm.net/providers/groq" target="_blank" rel="noopener">Guide →</a> | <a href="https://console.groq.com/keys" target="_blank" rel="noopener">Key →</a> |
 | [OVHcloud AI Endpoints](#ovhcloud-ai-endpoints) | 8 | No card | 262K | Text, Img, Vid | <a href="https://freellm.net/providers/ovhcloud-ai-endpoints" target="_blank" rel="noopener">Guide →</a> | <a href="https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/" target="_blank" rel="noopener">Key →</a> |
 | [Agnes AI](#agnes-ai) | 7 | No card | 256K | Text, Img, Vid | <a href="https://freellm.net/providers/agnes-ai" target="_blank" rel="noopener">Guide →</a> | <a href="https://platform.agnes-ai.com/settings/apiKeys" target="_blank" rel="noopener">Key →</a> |
@@ -75,7 +76,7 @@
 | [Glhf.chat](#glhfchat) | 2 | No card | 131K | Text | <a href="https://freellm.net/providers/glhf-chat" target="_blank" rel="noopener">Guide →</a> | <a href="https://glhf.chat/" target="_blank" rel="noopener">Key →</a> |
 | [SiliconFlow](#siliconflow) <sub>CN/Global</sub> | 2 | Phone verify | — | Text | <a href="https://freellm.net/providers/siliconflow" target="_blank" rel="noopener">Guide →</a> | <a href="https://cloud.siliconflow.com/account/ak" target="_blank" rel="noopener">Key →</a> |
 
-<sub>*OpenRouter: 무료 50 RPD, $10 일회성 충전 시 1,000 RPD. †Mistral AI: 월간 API 크레딧(종량제). RPM = 분당 요청 · RPD = 일일 요청 · TPM = 분당 토큰 · TPD = 일일 토큰.</sub>
+<sub>*OpenRouter: 무료 50 RPD, $10 일회성 충전 시 1,000 RPD. †크레딧형 무료 티어: Mistral AI는 월간 크레딧, Adaption Labs는 무기한 가입 크레딧(모두 종량제). RPM = 분당 요청 · RPD = 일일 요청 · TPM = 분당 토큰 · TPD = 일일 토큰.</sub>
 
 <sub>공개 API 없는 무료 도구 (웹 / CLI / IDE 전용): Cline · Perch AI</sub>
 <!-- END_PROVIDER_DIRECTORY -->
@@ -90,15 +91,15 @@
 | Model | Provider | Context | Weekly Usage |
 |---|---|---|---|
 | <a href="https://freellm.net/models/openrouter/stealth-crouton-alpha" target="_blank" rel="noopener">Crouton Alpha</a> | OpenRouter | 1M | 4265B tokens |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-super-vl" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Super VL (free)</a> | OpenRouter | 1M | 3205B tokens |
+| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-super-vl" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Super VL (free)</a> | OpenRouter | 1M | 2845B tokens |
+| <a href="https://freellm.net/models/openrouter/particle-ai-particle-1" target="_blank" rel="noopener">Particle AI: Particle-1 (free)</a> | OpenRouter | 1M | 754B tokens |
 | <a href="https://freellm.net/models/openrouter/dots-studio-dots-3-note-preview" target="_blank" rel="noopener">Dots Studio: Dots3-Note Preview (free)</a> | OpenRouter | 512K | 738B tokens |
 | <a href="https://freellm.net/models/openrouter/stealth-tinsel-alpha" target="_blank" rel="noopener">Tinsel Alpha</a> | OpenRouter | 1M | 686B tokens |
-| <a href="https://freellm.net/models/openrouter/particle-ai-particle-1" target="_blank" rel="noopener">Particle AI: Particle-1 (free)</a> | OpenRouter | 1M | 628B tokens |
-| <a href="https://freellm.net/models/openrouter/z-ai-glm-5-3" target="_blank" rel="noopener">Z.ai: GLM 5.3 (free)</a> | OpenRouter | 1M | 568B tokens |
-| <a href="https://freellm.net/models/nvidia-nim/z-ai-glm-5-3-flash" target="_blank" rel="noopener">z-ai/glm-5.3-flash</a> | NVIDIA NIM | 1M | 568B tokens |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-lightning" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Lightning (free)</a> | OpenRouter | 1M | 548B tokens |
-| <a href="https://freellm.net/models/openrouter/recursive-flint-v1-1" target="_blank" rel="noopener">Recursive: Flint 1.1 (free)</a> | OpenRouter | 262K | 412B tokens |
-| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-ultra-550b-a55b" target="_blank" rel="noopener">NVIDIA: Nemotron 3 Ultra (free)</a> | OpenRouter | 1M | 354B tokens |
+| <a href="https://freellm.net/models/openrouter/z-ai-glm-5-3" target="_blank" rel="noopener">Z.ai: GLM 5.3 (free)</a> | OpenRouter | 1M | 553B tokens |
+| <a href="https://freellm.net/models/nvidia-nim/z-ai-glm-5-3-flash" target="_blank" rel="noopener">z-ai/glm-5.3-flash</a> | NVIDIA NIM | 1M | 553B tokens |
+| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-ultra-550b-a55b" target="_blank" rel="noopener">NVIDIA: Nemotron 3 Ultra (free)</a> | OpenRouter | 1M | 522B tokens |
+| <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-lightning" target="_blank" rel="noopener">NVIDIA: Nemotron 3.5 Lightning (free)</a> | OpenRouter | 1M | 520B tokens |
+| <a href="https://freellm.net/models/openrouter/recursive-flint-v1-1" target="_blank" rel="noopener">Recursive: Flint 1.1 (free)</a> | OpenRouter | 262K | 397B tokens |
 <!-- END_TOP_MODELS -->
 
 ---
@@ -227,9 +228,9 @@ Base URL: `https://openrouter.ai/api/v1` · <strong><a href="https://openrouter.
 | :--- | :---: | :---: | :--- | :--- |
 | <a href="https://freellm.net/models/openrouter/stealth-crouton-alpha" target="_blank" rel="noopener"><code>stealth/crouton-alpha</code></a> | 1M | 943K | Text, Img, Aud, Vid, PDF | See provider |
 | <a href="https://freellm.net/models/openrouter/nvidia-nemotron-3-5-super-vl" target="_blank" rel="noopener"><code>nvidia/nemotron-3.5-super-vl:free</code></a> | 1M | 131K | Text, Img, Vid | See provider |
+| <a href="https://freellm.net/models/openrouter/particle-ai-particle-1" target="_blank" rel="noopener"><code>particle-ai/particle-1:free</code></a> | 1M | 943K | Text, Img | See provider |
 | <a href="https://freellm.net/models/openrouter/dots-studio-dots-3-note-preview" target="_blank" rel="noopener"><code>dots-studio/dots-3-note-preview:free</code></a> | 512K | 460K | Text, Img | See provider |
 | <a href="https://freellm.net/models/openrouter/stealth-tinsel-alpha" target="_blank" rel="noopener"><code>stealth/tinsel-alpha</code></a> | 1M | 943K | Text, Img, Aud, Vid, PDF | See provider |
-| <a href="https://freellm.net/models/openrouter/particle-ai-particle-1" target="_blank" rel="noopener"><code>particle-ai/particle-1:free</code></a> | 1M | 943K | Text, Img | See provider |
 
 <sub>외 20개 모델 → <a href="https://freellm.net/providers/openrouter" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
@@ -261,13 +262,13 @@ Base URL: `https://api.kilo.ai/api/gateway` · <strong><a href="https://app.kilo
 
 | Model ID | Context | Max Output | Modality | Rate Limit |
 | :--- | :---: | :---: | :--- | :--- |
-| <a href="https://freellm.net/models/kilo-code/recursive-flint-v1-0-free" target="_blank" rel="noopener"><code>recursive/flint-v1.0:free</code></a> | 262K | 235K | Text, Reason | 200 req/hr |
-| <a href="https://freellm.net/models/kilo-code/xingchen-agi-xing4-0-29b-a4b-free" target="_blank" rel="noopener"><code>xingchen-agi/xing4.0-29b-a4b:free</code></a> | 262K | 235K | Text, Reason | 200 req/hr |
-| <a href="https://freellm.net/models/kilo-code/nvidia-nemotron-3-5-super-vl-free" target="_blank" rel="noopener"><code>nvidia/nemotron-3.5-super-vl:free</code></a> | 1M | 131K | Text, Img, Vid | - |
-| <a href="https://freellm.net/models/kilo-code/stealth-glyph-cluster" target="_blank" rel="noopener"><code>stealth/glyph-cluster</code></a> | 256K | 256K | Text, Reason | - |
-| <a href="https://freellm.net/models/kilo-code/dots-studio-dots-3-note-preview-free" target="_blank" rel="noopener"><code>dots-studio/dots-3-note-preview:free</code></a> | 512K | 460K | Text, Img | 200 req/hr |
+| <a href="https://freellm.net/models/kilo-code/prime-intellect-intellect-4" target="_blank" rel="noopener"><code>prime-intellect/intellect-4:free</code></a> | 1M | 131K | Text, Reason | &#126;200 req/hr |
+| <a href="https://freellm.net/models/kilo-code/upstage-solar-mini-4-5-free" target="_blank" rel="noopener"><code>upstage/solar-mini-4-5-free</code></a> | 524K | 131K | Text, Reason | &#126;200 req/hr |
+| <a href="https://freellm.net/models/kilo-code/recursive-flint-v1-1" target="_blank" rel="noopener"><code>recursive/flint-v1.1:free</code></a> | 262K | 235K | Text, Reason | &#126;200 req/hr |
+| <a href="https://freellm.net/models/kilo-code/scaledown-toolcall" target="_blank" rel="noopener"><code>scaledown/toolcall:free</code></a> | 1M | 900K | Text | &#126;200 req/hr |
+| <a href="https://freellm.net/models/kilo-code/reflection-beam-contributor" target="_blank" rel="noopener"><code>reflection/beam-contributor</code></a> | 1M | 131K | Text, Reason | &#126;200 req/hr |
 
-<sub>외 11개 모델 → <a href="https://freellm.net/providers/kilo-code" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
+<sub>외 19개 모델 → <a href="https://freellm.net/providers/kilo-code" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
 <a id="amd-radeon-cloud"></a>
 
@@ -322,6 +323,24 @@ Base URL: `https://opencode.ai/zen/v1` · <strong><a href="https://opencode.ai/a
 | <a href="https://freellm.net/models/opencode/deepseek-v4-1-flash-free" target="_blank" rel="noopener"><code>deepseek-v4.1-flash-free</code></a> | 200K | — | Text | See provider |
 
 <sub>외 5개 모델 → <a href="https://freellm.net/providers/opencode" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
+
+<a id="adaption-labs"></a>
+
+### <img src="assets/logos/adaption-labs.png" width="24" height="24" align="absmiddle" alt="" /> <a href="https://freellm.net/providers/adaption-labs" target="_blank" rel="noopener">Adaption Labs</a>
+
+1,000+ never-expiring free welcome credits (no card) for DeepSeek V4.1, GLM-5.3, Qwen4, Gemma 4 &amp; SEA-LION.
+
+Base URL: `https://api.prod.adaptionlabs.ai/api/v1` · <strong><a href="https://adaptionlabs.ai" target="_blank" rel="noopener">API 키 발급 →</a></strong>
+
+| Model ID | Context | Max Output | Modality | Rate Limit |
+| :--- | :---: | :---: | :--- | :--- |
+| <a href="https://freellm.net/models/adaption-labs/gemma-4-26b-a4b-it" target="_blank" rel="noopener"><code>gemma-4-26b-a4b-it</code></a> | 256K | 32K | Text, Img | 25 RPM, 250K TPM (never-expiring free credits) |
+| <a href="https://freellm.net/models/adaption-labs/gemma-4-31b-it" target="_blank" rel="noopener"><code>gemma-4-31b-it</code></a> | 256K | 32K | Text, Img | 25 RPM, 250K TPM (never-expiring free credits) |
+| <a href="https://freellm.net/models/adaption-labs/glm-5-3-flash" target="_blank" rel="noopener"><code>glm-5.3-flash</code></a> | 1M | 131K | Text, Img | 25 RPM, 250K TPM (never-expiring free credits) |
+| <a href="https://freellm.net/models/adaption-labs/glm-5-2" target="_blank" rel="noopener"><code>glm-5.2</code></a> | 786K | 131K | Text, Reason | 25 RPM, 250K TPM (never-expiring free credits) |
+| <a href="https://freellm.net/models/adaption-labs/qwen3-5-397b" target="_blank" rel="noopener"><code>qwen3.5-397b</code></a> | 131K | 65K | Text, Img | 25 RPM, 250K TPM (never-expiring free credits) |
+
+<sub>외 4개 모델 → <a href="https://freellm.net/providers/adaption-labs" target="_blank" rel="noopener">freellm.net에서 전체 보기</a></sub>
 
 <a id="groq"></a>
 
@@ -507,6 +526,6 @@ MIT © <a href="https://github.com/open-free-llm-api" target="_blank" rel="noope
 
 <p align="center">
   <sub>마지막 업데이트: <!-- AUTO_LAST_UPDATED -->
-2027-01-01
+2027-01-02
 <!-- END_AUTO_LAST_UPDATED --></sub>
 </p>
